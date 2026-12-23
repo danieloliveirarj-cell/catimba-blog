@@ -4,7 +4,7 @@ titulo_seo: "Catimba Fantasy: o fantasy de futebol além do Brasileirão"
 descricao: "Conheça o Catimba Fantasy: monte seu time com os jogos do dia, do Brasileirão à Libertadores e aos europeus. Veja como funciona, a pontuação e as ligas."
 slug: catimba-fantasy
 data: 2026-10-29
-atualizado: 2026-11-06
+atualizado: 2026-11-15
 autor: Equipe Catimba
 capa: catimba-fantasy.jpg
 rascunho: false
@@ -35,15 +35,17 @@ A grande diferença é a liberdade de jogar praticamente todo dia, sem esperar a
 Se você já joga Cartola FC, vai se sentir em casa.
 
 - **Scouts:** gols, assistências, finalizações, desarmes, defesas, cartões e gols sofridos fazem o jogador ganhar ou perder pontos. O Catimba tem a sua própria tabela de pontuação.
-- **Capitão:** nas ligas com capitão, o jogador escolhido pontua **1,5×**. Acertar o capitão pode decidir a sua colocação.
-- **Substituição automática:** você escala 5 reservas, um por posição. Se um titular não entrar em campo, o reserva da mesma posição assume o lugar dele.
+- **Capitão:** nas ligas com capitão, o jogador escolhido pontua **1,5×**, e o time só salva com o capitão marcado. Acertar o capitão pode decidir a sua colocação.
+- **Vice-capitão:** nas ligas com vice, ele pontua **1,25×**. Nessas ligas, o time só salva com o vice marcado.
+- **Reserva de ouro:** nas ligas com esse recurso, é o reserva que você marca com a estrela. Se fizer mais pontos que o titular da mesma posição com menos pontos, entra no lugar dele automaticamente. Nessas ligas, o time só salva com ele marcado.
+- **Substituição automática:** você escala 1 reserva por posição do esquema (5 com laterais, 4 nos esquemas sem lateral). Se um titular não começar jogando, vale a maior pontuação entre ele e o reserva da mesma posição.
 - **Parciais ao vivo:** você acompanha a pontuação durante os jogos. Quando as partidas da sala terminam, os scouts são revisados e a pontuação final é confirmada.
 
 ## TIPOS DE LIGAS E REGRAS BÁSICAS
 
 - **Com ou sem capitão:** escolha se prefere jogar com um capitão que pontua mais ou numa disputa sem essa vantagem.
 - **Limitadas ou ilimitadas:** algumas ligas aceitam um número definido de times; outras deixam você montar quantas equipes quiser.
-- **Montagem do time:** 11 titulares, 1 técnico e 5 reservas, dentro do orçamento da sala. O orçamento é igual pra todo mundo.
+- **Montagem do time:** 11 titulares, 1 técnico e 1 reserva por posição do esquema (5 com laterais, 4 sem lateral), dentro do orçamento da sala. O orçamento é igual pra todo mundo.
 - **Fechamento da sala:** dá pra mexer na escalação até a sala fechar. Depois disso o time fica definido, com exceção das substituições automáticas.
 - **Mais de um time:** quer testar estratégias diferentes? Monte várias equipes na mesma sala e jogue em quantas salas quiser, respeitando as regras de cada liga.
 - **Jogo adiado ou cancelado:** dependendo do caso, a sala pode ser cancelada.
@@ -72,7 +74,7 @@ Pode. Você monta várias equipes na mesma sala e participa de quantas salas qui
 
 ### Quantos jogadores preciso escalar?
 
-11 titulares, 1 técnico e 5 reservas, tudo dentro do orçamento da sala.
+11 titulares, 1 técnico e 1 reserva por posição do esquema (5 com laterais, 4 nos esquemas sem lateral), tudo dentro do orçamento da sala.
 
 ### Até quando posso mudar a escalação?
 
@@ -80,7 +82,7 @@ Quantas vezes quiser até a sala fechar. Depois disso o mercado fecha e o time n
 
 ### E se um jogador escalado não entrar em campo?
 
-Sem problema: o Catimba Fantasy tem substituição automática. Se um titular não jogar, o reserva da mesma posição entra no lugar dele.
+Sem problema: o Catimba Fantasy tem substituição automática. Se um titular não começar jogando, vale a maior pontuação entre ele e o reserva da mesma posição. Se o titular nem entrar em campo e o reserva fizer 6, vale 6.
 
 ### Existe idade mínima pra jogar?
 

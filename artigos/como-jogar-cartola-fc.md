@@ -87,7 +87,7 @@ A pontuação vem dos scouts. Conferimos os valores abaixo comparando a pontuaç
 |---|---|
 | Gol | +8 |
 | Assistência | +5 |
-| Jogo sem sofrer gol (goleiro, zagueiro, lateral) | +5 |
+| Jogo sem sofrer gol (goleiro, lateral, zagueiro) | +5 |
 | Defesa de pênalti | +7 |
 | Finalização na trave | +3 |
 | Finalização defendida | +1,2 |
@@ -105,7 +105,7 @@ A pontuação vem dos scouts. Conferimos os valores abaixo comparando a pontuaç
 | Pênalti cometido | −1 |
 | Impedimento | −0,1 |
 
-Duas leituras úteis: o jogo sem sofrer gol vale para goleiro, zagueiros e laterais do mesmo time ao mesmo tempo, e o desarme é o scout mais constante, que garante base de pontos a volantes e laterais mesmo sem gol.
+Duas leituras úteis: o jogo sem sofrer gol vale para goleiro, laterais e zagueiros do mesmo time ao mesmo tempo, e o desarme é o scout mais constante, que garante base de pontos a volantes e laterais mesmo sem gol.
 
 Para entender cada scout em detalhe, veja o [guia de scouts do Cartola do Espião do Cartola](/blog/scouts-cartola-espiao-do-cartola). Para acompanhar o time durante os jogos, leia como usar as [parciais do Cartola](/blog/parciais-cartola-cartomante-fc).
 
