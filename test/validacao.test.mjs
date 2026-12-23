@@ -30,3 +30,13 @@ test("artigo bom passa; com palavra proibida, sem campo ou com nome errado, não
   assert.ok(lerArtigo("nome-errado.md", DIR).erros.some((e) => /catimba-fantasy\.md/.test(e)));
   assert.deepEqual(lerPasta(DIR).lista.map((a) => a.slug), ["bom"]);
 });
+
+test("vídeo do YouTube e imagem no texto: o formato certo passa; id torto, imagem sem descrição ou sem arquivo, não", () => {
+  const com = (corpo) => { escrever("midia", `${base}\n${corpo}\n`); return lerArtigo("midia.md", DIR); };
+  for (const u of ["https://www.youtube.com/watch?v=dQw4w9WgXcQ", "https://youtu.be/dQw4w9WgXcQ", "https://youtube.com/shorts/dQw4w9WgXcQ"]) assert.match(com(`\n[Vídeo](${u})`).artigo.html, /class="blog-video/, u);
+  assert.match(com("\n![Time em campo](catimba-fantasy.jpg)").artigo.html, /class="blog-imagem"/);
+  assert.match(com("\n[Vídeo](https://youtu.be/curto)").erros.join(), /não é o endereço de um vídeo/);
+  assert.match(com("\n![](catimba-fantasy.jpg)").erros.join(), /sem descrição/);
+  assert.match(com("\n![x](nao-existe.jpg)").erros.join(), /não está na pasta/);
+  fs.rmSync(path.join(DIR, "midia.md"));
+});
