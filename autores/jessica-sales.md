@@ -6,7 +6,7 @@ bio: "Joga Cartola desde 2010, é colunista do Cartola FC Mix e faz parte da equ
 foto: autor-jessica-sales.webp
 instagram: https://www.instagram.com/jessfsales/
 atualizado: 2026-12-24
-rascunho: true
+rascunho: false
 ---
 
 ## Sobre a autora

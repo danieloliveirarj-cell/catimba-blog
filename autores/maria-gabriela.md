@@ -5,7 +5,7 @@ cargo: "Cartoleira e integrante da equipe do Catimba"
 bio: "Joga Cartola desde meados dos anos 2000, no comando do Schincariol EC. Já publicou no Catimba e no Cartola Mix."
 foto: autor-maria-gabriela.webp
 atualizado: 2026-12-24
-rascunho: true
+rascunho: false
 ---
 
 ## Sobre a autora
