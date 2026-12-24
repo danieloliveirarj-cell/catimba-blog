@@ -7,6 +7,7 @@ data: 2026-11-01
 atualizado: 2026-12-23
 autor: Equipe Catimba
 capa: como-jogar-fantasy-de-futebol.jpg
+tema: fantasy
 rascunho: false
 ---
 

@@ -7,6 +7,8 @@ data: 2026-11-06
 atualizado: 2026-11-06
 autor: Equipe Catimba
 capa: liga-classica-cartola-zuken.jpg
+tema: entrevista
+aviso_cartola: true
 rascunho: false
 ---
 

@@ -7,6 +7,8 @@ data: 2026-11-01
 atualizado: 2026-11-06
 autor: Equipe Catimba
 capa: mercado-do-cartola-hjp-sports.jpg
+tema: entrevista
+aviso_cartola: true
 rascunho: false
 ---
 

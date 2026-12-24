@@ -7,6 +7,8 @@ data: 2026-10-31
 atualizado: 2026-11-06
 autor: Equipe Catimba
 capa: scouts-cartola-espiao-do-cartola.jpg
+tema: entrevista
+aviso_cartola: true
 rascunho: false
 ---
 

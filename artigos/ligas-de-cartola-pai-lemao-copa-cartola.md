@@ -7,6 +7,8 @@ data: 2026-11-05
 atualizado: 2026-11-06
 autor: Equipe Catimba
 capa: ligas-de-cartola-pai-lemao-copa-cartola.jpg
+tema: entrevista
+aviso_cartola: true
 rascunho: false
 ---
 

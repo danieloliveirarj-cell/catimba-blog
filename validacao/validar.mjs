@@ -10,6 +10,8 @@ import path from "node:path";
 import { furosDaMarca, textoDoHtml } from "./guarda.mjs";
 import { LARGURAS_IMAGEM, artigoParaHtml, miniaturaDe, semEnderecoDeVideo } from "./markdown.mjs";
 
+/** Tema do artigo (filtro da lista e "Leia também"); sem o campo, fantasy. */
+export const TEMAS = { fantasy: "Fantasy", cartola: "Cartola", entrevista: "Entrevistas" };
 const CAMPOS = ["titulo", "descricao", "slug", "data", "atualizado", "autor", "capa"];
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const DIA = /^\d{4}-\d{2}-\d{2}$/;
@@ -95,6 +97,8 @@ export function lerArtigo(arquivo, dir) {
   if (meta.titulo_seo && meta.titulo_seo.length > 65) erros.push(`titulo_seo com ${meta.titulo_seo.length} caracteres (máx. 65)`);
   if (meta.descricao && (meta.descricao.length < 50 || meta.descricao.length > 160)) erros.push(`descrição com ${meta.descricao.length} caracteres (50 a 160)`);
   if (meta.rascunho && !["true", "false"].includes(meta.rascunho)) erros.push(`"rascunho" é true ou false`);
+  if (meta.aviso_cartola && !["true", "false"].includes(meta.aviso_cartola)) erros.push(`"aviso_cartola" é true ou false`);
+  if (meta.tema && !Object.hasOwn(TEMAS, meta.tema)) erros.push(`tema "${meta.tema}" não existe: use ${Object.keys(TEMAS).join(", ")}`);
   let capas = null;
   if (meta.capa) {
     let tam = null;
@@ -136,7 +140,7 @@ export function lerArtigo(arquivo, dir) {
   if (!capas) avisos.push(`capa sem as versões leves (AVIF/WebP) desta capa: o celular baixa o JPEG inteiro; rode o blog-capas.py`);
   for (const n of semLeves) avisos.push(`imagem "${n}" sem as versões leves (AVIF/WebP): o celular baixa o original; rode o blog-capas.py`);
   // midias: os arquivos do meio do texto (imagens, versões leves e capas de vídeo) que a página pede em /blog/capa/
-  return { artigo: { ...meta, rascunho: meta.rascunho === "true", ...pagina, capas, midias: [...midias] }, avisos };
+  return { artigo: { ...meta, tema: meta.tema || "fantasy", aviso_cartola: meta.aviso_cartola === "true", rascunho: meta.rascunho === "true", ...pagina, capas, midias: [...midias] }, avisos };
 }
 
 export const arquivosDoBlog = (dir) => readdirSync(dir).filter((f) => f.endsWith(".md") && f !== "README.md").sort();

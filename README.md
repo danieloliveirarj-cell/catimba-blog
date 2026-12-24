@@ -28,6 +28,8 @@ rascunho: false
 | `data` · `atualizado` | `AAAA-MM-DD`; `atualizado` nunca antes da `data` |
 | `autor` | "Equipe Catimba" assina como a empresa |
 | `capa` | `.jpg`, `.png` ou `.webp` de **1200×675** exatos, na pasta `artigos/` |
+| `tema` | `fantasy`, `cartola` ou `entrevista`: filtro da lista e "Leia também". Sem ele, fantasy |
+| `aviso_cartola` | `true` mostra no topo o aviso de que o Cartola acabou |
 | `rascunho` | `true` = só no endereço de teste. Atenção: este repositório é **público**, o rascunho aqui qualquer um lê |
 
 Texto: `## Subtítulo`, `### Nível abaixo`, `- item`, `1. item`, `**negrito**`, `*itálico*`, `[texto](/fantasy/)`,
