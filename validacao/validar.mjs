@@ -88,7 +88,7 @@ export function lerArtigo(arquivo, dir) {
   if (!fm) return { erros: ["falta o frontmatter (bloco entre --- no começo do arquivo)"] };
   const { meta, corpo } = fm;
   const erros = CAMPOS.filter((c) => !meta[c]).map((c) => `falta o campo "${c}"`);
-  if (meta.slug && (!SLUG.test(meta.slug) || RESERVADOS.has(meta.slug))) erros.push(`slug "${meta.slug}" inválido: só a-z, 0-9 e hífen`);
+  if (meta.slug && (!SLUG.test(meta.slug) || RESERVADOS.has(meta.slug) || meta.slug.startsWith("autor-"))) erros.push(`slug "${meta.slug}" inválido: só a-z, 0-9 e hífen`);
   if (meta.slug && `${meta.slug}.md` !== arquivo) erros.push(`o arquivo tem que se chamar ${meta.slug}.md`);
   for (const c of ["data", "atualizado"]) if (meta[c] && (!DIA.test(meta[c]) || Number.isNaN(Date.parse(meta[c])))) erros.push(`"${c}" no formato AAAA-MM-DD`);
   if (meta.data && meta.atualizado && meta.atualizado < meta.data) erros.push(`"atualizado" antes da "data"`);

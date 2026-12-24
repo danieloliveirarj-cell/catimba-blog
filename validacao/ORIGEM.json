@@ -1,8 +1,9 @@
 {
-  "validacao/validar.mjs": "d6aee91a66e98297f8245a7c231dc8acebd747fa1d7369c8d21b696bea8e9e63",
+  "validacao/validar.mjs": "41463615ff99b407b6908c307565bc65c788783a4c442d3e0f4a5c615f955614",
   "validacao/guarda.mjs": "ba1473330ba1c5bb20e6f42b7b9791dcaa64043b0c69efc6cd050d34d60f30b8",
+  "validacao/autores.mjs": "9056841352856be5f1dcae4c104527d6abaae883bfb3ee5625b07f90edbd61d5",
   "validacao/markdown.mjs": "f61c0e48e1f843eece9d1515676f030f24bd6aa671df459e3d68aa0a303808e0",
-  "scripts/checar.mjs": "aee68eed2a223f63f6f94f82b4e20575791a20fd025cece639251ca2c231966e",
+  "scripts/checar.mjs": "e71b016ffcc728be8ef387862e66721d9e8f83967a31fc2d4c5bd68897265f72",
   "validacao/regras/scripts/guarda-regras-fantasy.mjs": "5424d65c0d2f809c43a786514c4b2b5000cd4c659c95597dae8402f6a9fa808a",
   "validacao/regras/packages/eco/src/regras.js": "8a83ddc786cc39d66f98ecf54326ef10067a9a74ab2db3c10c76810a157cd6b7",
   "validacao/regras/packages/eco/src/scouts.js": "70d9c2b413a9902f34472a4f03e650256f9dc17013a960dbfde756d4f30de37e",
