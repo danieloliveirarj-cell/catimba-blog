@@ -1,6 +1,6 @@
 {
   "validacao/validar.mjs": "d6aee91a66e98297f8245a7c231dc8acebd747fa1d7369c8d21b696bea8e9e63",
-  "validacao/guarda.mjs": "1af1f08a827aec9d40c031a76f1d205200a6cab87dbb298a0a9eb73a8b6312c9",
+  "validacao/guarda.mjs": "ba1473330ba1c5bb20e6f42b7b9791dcaa64043b0c69efc6cd050d34d60f30b8",
   "validacao/markdown.mjs": "f61c0e48e1f843eece9d1515676f030f24bd6aa671df459e3d68aa0a303808e0",
   "scripts/checar.mjs": "aee68eed2a223f63f6f94f82b4e20575791a20fd025cece639251ca2c231966e",
   "validacao/regras/scripts/guarda-regras-fantasy.mjs": "5424d65c0d2f809c43a786514c4b2b5000cd4c659c95597dae8402f6a9fa808a",

@@ -57,3 +57,8 @@ test("o checar reprova o que a publicação recusaria: regra errada do Fantasy, 
   assert.equal(st, 1);
   for (const re of [/capitão em dobro/, /pesada\.jpg: 9 MB/, /Foto 1\.jpg: nome fora/, /artigos\/pasta: só arquivo/]) assert.match(erro, re);
 });
+
+test("exceção única da marca: só o nome exato BetinGamer passa (Daniel 24/12)", () => {
+  for (const t of ["O BetinGamer publicou um vídeo", "BetinGamer: o convite", "**BetinGamer**", "[canal](https://www.youtube.com/@BetinGamer)"]) assert.deepEqual(furosDaMarca(t), [], t);
+  for (const t of ["Betingamer", "betingamer", "BETINGAMER", "Betin", "Betin Gamer", "BetinGamers", "BetinGamerbet", "BetinGamer e bet365", "BetinGamer bet"]) assert.ok(furosDaMarca(t).length, t);
+});

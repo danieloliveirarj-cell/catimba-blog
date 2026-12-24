@@ -48,7 +48,7 @@ Texto: `## Subtítulo`, `### Nível abaixo`, `- item`, `1. item`, `**negrito**`,
 - Só vídeo do YouTube. Link de vídeo no fim do artigo é vídeo, não botão. Link de canal, ou no meio da frase, segue link.
 
 **Regras de marca (o CI barra):** o Catimba é fantasy game de futebol. Não pode aposta/apostar, odd/odds, "bet" (nem dentro
-de palavra: nome de casa de aposta também barra), bônus, prêmio, saque, depósito nem valor com R$ ou "reais". Nada de
+de palavra: nome de casa de aposta também barra; a única exceção é o canal parceiro BetinGamer, com essa grafia exata), bônus, prêmio, saque, depósito nem valor com R$ ou "reais". Nada de
 número de usuários; lembre do +18 quando falar em jogar.
 
 ## Publicar (PR)
