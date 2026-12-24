@@ -4,6 +4,7 @@ slug: maria-gabriela
 cargo: "Cartoleira e integrante da equipe do Catimba"
 bio: "Joga Cartola desde meados dos anos 2000, no comando do Schincariol EC. Já publicou no Catimba e no Cartola Mix."
 foto: autor-maria-gabriela.webp
+instagram: https://www.instagram.com/mariagabriela/
 atualizado: 2026-12-24
 rascunho: false
 ---
