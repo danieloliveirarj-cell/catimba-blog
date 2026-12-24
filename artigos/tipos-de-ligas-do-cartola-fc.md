@@ -1,10 +1,10 @@
 ---
 titulo: "Tipos de ligas do Cartola FC: clássica, mata-mata e pontos corridos, e qual combina com você"
-titulo_seo: "Tipos de ligas do Cartola FC: guia de formatos e limites"
-descricao: "Guia dos tipos de ligas do Cartola FC: clássica, mata-mata e pontos corridos, limites FREE e PRO, como entrar e como escolher o formato do seu estilo."
+titulo_seo: "Tipos de ligas do Cartola FC: como era cada formato"
+descricao: "Como eram as ligas do Cartola FC: clássica, mata-mata e pontos corridos, os limites FREE e PRO e onde jogar os mesmos três formatos hoje."
 slug: tipos-de-ligas-do-cartola-fc
 data: 2026-11-09
-atualizado: 2026-11-09
+atualizado: 2026-12-24
 autor: Equipe Catimba
 capa: tipos-de-ligas-do-cartola-fc.jpg
 tema: cartola
@@ -132,4 +132,4 @@ Conferência feita em 09/11/2026 nas fontes abaixo. Onde o texto diz que não co
 
 As regras do Cartola são da Globo e podem mudar a cada temporada. Antes de decidir, confira no app.
 
-[Monte seu time no Catimba Fantasy](/fantasy/)
+[Jogue as ligas clássicas do Catimba](/fantasy/ligas-classicas)

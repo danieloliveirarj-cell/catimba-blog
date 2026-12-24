@@ -1,10 +1,10 @@
 ---
 titulo: "Valorização no Cartola FC: o que são cartoletas, como o preço dos atletas varia e quando escalar pra valorizar"
 titulo_seo: "Valorização no Cartola FC: cartoletas, MPV e como funciona"
-descricao: "Guia de valorização no Cartola FC: o que são cartoletas, como o preço varia, o que é MPV e quando escalar pra valorizar ou pontuar. Conferido em 09/11/2026."
+descricao: "O que eram as cartoletas, como o preço dos jogadores variava no Cartola FC e o que é MPV. Com fontes e dados conferidos em novembro de 2026."
 slug: valorizacao-no-cartola-fc
 data: 2026-11-09
-atualizado: 2026-11-09
+atualizado: 2026-12-24
 autor: Equipe Catimba
 capa: valorizacao-no-cartola-fc.jpg
 tema: cartola
@@ -145,6 +145,6 @@ Depende do seu saldo e da fase da temporada: com saldo curto, valorizar ajuda; c
 
 ### O Catimba tem valorização?
 
-Não. No Catimba Fantasy, o orçamento é igual pra todos em cada sala, e a disputa é de escolha. Jogo proibido para menores de 18 anos.
+Sim, nas ligas clássicas. Depois de cada rodada, o preço do jogador sobe ou desce conforme os pontos que ele fez, e o patrimônio do seu time acompanha. Nas ligas diárias, o preço é fixo e o orçamento é igual pra todos. Jogo proibido para menores de 18 anos.
 
-[Monte seu time no Catimba Fantasy](/fantasy/)
+[Jogue as ligas clássicas do Catimba](/fantasy/ligas-classicas)

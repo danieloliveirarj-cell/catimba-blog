@@ -1,10 +1,10 @@
 ---
 titulo: "Scouts do Cartola FC: tabela de pontos de cada scout em 2026, por posição e com fonte oficial"
-titulo_seo: "Scouts do Cartola FC 2026: tabela de pontos por scout"
-descricao: "Tabela dos scouts do Cartola FC em 2026: quanto vale cada gol, assistência, desarme e defesa, quem pontua e o que não conta. Fonte oficial do ge."
+titulo_seo: "Scouts do Cartola FC: tabela de pontos da última edição"
+descricao: "Quanto valia cada scout do Cartola FC em 2026, a última edição: gol, assistência, desarme, defesa e cartões, conferidos na fonte oficial do ge."
 slug: scouts-do-cartola-fc
 data: 2026-11-09
-atualizado: 2026-11-09
+atualizado: 2026-12-24
 autor: Equipe Catimba
 capa: scouts-do-cartola-fc.jpg
 tema: cartola
@@ -114,4 +114,4 @@ Não aparecem na tabela oficial do ge. Se um site traz esses itens, não é a po
 
 Não. A pontuação do técnico vem dos pontos dos jogadores do time na partida.
 
-[Monte seu time no Catimba Fantasy](/fantasy/)
+[Jogue as ligas clássicas do Catimba](/fantasy/ligas-classicas)

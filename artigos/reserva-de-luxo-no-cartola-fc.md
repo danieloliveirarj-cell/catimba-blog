@@ -1,10 +1,10 @@
 ---
 titulo: "Reserva de luxo no Cartola FC: como funciona, o banco de reservas e o que mudou nos scouts"
-titulo_seo: "Reserva de luxo no Cartola FC: como funciona em 2026"
-descricao: "Entenda o reserva de luxo do Cartola FC, as regras do banco de reservas e o que mudou em desarmes e defesas desde 2025. Conferido em novembro de 2026."
+titulo_seo: "Reserva de luxo no Cartola FC: como funcionava"
+descricao: "Como funcionava o reserva de luxo do Cartola FC, quando ele entrava, as regras do banco e o que mudou em desarmes e defesas em 2025."
 slug: reserva-de-luxo-no-cartola-fc
 data: 2026-11-09
-atualizado: 2026-11-09
+atualizado: 2026-12-24
 autor: Equipe Catimba
 capa: reserva-de-luxo-no-cartola-fc.jpg
 tema: cartola
@@ -106,4 +106,4 @@ Em [como jogar o Cartola FC](/blog/como-jogar-cartola-fc), e, para entender os f
 
 O Catimba Fantasy é para maiores de 18 anos e é um jogo independente, sem vínculo com a Globo. Antes de começar, leia os [Termos](/termos) e a página de [Jogo responsável](/jogo-responsavel).
 
-[Monte seu time no Catimba Fantasy](/fantasy/)
+[Jogue as ligas clássicas do Catimba](/fantasy/ligas-classicas)

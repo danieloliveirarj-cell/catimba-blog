@@ -105,4 +105,4 @@ Entrevista feita pela equipe do Catimba com Felipe Campos em novembro de 2026; a
 - **Instagram:** @cartoleirozukenfc
 - **YouTube:** @cartoleirozuken
 
-[Monte seu time no Catimba Fantasy](https://catimbascores.com.br/fantasy/)
+[Jogue as ligas clássicas do Catimba](/fantasy/ligas-classicas)
