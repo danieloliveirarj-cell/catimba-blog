@@ -1,10 +1,10 @@
 ---
 titulo: "Como escalar bem no Cartola FC: método em passos para montar o time da rodada"
 titulo_seo: "Como escalar bem no Cartola FC: método passo a passo"
-descricao: "Método para montar a escalação no Cartola FC: objetivo na liga, patrimônio, confrontos, esquema tático, cada posição e capitão, com as regras de 2026."
+descricao: "Confrontos, esquema tático, posições e capitão: o método de escalação usado no Cartola FC até 2026, que também serve para outros fantasy de futebol."
 slug: como-escalar-bem-no-cartola-fc
 data: 2026-11-09
-atualizado: 2026-11-09
+atualizado: 2026-12-24
 autor: Equipe Catimba
 capa: como-escalar-bem-no-cartola-fc.jpg
 tema: cartola
@@ -177,4 +177,4 @@ Não há um melhor. O Cartola tem sete formações (3-4-3, 3-5-2, 4-3-3, 4-4-2, 
 
 Depende do risco que você aceita na liga. O SG vale 5,0, mas se evapora com um gol sofrido (-1,0). Goleiro muito exigido soma 1,3 por defesa, o que dá um piso mais estável.
 
-[Monte seu time no Catimba Fantasy](/fantasy/)
+[Jogue as ligas clássicas do Catimba](/fantasy/ligas-classicas)

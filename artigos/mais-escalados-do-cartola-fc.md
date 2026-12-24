@@ -1,10 +1,10 @@
 ---
 titulo: "Mais escalados do Cartola FC: vale seguir a manada ou escolher o diferencial? Como pensar a rodada"
-titulo_seo: "Mais escalados do Cartola FC: seguir a manada ou diferencial?"
+titulo_seo: "Mais escalados do Cartola FC: manada ou diferencial?"
 descricao: "O que são os mais escalados do Cartola FC e quando vale seguir a maioria ou escolher o diferencial, conforme sua liga, o capitão e a posição na tabela."
 slug: mais-escalados-do-cartola-fc
 data: 2026-11-09
-atualizado: 2026-11-09
+atualizado: 2026-12-24
 autor: Equipe Catimba
 capa: mais-escalados-do-cartola-fc.jpg
 tema: cartola
@@ -89,4 +89,4 @@ Não. Os mais escalados são um dado, e a decisão é estratégia. O que é regr
 
 O Catimba é um jogo independente e **não é afiliado à Globo**. Cartola FC é marca de seus titulares.
 
-[Monte seu time no Catimba Fantasy](/fantasy/)
+[Jogue as ligas clássicas do Catimba](/fantasy/ligas-classicas)

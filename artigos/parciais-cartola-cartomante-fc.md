@@ -111,4 +111,4 @@ As indicações de jogador refletem o momento da entrevista e podem mudar a cada
 - **Instagram:** @cartomantefc
 - **YouTube:** @CartomanteFC
 
-[Monte seu time no Catimba Fantasy](https://catimbascores.com.br/fantasy/)
+[Jogue as ligas clássicas do Catimba](/fantasy/ligas-classicas)
