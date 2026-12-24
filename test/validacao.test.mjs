@@ -6,6 +6,7 @@ import os from "node:os";
 import path from "node:path";
 import { furosDaMarca } from "../validacao/guarda.mjs";
 import { lerArtigo, lerPasta } from "../validacao/validar.mjs";
+import { spawnSync } from "node:child_process";
 
 const ARTIGOS = new URL("../artigos/", import.meta.url).pathname;
 const DIR = fs.mkdtempSync(path.join(os.tmpdir(), "blog-"));
@@ -39,4 +40,20 @@ test("vídeo do YouTube e imagem no texto: o formato certo passa; id torto, imag
   assert.match(com("\n![](catimba-fantasy.jpg)").erros.join(), /sem descrição/);
   assert.match(com("\n![x](nao-existe.jpg)").erros.join(), /não está na pasta/);
   fs.rmSync(path.join(DIR, "midia.md"));
+});
+
+test("o checar reprova o que a publicação recusaria: regra errada do Fantasy, arquivo acima de 8 MB, nome e pasta", () => {
+  const repo = path.join(DIR, "repo"), raiz = path.join(ARTIGOS, "..");
+  for (const p of ["scripts", "validacao"]) fs.cpSync(path.join(raiz, p), path.join(repo, p), { recursive: true });
+  fs.mkdirSync(path.join(repo, "artigos"));
+  for (const f of fs.readdirSync(ARTIGOS)) if (f.startsWith("catimba-fantasy")) fs.copyFileSync(path.join(ARTIGOS, f), path.join(repo, "artigos", f));
+  const checar = () => { const r = spawnSync(process.execPath, ["scripts/checar.mjs"], { cwd: repo, encoding: "utf8" }); return [r.status, r.stderr]; };
+  assert.deepEqual(checar(), [0, ""]);
+  fs.appendFileSync(path.join(repo, "artigos/catimba-fantasy.md"), "\nO capitão vale pontos em dobro.\n");
+  fs.writeFileSync(path.join(repo, "artigos/pesada.jpg"), Buffer.alloc(8 * 1048576 + 1));
+  fs.writeFileSync(path.join(repo, "artigos/Foto 1.jpg"), "x");
+  fs.mkdirSync(path.join(repo, "artigos/pasta"));
+  const [st, erro] = checar();
+  assert.equal(st, 1);
+  for (const re of [/capitão em dobro/, /pesada\.jpg: 9 MB/, /Foto 1\.jpg: nome fora/, /artigos\/pasta: só arquivo/]) assert.match(erro, re);
 });

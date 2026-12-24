@@ -62,8 +62,11 @@ número de usuários; lembre do +18 quando falar em jogar.
 
 **Editar:** mude o `.md` (e o `atualizado`). **Tirar do ar:** apague o `.md` ou ponha `rascunho: true`; o endereço passa a dar 404.
 **Conferir:** [`/blog/capa/publicado.json`](https://catimbascores.com.br/blog/capa/publicado.json) mostra em `conteudo` o commit
-que está no ar. Um artigo publicado com erro segura a publicação de todos até ser corrigido; rascunho com erro não.
+que está no ar. Artigo com erro fica na última
+versão boa (o motivo sai em `reprovados`); os outros seguem.
 
 Conferir no computador: `npm run checar` e `npm test` (Node 22, sem instalar nada); capas: `npm run capas` (Python + Pillow).
+
+A checagem do PR é a mesma da publicação: marca, regras do Fantasy (multiplicador, pontos, reserva), nome e peso (8 MB) de cada arquivo.
 
 A pasta `validacao/` e o `scripts/checar.mjs` são cópia exata dos do site (o `validacao/ORIGEM.json` confere): não edite aqui.
