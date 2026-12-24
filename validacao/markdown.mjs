@@ -8,6 +8,7 @@
  * Mídia no meio do texto (23/12), sempre sozinha no parágrafo: [Título](link de vídeo do YouTube) vira o vídeo (.blog-video: a
  * capa parada; o player só entra no toque, Blog.tsx; sem JS é o link) e ![descrição](arquivo.jpg) vira a imagem (.blog-imagem),
  * se o `imagem` de quem chama achar o arquivo. Fora do formato vira `erros`, nunca uma página pela metade.
+ * Tabela (23/12): linhas com | … |, a 2ª só com traços (|---|---|). Vira .blog-tabela, que rola sozinha na tela estreita.
  */
 // U+E000 é o marcador interno de código e link (inline): no texto, vira entidade
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/\uE000/g, "&#xE000;");
@@ -99,7 +100,7 @@ function inline(t) {
 // texto puro (FAQPage): sem marcação de markdown e sem as entidades do escape
 const textoPuro = (t) =>
   t.replace(LINK, "$1").replace(/\*\*([^*]+)\*\*/g, "$1").replace(/\*([^*]+)\*/g, "$1").replace(/`([^`]+)`/g, "$1")
-    .replace(/&#xE000;/g, "\uE000").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&amp;/g, "&");
+    .replace(/&#xE000;/g, "\uE000").replace(/&#124;/g, "|").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&amp;/g, "&");
 
 // "## Título ##" sem regex com .+? (o "\s*#*$" voltava a cada letra): corta os # e espaços do fim à mão
 function titulo(l) {
@@ -114,7 +115,25 @@ function titulo(l) {
 
 const LISTA = { ul: /^\s*[-*]\s+(.*)$/, ol: /^\s*\d+[.)]\s+(.*)$/ };
 
-// blocos: { tipo: "h"|"p"|"ul"|"ol"|"cit"|"hr", nivel?, fonte (texto escapado), html }
+// ── tabela ── células entre barras; \| é a barra no texto
+const LINHA_TABELA = /^\s*\|/;
+const celulas = (l) => l.trim().replace(/\\\|/g, "&#124;").replace(/^\|/, "").replace(/\|$/, "").split("|").map((c) => c.trim());
+const ehDivisoria = (l) => LINHA_TABELA.test(l ?? "") && celulas(l).every((c) => /^:?-+:?$/.test(c));
+/** Cabeçalho e linhas → { fonte, html }. 1ª coluna sem título no cabeçalho = nome de cada linha (<th scope="row">). Linha com menos ou mais
+ *  colunas que o cabeçalho é erro: a célula iria para baixo do título errado. */
+function tabela(cab, linhas, midia) {
+  for (const l of linhas) if (l.length !== cab.length) midia.erros.push(`tabela com linha de ${l.length} colunas e cabeçalho de ${cab.length}: "${textoPuro(l.join(" | ")).slice(0, 60)}"`);
+  const nomeDaLinha = !cab[0];
+  const topo = cab.map((c) => (c ? `<th scope="col">${inline(c)}</th>` : "<td></td>")).join("");
+  const corpo = linhas.map((l) => `<tr>${l.map((c, i) => (i === 0 && nomeDaLinha ? `<th scope="row">${inline(c)}</th>` : `<td>${inline(c)}</td>`)).join("")}</tr>`).join("");
+  return {
+    tipo: "tabela",
+    fonte: linhas.map((l) => l.join(", ")).join("; "),
+    html: `<div class="blog-tabela" role="region" aria-label="Tabela" tabindex="0"><table><thead><tr>${topo}</tr></thead><tbody>${corpo}</tbody></table></div>`,
+  };
+}
+
+// blocos: { tipo: "h"|"p"|"ul"|"ol"|"cit"|"hr"|"tabela", nivel?, fonte (texto escapado), html }
 function blocos(md, midia) {
   const naoSolta = (t) => IMAGEM_SOLTA.test(t.replace(/`[^`]+`/g, "")) && midia.erros.push(`imagem fora do formato: ${textoPuro(IMAGEM_SOLTA.exec(t.replace(/`[^`]+`/g, ""))[0]).slice(0, 80)}… Use ![descrição](arquivo.jpg) sozinha, com uma linha em branco antes e outra depois, e nome de arquivo sem espaço`);
   const linhas = esc(md.replace(/\r\n?/g, "\n")).split("\n");
@@ -139,6 +158,16 @@ function blocos(md, midia) {
     } else if (/^\s*(?:-{3,}|\*{3,})\s*$/.test(l)) {
       fecharPar();
       out.push({ tipo: "hr", fonte: "", html: "<hr>" });
+    } else if (LINHA_TABELA.test(l)) {
+      fecharPar();
+      const ls = [];
+      while (i < linhas.length && LINHA_TABELA.test(linhas[i])) ls.push(linhas[i++]);
+      i--;
+      if (ls.length > 2 && ehDivisoria(ls[1])) out.push(tabela(celulas(ls[0]), ls.slice(2).map(celulas), midia));
+      else {
+        midia.erros.push(`tabela fora do formato: "${textoPuro(ls[0]).slice(0, 60)}". Use o cabeçalho, uma linha |---|---| e as linhas embaixo, todas com | no começo`);
+        out.push({ tipo: "p", fonte: ls.join(" "), html: `<p>${inline(ls.join(" "))}</p>` });
+      }
     } else if (/^&gt;\s?/.test(l)) {
       fecharPar();
       const cit = [];
@@ -155,7 +184,7 @@ function blocos(md, midia) {
     } else par.push(l.trim());
   }
   fecharPar();
-  for (const b of out) if (["h", "ul", "ol", "cit"].includes(b.tipo)) naoSolta(b.fonte);
+  for (const b of out) if (["h", "ul", "ol", "cit", "tabela"].includes(b.tipo)) naoSolta(b.fonte);
   return out;
 }
 
