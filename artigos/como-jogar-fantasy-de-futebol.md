@@ -4,7 +4,7 @@ titulo_seo: "Como jogar fantasy de futebol: guia passo a passo"
 descricao: "Aprenda como jogar fantasy de futebol: escolha a sala, monte o time, defina o capitão e entenda os scouts. Guia pra iniciantes e pra quem vem do Cartola."
 slug: como-jogar-fantasy-de-futebol
 data: 2026-11-01
-atualizado: 2026-11-15
+atualizado: 2026-12-23
 autor: Equipe Catimba
 capa: como-jogar-fantasy-de-futebol.jpg
 rascunho: false
@@ -30,6 +30,8 @@ Quem joga Cartola já conhece a lógica: monta o time pra rodada do Brasileirão
 | Campeonatos | Brasileirão Série A | Brasileirão, Copa do Brasil, Champions League e ligas da Europa e das Américas |
 
 No fantasy diário, cada sala reúne de 2 a 8 jogos do mesmo dia ou horário. É o jeito de seguir jogando no meio da semana, quando tem Copa do Brasil, Champions League ou rodada na Europa.
+
+Quem prefere a disputa longa tem as [ligas clássicas do Catimba](/fantasy/ligas-classicas): um time para a temporada inteira, que soma pontos a cada rodada, com jogadores que valorizam e ligas entre amigos.
 
 ## Como jogar fantasy de futebol: o passo a passo
 
