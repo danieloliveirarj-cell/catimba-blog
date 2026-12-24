@@ -1,10 +1,10 @@
 ---
-titulo: "Como jogar Cartola FC em 2026: guia completo, da conta ao fechamento do mercado"
-titulo_seo: "Como jogar Cartola FC em 2026: guia completo e atualizado"
-descricao: "Guia do Cartola FC 2026: conta, escudo, esquema tático, capitão, reservas, tabela de scouts e horário do mercado, conferidos na fonte oficial."
+titulo: "Como jogar Cartola FC: como o jogo funcionava e onde continuar em 2027"
+titulo_seo: "Como jogar Cartola FC: como funcionava e onde jogar em 2027"
+descricao: "O Cartola FC acabou e não terá edição em 2027. Veja como o jogo funcionava, a tabela de scouts de 2026 e como continuar a liga com os amigos."
 slug: como-jogar-cartola-fc
 data: 2026-11-09
-atualizado: 2026-11-09
+atualizado: 2026-12-24
 autor: Equipe Catimba
 capa: como-jogar-cartola-fc.jpg
 tema: cartola
@@ -12,33 +12,45 @@ aviso_cartola: true
 rascunho: false
 ---
 
-O Cartola FC é o fantasy game de futebol da Globo: você monta um time com jogadores reais do Brasileirão e soma pontos conforme o que eles fazem em campo. Este guia explica **como jogar Cartola FC em 2026**, do cadastro ao fechamento do mercado, com as regras conferidas em dados oficiais do próprio jogo em 9 de novembro de 2026. Onde não deu para confirmar um número, o texto avisa.
+**Não dá mais para começar uma temporada no Cartola FC.** A Globo anunciou o encerramento em 9 de dezembro de 2026, e o jogo [não terá edição em 2027](https://exame.com/esporte/cartola-fc-chega-ao-fim-apos-21-anos-por-que-a-globo-encerrou-o-fantasy-game/). Este guia guarda as regras da última temporada e mostra como continuar a disputa com a sua turma nas **ligas clássicas** do Catimba.
 
-Um aviso antes de começar: o Cartola FC é um produto da Globo. O Catimba é outro fantasy game de futebol, independente, e não tem ligação com a Globo nem com o Cartola. Tudo o que está abaixo sobre regras vale para o Cartola; no fim, mostramos onde o Catimba se encaixa.
+O Catimba é outro fantasy game de futebol, independente, sem ligação com a Globo nem com o Cartola. As regras do Cartola abaixo foram conferidas em 9 de novembro de 2026, nos dados que o próprio jogo publicava.
 
-## O que é o Cartola FC
+## O que fazer se você queria jogar Cartola em 2027
 
-A cada rodada do Brasileirão Série A você escala **11 jogadores e 1 técnico** dentro de um orçamento em cartoletas, a moeda virtual do jogo. Cada lance dos escalados vira pontos (os scouts) e a soma do time é comparada com a dos seus adversários nas ligas. O ciclo: mercado aberto (você monta o time), mercado fechado (o time trava e você acompanha as parciais) e rodada encerrada (scouts consolidados, preços atualizados, mercado reabre).
+1. **Escolha outro fantasy de rodada.** É o formato que soma pontos ao longo do campeonato, como o Cartola fazia.
+2. **Leve a turma junto.** Combine no grupo quem continua e qual formato vocês querem.
+3. **Guarde a história da liga.** Tire prints da classificação e dos campeões enquanto o Cartola ainda abrir.
 
-## Passo 1: criar a conta e o time
+No Catimba, esse formato são as [ligas clássicas](/fantasy/ligas-classicas): você cria a liga grátis, manda o código para os amigos e os pontos somam a cada rodada. Os campeonatos Inglês, Italiano e Espanhol já estão abertos, e o Brasileirão vem em breve.
 
-O Cartola usa a **conta Globo**, gratuita. Se você já assiste a algo da Globo na internet, provavelmente já tem uma. Entre pelo site oficial (cartola.globo.com) ou pelo aplicativo, faça login e siga o cadastro do primeiro time.
+## O que muda do Cartola para o Catimba
 
-- **Nome do time e do cartoleiro:** é como você aparece nas ligas e nos rankings.
-- **Escudo e foto de perfil:** o jogo oferece escudos prontos e permite personalizar. É estético, não muda a pontuação.
-- **Perfil público:** não use dados pessoais no nome do time.
+| | Cartola FC em 2026 | Ligas clássicas do Catimba |
+|---|---|---|
+| Em 2027 | Encerrado | No ar |
+| Times por conta | Um | Até 5 grátis |
+| Escalação | 11 jogadores e 1 técnico | 11 jogadores e 1 técnico |
+| Valorização | Sim | Sim |
+| Ligas com amigos | Sim | Sim, grátis para criar |
+| Formatos | Clássica, pontos corridos e mata-mata | Os mesmos três |
+| Capitão | 1,5× | Cada liga diz se usa |
 
-As telas mudam de uma temporada para outra, então o passo a passo de cada botão fica mais atual na central de ajuda da Globo.
+O histórico da sua liga no Cartola não é importado. Também existem ligas com entrada no Catimba, e o valor aparece antes de você entrar. Veja mais em [o que muda para quem vem do Cartola](/fantasy/alternativas-ao-cartola).
 
-## Passo 2: entender o orçamento
+## Como o Cartola FC funcionava
 
-Em 2026, cada cartoleiro começa a temporada com **C$ 100** (cem cartoletas). Esse é o valor que a API oficial do jogo informa como patrimônio inicial. Se você leu em algum lugar C$ 110, é de uma versão mais antiga do jogo.
+A cada rodada do Brasileirão Série A, você escalava **11 jogadores e 1 técnico** dentro de um orçamento em cartoletas, a moeda virtual do jogo. Cada lance dos escalados virava pontos, os scouts, e a soma do time era comparada com a dos adversários nas ligas.
 
-O **preço dos jogadores muda** a cada rodada: quem pontua acima do esperado valoriza, quem decepciona desvaloriza, e seu patrimônio acompanha. Gastar tudo em três estrelas deixa o resto do time fraco; os jogadores baratos e regulares seguram a pontuação nas rodadas ruins.
+O ciclo tinha três fases: mercado aberto, para montar o time; mercado fechado, para acompanhar as parciais; e rodada encerrada, com scouts revisados e preços atualizados.
 
-## Passo 3: escolher o esquema tático
+### Orçamento e valorização
 
-O esquema define quantos jogadores de cada posição você escala. O jogo tem **sete formações**, todas com 1 goleiro e 1 técnico:
+Em 2026, cada cartoleiro começou a temporada com **C$ 100**. O preço dos jogadores mudava a cada rodada: quem pontuava acima do esperado valorizava, e quem decepcionava desvalorizava. O patrimônio do time acompanhava. Os detalhes estão no guia de [valorização no Cartola FC](/blog/valorizacao-no-cartola-fc).
+
+### Esquemas táticos
+
+O jogo tinha **sete formações**, todas com 1 goleiro e 1 técnico:
 
 | Esquema | Zagueiros | Laterais | Meias | Atacantes |
 |---|---|---|---|---|
@@ -50,40 +62,21 @@ O esquema define quantos jogadores de cada posição você escala. O jogo tem **
 | 5-3-2 | 3 | 2 | 3 | 2 |
 | 5-4-1 | 3 | 2 | 4 | 1 |
 
-Os esquemas 3-4-3 e 3-5-2 não têm laterais, e isso reduz o banco de reservas (veja abaixo). Para decidir, olhe onde estão as boas opções da rodada: se a defesa de um time forte enfrenta um ataque fraco, cinco defensores (5-3-2 ou 5-4-1) podem render mais. O 4-4-2 é o esquema padrão do jogo.
+### Capitão
 
-## Passo 4: escalar os 11, o técnico e o capitão
+O capitão tinha a pontuação multiplicada por **1,5**, para o bem e para o mal. Se fizesse 10 pontos, valia 15. Se fechasse a rodada com −3, valia −4,5.
 
-Com o esquema definido, preencha as posições pelo preço e pelo confronto. Um roteiro simples:
+### Banco de reservas
 
-1. **Confira quem joga.** Jogador suspenso, lesionado ou fora dos relacionados pontua zero. Veja o status no mercado e siga as escalações prováveis, como o [HJP Sports faz no mercado do Cartola](/blog/mercado-do-cartola-hjp-sports).
-2. **Priorize mando de campo e adversário.** Time em casa contra um rival frágil tem mais chance de gol e de jogo sem sofrer gol.
-3. **Escolha o técnico** pelo mesmo critério de confronto.
-4. **Defina o capitão.**
+O banco era opcional, com **um reserva por posição** do esquema: até cinco, ou quatro nas formações sem laterais. Se o titular não entrasse em campo, o reserva da mesma posição entrava no lugar. Havia também a [reserva de luxo](/blog/reserva-de-luxo-no-cartola-fc), que podia substituir um titular quando pontuava mais do que ele.
 
-### Capitão: pontua 1,5×
+### Fechamento do mercado
 
-O capitão tem a pontuação multiplicada por **1,5**, para o bem e para o mal: se ele fizer 10 pontos, vira 15; se levar um cartão vermelho e fechar a rodada com −3, vira −4,5. Conferimos o multiplicador recalculando a pontuação de times reais da rodada 34 de 2026 no sistema oficial: o fator bateu em 1,5 em todos. Segundo a cobertura da imprensa, o multiplicador já foi 2× em temporadas anteriores, o que explica por que muita coisa na internet ainda fala em "pontuação dobrada".
+O mercado fechava antes do primeiro jogo da rodada. Em 2026, o horário divulgado era um minuto antes do apito inicial da primeira partida. Depois disso, ninguém mexia mais no time.
 
-A regra prática: capitão é o jogador com maior chance de pontuar bastante, não o maior nome. Um atacante em boa fase contra uma defesa fraca costuma ser melhor escolha do que o craque que enfrenta um time fechado. Isso é raciocínio de escalação, não garantia de resultado: o futebol surpreende.
+## Tabela de scouts do Cartola em 2026
 
-## Passo 5: montar o banco de reservas
-
-O banco de reservas é opcional e funciona como seguro. Você pode escolher **um reserva por posição** do seu esquema, o que dá até cinco reservas (goleiro, lateral, zagueiro, meia e atacante) e quatro nos esquemas sem laterais. Se o titular não entrar em campo, o reserva da mesma posição entra no lugar automaticamente, depois que os scouts dos jogos são consolidados.
-
-Há ainda a **reserva de luxo**, uma vaga extra do banco. A ideia é que ela pode substituir um titular da mesma posição quando pontua mais do que ele. Os detalhes de como a vaga é escolhida e quando a troca acontece mudam de edição para edição: **confira na regra oficial** dentro do jogo antes de contar com ela.
-
-Dica: escolha reservas baratos que tenham chance real de jogar. Reserva que também não entra em campo não salva ninguém.
-
-## Passo 6: o fechamento do mercado
-
-O mercado fecha **antes do primeiro jogo da rodada**. Em 2026 o fechamento tem sido divulgado para um minuto antes do apito inicial da primeira partida: na rodada 35, por exemplo, o mercado fecha às 19h29 de 18 de novembro, e o primeiro jogo começa às 19h30. Não confie no "30 minutos antes" que circulava em guias antigos.
-
-Depois do fechamento você não mexe mais no time, mesmo que o seu atacante só jogue no domingo. Veja o horário exato na tela inicial do jogo e, em semanas com data FIFA ou Copa do Brasil, confira quais partidas valem: jogos adiados ou fora do bloco da rodada não contam (na rodada 35, são nove jogos válidos).
-
-## Tabela de scouts: quanto vale cada lance em 2026
-
-A pontuação vem dos scouts. Conferimos os valores abaixo comparando a pontuação oficial de milhares de atletas nas rodadas 20 a 34 de 2026 com o cálculo pela tabela: nenhuma diferença.
+Conferimos os valores comparando a pontuação oficial dos atletas nas rodadas 20 a 34 de 2026 com o cálculo pela tabela.
 
 | Scout | Pontos |
 |---|---|
@@ -107,54 +100,61 @@ A pontuação vem dos scouts. Conferimos os valores abaixo comparando a pontuaç
 | Pênalti cometido | −1 |
 | Impedimento | −0,1 |
 
-Duas leituras úteis: o jogo sem sofrer gol vale para goleiro, laterais e zagueiros do mesmo time ao mesmo tempo, e o desarme é o scout mais constante, que garante base de pontos a volantes e laterais mesmo sem gol.
+**Esta tabela é do Cartola.** Outro fantasy pode usar valores diferentes, inclusive o Catimba. Confira sempre as regras da liga em que você vai jogar. Para entender cada lance, veja o [guia de scouts do Cartola](/blog/scouts-do-cartola-fc).
 
-Para entender cada scout em detalhe, veja o [guia de scouts do Cartola do Espião do Cartola](/blog/scouts-cartola-espiao-do-cartola). Para acompanhar o time durante os jogos, leia como usar as [parciais do Cartola](/blog/parciais-cartola-cartomante-fc).
+## O que você aprendeu no Cartola e continua valendo
 
-## Ligas: onde o Cartola fica divertido
+- **Confira quem joga.** Suspenso, lesionado ou fora dos relacionados não pontua.
+- **Olhe o confronto.** Time em casa contra um rival frágil tem mais chance de gol e de jogo sem sofrer gol.
+- **Escolha o capitão pela rodada, não pelo nome.** O craque que enfrenta uma defesa fechada nem sempre é a melhor escolha.
+- **Não gaste tudo em três estrelas.** Jogador barato e regular segura a pontuação.
+- **Tenha reservas que jogam.** Reserva que não entra em campo não ajuda.
+- **Fuja do clubismo.** Escalar o time do coração contra um adversário forte costuma custar pontos.
 
-As ligas põem você contra amigos, colegas ou um grupo de WhatsApp. Há ligas clássicas (soma de pontos), pontos corridos e mata-mata. Veja a [liga clássica do Cartola com o Zuken](/blog/liga-classica-cartola-zuken) e as [ligas de Cartola do Pai Lemão e da Copa Cartola](/blog/ligas-de-cartola-pai-lemao-copa-cartola). Os limites de ligas mudam entre o plano gratuito e o PRO; confira no app.
+Nada disso garante resultado: o futebol surpreende.
 
-## Erros comuns de quem está começando
+## Como continuar a liga com os amigos no Catimba
 
-- **Clubismo:** escalar o time do coração contra um adversário forte.
-- **Capitão por nome:** o craque nem sempre é a melhor escolha da rodada.
-- **Perder o fechamento:** em rodada de meio de semana o horário muda.
+1. **Crie sua conta** e escolha um campeonato aberto nas [ligas clássicas](/fantasy/ligas-classicas).
+2. **Monte seu time** com 11 jogadores e um técnico, dentro do patrimônio.
+3. **Crie a liga** e escolha o formato: clássica, pontos corridos ou mata-mata.
+4. **Mande o código no grupo.** Cada amigo entra com o time dele.
+5. **Entre com o seu time também** e acompanhe as parciais durante os jogos.
 
-## E o Catimba, onde entra?
+Se você prefere uma disputa mais curta, as ligas diárias reúnem os jogos de um dia. O guia de [como jogar fantasy de futebol](/blog/como-jogar-fantasy-de-futebol) explica o passo a passo. Para comparar outros jogos, veja os [fantasy games no Brasil](/blog/fantasy-games-no-brasil-2026).
 
-O Catimba Fantasy é um jogo à parte, independente do Cartola e sem vínculo com a Globo. Ele funciona por salas com os jogos do dia, inclusive no meio de semana, e usa uma lógica de scouts parecida, então quem aprende o Cartola se adapta rápido. Se quiser jogar nos dias em que o Cartola está parado, veja [como jogar fantasy de futebol](/blog/como-jogar-fantasy-de-futebol) e como o [Catimba Fantasy funciona](/blog/catimba-fantasy). Para comparar outros jogos do tipo, leia os [fantasy games no Brasil em 2026](/blog/fantasy-games-no-brasil-2026). O Catimba é para maiores de 18 anos; leia os [Termos](/termos) e a página de [Jogo responsável](/jogo-responsavel) antes de jogar.
-
-## Como conferimos
-
-Em 9 de novembro de 2026 comparamos este texto com os dados que o próprio Cartola FC publica: o patrimônio inicial (C$ 100), as sete formações, o horário de fechamento da rodada 35 e, recalculando pontuações de times reais, o multiplicador do capitão (1,5×) e a tabela de scouts. O horário do mercado também foi cruzado com a matéria do ge sobre a rodada 35. Não conseguimos confirmar em texto oficial os detalhes da reserva de luxo, então ficaram de fora. Se a Globo alterar o regulamento, este artigo é atualizado.
-
-**Fonte:** regulamento e dados oficiais do Cartola FC (cartola.globo.com e api.cartola.globo.com), conferidos em 9 de novembro de 2026.
+O Catimba é para maiores de 18 anos. Leia os [Termos](/termos) e a página de [Jogo responsável](/jogo-responsavel) antes de jogar.
 
 ## Perguntas frequentes
 
-### Quantas cartoletas eu tenho para começar no Cartola FC?
+### Ainda dá para jogar Cartola FC?
 
-Em 2026, o patrimônio inicial é de C$ 100, segundo os dados oficiais do jogo. O valor muda ao longo da temporada com a valorização e a desvalorização dos jogadores que você escala.
+Não em uma nova temporada. O Cartola FC foi encerrado e não terá edição em 2027. A temporada de 2026 foi a última.
 
-### Quanto vale o capitão no Cartola FC?
+### Onde jogar no lugar do Cartola?
 
-A pontuação do capitão é multiplicada por 1,5, para o positivo e para o negativo. Em temporadas antigas era 2×, por isso ainda se fala em "pontuação dobrada". Escolha o capitão antes de o mercado fechar.
+O Catimba é uma opção: nas ligas clássicas, você cria a liga com os amigos e soma pontos rodada a rodada. Compare os campeonatos abertos em cada fantasy antes de escolher.
 
-### Quais são os esquemas táticos do Cartola FC?
+### Posso levar minha liga do Cartola para o Catimba?
 
-Há sete: 3-4-3, 3-5-2, 4-3-3, 4-4-2, 4-5-1, 5-3-2 e 5-4-1. Nos dois primeiros não há laterais, o que reduz o banco de reservas para quatro posições.
+O histórico não é importado. Você cria uma liga nova e convida os amigos por um código.
 
-### Quando o mercado do Cartola FC fecha?
+### Quanto valia o capitão no Cartola FC?
 
-Antes do primeiro jogo da rodada. Em 2026 o fechamento tem sido um minuto antes do apito inicial da primeira partida. Veja o horário exato da rodada no próprio jogo.
+Em 2026, a pontuação do capitão era multiplicada por 1,5, para o positivo e para o negativo.
 
-### O banco de reservas é obrigatório?
+### Quantas cartoletas cada time tinha no começo?
 
-Não, é opcional. Você pode escalar até um reserva por posição do esquema. Ele entra no lugar de um titular que não jogou, depois da consolidação dos scouts.
+Em 2026, o patrimônio inicial era de C$ 100.
+
+### Quais eram os esquemas táticos do Cartola FC?
+
+Eram sete: 3-4-3, 3-5-2, 4-3-3, 4-4-2, 4-5-1, 5-3-2 e 5-4-1. Os dois primeiros não tinham laterais.
 
 ### O Catimba é o mesmo que o Cartola FC?
 
-Não. O Catimba é um fantasy game de futebol independente, sem ligação com a Globo ou com o Cartola. O Catimba Fantasy é para maiores de 18 anos.
+Não. O Catimba é um fantasy game de futebol independente, no ar desde 2016, sem ligação com a Globo ou com o Cartola. É proibido para menores de 18 anos.
 
-[Monte seu time no Catimba Fantasy](/fantasy/)
+**Fontes:** dados oficiais do Cartola FC (cartola.globo.com e api.cartola.globo.com), conferidos em 9 de novembro de 2026; anúncio do encerramento, na [Exame](https://exame.com/esporte/cartola-fc-chega-ao-fim-apos-21-anos-por-que-a-globo-encerrou-o-fantasy-game/); páginas do Catimba, conferidas em 24 de dezembro de 2026.
+
+[Crie sua liga no Catimba](/fantasy/ligas-classicas)

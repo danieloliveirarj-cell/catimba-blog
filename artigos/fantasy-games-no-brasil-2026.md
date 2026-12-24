@@ -1,24 +1,25 @@
 ---
-titulo: "Fantasy games no Brasil em 2026: os principais jogos de fantasy e como escolher o seu"
-titulo_seo: "Fantasy games no Brasil em 2026: lista e como escolher"
-descricao: "Conheça os principais fantasy games disponíveis no Brasil em 2026, do futebol à Fórmula 1, e veja como escolher entre rodada, jogos do dia e ligas."
+titulo: "Fantasy games no Brasil depois do Cartola: os principais jogos e como escolher o seu"
+titulo_seo: "Fantasy games no Brasil: lista de jogos depois do Cartola"
+descricao: "O Cartola acabou. Conheça os principais fantasy games para quem joga no Brasil, do futebol à Fórmula 1, e veja como escolher o seu."
 slug: fantasy-games-no-brasil-2026
 data: 2026-10-31
-atualizado: 2026-11-06
+atualizado: 2026-12-24
 autor: Equipe Catimba
 capa: fantasy-games-no-brasil-2026.jpg
 tema: fantasy
 rascunho: false
 ---
 
-Fantasy game é o jogo em que você monta um time com atletas reais e pontua conforme o desempenho deles nas partidas: gol, assistência, desarme, defesa. No Brasil, o formato ficou famoso com o Cartola, mas hoje existem opções para quase todo calendário e esporte. Reunimos aqui os principais **fantasy games disponíveis no Brasil em 2026** e o que observar antes de escolher.
+Fantasy game é o jogo em que você monta um time com atletas reais e pontua conforme o desempenho deles nas partidas: gol, assistência, desarme, defesa. No Brasil, o formato ficou famoso com o Cartola, que [foi encerrado e não terá edição em 2027](https://exame.com/esporte/cartola-fc-chega-ao-fim-apos-21-anos-por-que-a-globo-encerrou-o-fantasy-game/). Quem quer manter a liga dos amigos ainda tem onde jogar: no Catimba, por exemplo, as **ligas clássicas** somam pontos a cada rodada, como o cartoleiro está acostumado. Reunimos aqui os principais **fantasy games no Brasil** e o que observar antes de escolher.
 
-Este blog é do **Catimba**, fantasy game de futebol brasileiro no ar há 10 anos, desde 2016. Por isso, ele aparece primeiro na lista. Os demais estão descritos com o que cada um oferece, a partir das informações públicas de cada jogo em outubro de 2026.
+Este blog é do **Catimba**, fantasy game de futebol brasileiro no ar há 10 anos, desde 2016. Por isso, ele aparece primeiro na lista. Os demais estão descritos com o que cada um oferece, a partir das informações públicas de cada jogo em outubro de 2026. As partes sobre o Catimba e o Cartola foram atualizadas em 24 de dezembro de 2026.
 
 ## Como escolher um fantasy game
 
-Antes de baixar ou se cadastrar, vale responder quatro perguntas:
+Antes de baixar ou se cadastrar, vale responder cinco perguntas:
 
+- **Você joga com uma turma?** Veja se dá para criar uma liga só dos amigos e em quais formatos.
 - **Quando você quer jogar?** Alguns fantasy games seguem a rodada do campeonato (uma escalação por semana). Outros montam disputas com os jogos de cada dia.
 - **Quais campeonatos você acompanha?** Brasileirão, Libertadores, ligas europeias, Copa do Mundo, ou outros esportes como NBA e Fórmula 1.
 - **Como você prefere disputar?** Ranking geral, ligas entre amigos, mata-mata ou ligas de fantasy abertas a outros jogadores.
@@ -28,26 +29,26 @@ Antes de baixar ou se cadastrar, vale responder quatro perguntas:
 
 ### Catimba Fantasy
 
-O **Catimba Fantasy** é o fantasy dos jogos do dia: cada data com partidas vira uma sala, e você monta o time com os jogadores daquelas partidas, dentro de um orçamento. Tem capitão que pontua 1,5×, substituição automática com reservas e parciais ao vivo. Cobre Brasileirão, Copa do Brasil, Libertadores, Sul-Americana e principais ligas da Europa, e funciona direto no navegador.
+O Catimba tem dois jeitos de jogar, e os dois funcionam direto no navegador:
 
-Para quem joga Cartola, o Catimba também reúne **dicas do Cartola**, **prováveis do Cartola**, parciais ao vivo e **ligas de Cartola** entre cartoleiros. Proibido para menores de 18 anos.
+- **Ligas clássicas:** um time para a temporada inteira, que soma pontos a cada rodada. Os jogadores valorizam, e você pode criar sua liga grátis com os amigos: clássica, pontos corridos ou mata-mata. São até 5 times grátis por conta. Os campeonatos Inglês, Italiano e Espanhol já estão abertos, e o Brasileirão vem em breve. Veja as [ligas clássicas](/fantasy/ligas-classicas).
+- **Ligas diárias:** cada data com partidas vira uma sala, e você monta o time com os jogadores daquelas partidas, dentro de um orçamento igual para todos. Tem ligas com capitão que pontua 1,5×, substituição automática com reservas e parciais ao vivo. Cobrem Brasileirão, Copa do Brasil, Libertadores, Sul-Americana e principais ligas da Europa, conforme a agenda.
 
-- **Formato:** jogos do dia e ligas
+Proibido para menores de 18 anos.
+
+- **Formato:** rodada e jogos do dia
 - **Onde:** [catimbascores.com.br](https://catimbascores.com.br)
-
-### Cartola
-
-O Cartola é o fantasy game do Grupo Globo, criado em 2005 e o mais conhecido do país. A disputa segue as rodadas do Brasileirão Série A: você escala uma vez por rodada, acompanha a pontuação e disputa ligas com amigos ou o ranking nacional. Em 2026, ganhou também uma versão para a Copa do Mundo.
-
-- **Formato:** rodada do Brasileirão
-- **Onde:** aplicativo e site do Cartola
 
 ### Sofascore Fantasy
 
-Dentro do aplicativo de estatísticas Sofascore, o fantasy usa as notas e os dados de desempenho do próprio Sofascore, com dezenas de métricas por jogador. Tem competição do Brasileirão e de outros campeonatos.
+Dentro do aplicativo de estatísticas Sofascore, o fantasy usa as notas e os dados de desempenho do próprio Sofascore, com dezenas de métricas por jogador. Em outubro de 2026, tinha competição do Brasileirão e de outros campeonatos. Confira no aplicativo quais seguem abertas em 2027.
 
 - **Formato:** rodada, com pontuação baseada nas notas do Sofascore
 - **Onde:** aplicativo Sofascore
+
+### O que saiu da lista: Cartola FC
+
+O Cartola era o fantasy game do Grupo Globo, criado em 2005 e o mais conhecido do país. A disputa seguia as rodadas do Brasileirão Série A. A Globo anunciou o encerramento em 9 de dezembro de 2026, e a temporada de 2026 foi a última. Veja [o que muda para quem vem do Cartola](/fantasy/alternativas-ao-cartola).
 
 ## Fantasy de futebol internacional
 
@@ -71,9 +72,9 @@ Modos e campeonatos mudam de uma temporada pra outra, e listas antigas nem sempr
 
 ## Rodada ou jogos do dia: qual combina com você?
 
-Se você gosta de acompanhar um campeonato inteiro e pensar a escalação com calma durante a semana, o formato de **rodada** (como o Cartola) é o caminho. Se a sua vontade de escalar não espera o fim de semana, um **fantasy dos jogos do dia** (como o Catimba Fantasy) deixa jogar praticamente todo dia, com Copa do Brasil, Libertadores e jogos europeus no meio da semana.
+Se você gosta de acompanhar um campeonato inteiro e pensar a escalação com calma durante a semana, o formato de **rodada** é o caminho. É como o Cartola funcionava e como funcionam as ligas clássicas do Catimba. Se a sua vontade de escalar não espera o fim de semana, um **fantasy dos jogos do dia** (como as ligas diárias do Catimba) deixa jogar praticamente todo dia, com Copa do Brasil, Libertadores e jogos europeus no meio da semana.
 
-Muitos cartoleiros jogam os dois: o Cartola na rodada e o Catimba Fantasy nos dias sem rodada. [Veja como funciona o Catimba Fantasy](/blog/catimba-fantasy).
+Dá para combinar os dois: a liga clássica com a turma na rodada e as ligas diárias nos outros dias. [Veja como funciona o Catimba Fantasy](/blog/catimba-fantasy).
 
 ## Perguntas frequentes
 
@@ -81,9 +82,13 @@ Muitos cartoleiros jogam os dois: o Cartola na rodada e o Catimba Fantasy nos di
 
 É um jogo em que você monta uma equipe com atletas reais e ganha pontos conforme o desempenho deles nas partidas de verdade. Os pontos dependem dos scouts: gols, assistências, desarmes, defesas e outros.
 
-### Qual é o fantasy game de futebol mais conhecido do Brasil?
+### O Cartola ainda existe?
 
-O Cartola, do Grupo Globo, que segue as rodadas do Brasileirão desde 2005.
+Não para 2027. A Globo anunciou em 9 de dezembro de 2026 que o Cartola FC não terá nova edição.
+
+### Qual fantasy jogar no lugar do Cartola?
+
+Procure um que some pontos rodada a rodada e tenha ligas entre amigos. No Catimba, esse formato são as [ligas clássicas](/fantasy/ligas-classicas). Compare os campeonatos abertos em cada jogo antes de escolher.
 
 ### Existe fantasy game com os jogos do dia?
 
@@ -97,4 +102,4 @@ Depende do jogo. O Catimba Fantasy funciona direto no navegador, inclusive no ce
 
 Varia de plataforma para plataforma. No Catimba, é preciso ter pelo menos 18 anos.
 
-[Monte seu time no Catimba Fantasy](https://catimbascores.com.br/fantasy/)
+[Crie sua liga com os amigos](/fantasy/ligas-classicas)

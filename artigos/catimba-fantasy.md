@@ -1,39 +1,58 @@
 ---
-titulo: "Catimba Fantasy: muito além do Brasileirão, o fantasy que segue fazendo história em 2026"
-titulo_seo: "Catimba Fantasy: o fantasy de futebol além do Brasileirão"
-descricao: "Conheça o Catimba Fantasy: monte seu time com os jogos do dia, do Brasileirão à Libertadores e aos europeus. Veja como funciona, a pontuação e as ligas."
+titulo: "Catimba Fantasy: crie sua liga com os amigos e jogue a temporada inteira"
+titulo_seo: "Catimba Fantasy: sua liga de futebol com os amigos"
+descricao: "Conheça o Catimba Fantasy: monte seu time, crie a liga com os amigos e some pontos a cada rodada. Veja os formatos, as regras e como começar."
 slug: catimba-fantasy
 data: 2026-10-29
-atualizado: 2026-11-15
+atualizado: 2026-12-24
 autor: Equipe Catimba
 capa: catimba-fantasy.jpg
 tema: fantasy
 rascunho: false
 ---
 
-O **Catimba Fantasy** é o fantasy dos jogos do dia, com um jogo próprio: escalação por sala, ligas entre cartoleiros e disputas que vão muito além do Brasileirão.
+No **Catimba Fantasy**, você monta um time, cria uma liga com os amigos e soma pontos a cada rodada, até o fim da temporada. São as [ligas clássicas](/fantasy/ligas-classicas), o formato que o cartoleiro conhece. E, para quem quer escalar também no meio da semana, existem as ligas diárias.
 
-## O FANTASY QUE NÃO PARA QUANDO A RODADA ACABA
+## A LIGA DOS AMIGOS CONTINUA
 
-Pra quem não quer parar de jogar depois que a rodada do Cartola FC termina, o futebol continua: tem jogo no meio da semana, tem **Libertadores**, **Copa do Brasil** e as principais ligas da Europa. A vontade de escalar não precisa dar pausa.
+O Cartola FC foi encerrado e não terá edição em 2027. A rivalidade do grupo não precisa acabar junto. O Catimba é um fantasy independente, no ar há **10 anos, desde 2016**, e tem ligas clássicas para a turma continuar disputando.
 
-O Catimba está no ar há **10 anos, desde 2016**, e oferece pra quem ama futebol uma experiência própria: o Catimba Fantasy.
+- **Um time para a temporada:** os pontos somam rodada a rodada.
+- **Liga com os amigos:** você cria a sua grátis e chama a turma por um código.
+- **Jogadores que valorizam:** o preço muda de uma rodada para outra, e o seu patrimônio acompanha.
+- **Até 5 times grátis por conta:** dá para usar um na liga da família e outro na liga do trabalho.
+- **Sem limite por clube:** escale quantos jogadores do mesmo time quiser, dentro do patrimônio.
 
-## O QUE DIFERENCIA O CATIMBA FANTASY DO CARTOLA?
+Os campeonatos **Inglês, Italiano e Espanhol** já estão abertos. O **Brasileirão** vem em breve.
 
-O Cartola concentra as disputas nas rodadas do Brasileirão Série A. O Catimba Fantasy vai além e deixa você jogar ao longo da semana inteira.
+## TRÊS JEITOS DE DISPUTAR COM A TURMA
 
-- **Escalação por sala:** cada sala reúne de 2 a 8 jogos do mesmo dia ou horário.
-- **Vários campeonatos:** Brasileirão, Copa do Brasil, Libertadores, Sul-Americana, campeonatos europeus e torneios de seleções.
-- **Jogadores e mercado de cada sala:** cada competição tem os seus jogadores e o seu orçamento.
-- **Você escolhe onde jogar:** entra nas salas que quiser, monta a escalação e enfrenta os outros cartoleiros inscritos.
-- **Regras claras antes da bola rolar:** cada sala mostra o formato e os critérios de classificação desde o começo.
+| Formato | Como funciona | Combina com |
+|---|---|---|
+| Clássica | Vence quem soma mais pontos no período | Grupo grande, que gosta de regularidade |
+| Pontos corridos | Um adversário por rodada; vitória vale 3 pontos | Amigos que gostam de confronto direto |
+| Mata-mata | Quem faz menos pontos sai | Disputa curta e com emoção |
 
-A grande diferença é a liberdade de jogar praticamente todo dia, sem esperar a próxima rodada do Brasileirão.
+A clássica pode valer por rodada, mês, turno ou temporada. Se o grupo costuma desanimar no meio do ano, comece pela mensal.
 
-## COMO FUNCIONA A PONTUAÇÃO?
+## COMO CRIAR A LIGA COM OS AMIGOS
 
-Se você já joga Cartola FC, vai se sentir em casa.
+1. **Crie sua conta** no Catimba, pelo navegador do celular.
+2. **Escolha o campeonato e monte seu time:** 11 jogadores e 1 técnico.
+3. **Crie a liga** e defina o formato, o período e se ela usa capitão.
+4. **Entre com o seu time e mande o código no grupo.** Cada amigo entra com o time dele.
+
+Esqueceu de escalar? O time da rodada anterior é repetido.
+
+## E QUANDO NÃO TEM RODADA?
+
+Aí entram as **ligas diárias**. Cada sala reúne de 2 a 8 jogos do mesmo dia ou horário, e a disputa termina quando esses jogos acabam. Tem Brasileirão, Copa do Brasil, Libertadores, Sul-Americana, campeonatos europeus e torneios de seleções, conforme a agenda.
+
+Uma não atrapalha a outra: você mantém a liga clássica com a turma e entra nas diárias quando quiser.
+
+## REGRAS DAS LIGAS DIÁRIAS
+
+Nas ligas clássicas, cada liga mostra as próprias regras. A lista abaixo vale para as diárias.
 
 - **Scouts:** gols, assistências, finalizações, desarmes, defesas, cartões e gols sofridos fazem o jogador ganhar ou perder pontos. O Catimba tem a sua própria tabela de pontuação.
 - **Capitão:** nas ligas com capitão, o jogador escolhido pontua **1,5×**, e o time só salva com o capitão marcado. Acertar o capitão pode decidir a sua colocação.
@@ -41,17 +60,12 @@ Se você já joga Cartola FC, vai se sentir em casa.
 - **Reserva de ouro:** nas ligas com esse recurso, é o reserva que você marca com a estrela. Se fizer mais pontos que o titular da mesma posição com menos pontos, entra no lugar dele automaticamente. Nessas ligas, o time só salva com ele marcado.
 - **Substituição automática:** você escala 1 reserva por posição do esquema (5 com laterais, 4 nos esquemas sem lateral). Se um titular não começar jogando, vale a maior pontuação entre ele e o reserva da mesma posição.
 - **Parciais ao vivo:** você acompanha a pontuação durante os jogos. Quando as partidas da sala terminam, os scouts são revisados e a pontuação final é confirmada.
-
-## TIPOS DE LIGAS E REGRAS BÁSICAS
-
 - **Com ou sem capitão:** escolha se prefere jogar com um capitão que pontua mais ou numa disputa sem essa vantagem.
 - **Limitadas ou ilimitadas:** algumas ligas aceitam um número definido de times; outras deixam você montar quantas equipes quiser.
 - **Montagem do time:** 11 titulares, 1 técnico e 1 reserva por posição do esquema (5 com laterais, 4 sem lateral), dentro do orçamento da sala. O orçamento é igual pra todo mundo.
 - **Fechamento da sala:** dá pra mexer na escalação até a sala fechar. Depois disso o time fica definido, com exceção das substituições automáticas.
 - **Mais de um time:** quer testar estratégias diferentes? Monte várias equipes na mesma sala e jogue em quantas salas quiser, respeitando as regras de cada liga.
 - **Jogo adiado ou cancelado:** dependendo do caso, a sala pode ser cancelada.
-
-Com partidas de vários campeonatos ao longo da semana, o Catimba Fantasy junta estratégia, competição e a emoção de acompanhar o futebol em tempo real.
 
 ## DEZ ANOS DE HISTÓRIA, DE RODADA EM RODADA
 
@@ -65,25 +79,33 @@ O Catimba é feito pela equipe do Catimba, no ar desde 2016. Antes de jogar, lei
 
 ## PERGUNTAS FREQUENTES
 
-### Preciso ter conta no Cartola pra jogar?
+### O Catimba Fantasy depende do Cartola?
 
-Não. O Catimba Fantasy tem o seu próprio sistema de escalação, independente do Cartola FC. Só as ligas que usam a pontuação do Cartola pedem uma conta no Cartola.
+Não. O Catimba Fantasy é um jogo independente, com escalação e pontuação próprias. O fim do Cartola FC não muda nada nele.
+
+### Dá pra jogar a temporada inteira com os amigos?
+
+Dá, nas [ligas clássicas](/fantasy/ligas-classicas). Você cria a liga, escolhe entre clássica, pontos corridos e mata-mata e manda o código no grupo.
+
+### Quais campeonatos estão abertos nas ligas clássicas?
+
+Inglês, Italiano e Espanhol. O Brasileirão vem em breve.
 
 ### Posso escalar mais de um time?
 
-Pode. Você monta várias equipes na mesma sala e participa de quantas salas quiser, respeitando os limites de cada liga. Cada time inscrito disputa a sua própria classificação.
+Pode. Nas ligas clássicas, são até 5 times grátis por conta. Nas diárias, você monta várias equipes na mesma sala, respeitando os limites de cada liga.
 
 ### Quantos jogadores preciso escalar?
 
-11 titulares, 1 técnico e 1 reserva por posição do esquema (5 com laterais, 4 nos esquemas sem lateral), tudo dentro do orçamento da sala.
+São 11 jogadores e 1 técnico. Nas ligas clássicas, o banco é opcional. Nas diárias, você também escala 1 reserva por posição do esquema.
 
 ### Até quando posso mudar a escalação?
 
-Quantas vezes quiser até a sala fechar. Depois disso o mercado fecha e o time não pode mais ser alterado.
+Quantas vezes quiser, até o fechamento do mercado da rodada, nas clássicas, ou da sala, nas diárias.
 
 ### E se um jogador escalado não entrar em campo?
 
-Sem problema: o Catimba Fantasy tem substituição automática. Se um titular não começar jogando, vale a maior pontuação entre ele e o reserva da mesma posição. Se o titular nem entrar em campo e o reserva fizer 6, vale 6.
+Nas ligas diárias, a substituição é automática. Se um titular não começar jogando, vale a maior pontuação entre ele e o reserva da mesma posição. Se o titular nem entrar em campo e o reserva fizer 6, vale 6.
 
 ### Existe idade mínima pra jogar?
 
@@ -96,11 +118,9 @@ Pode. O Catimba Fantasy funciona direto no site, inclusive no celular. Não prec
 ## COMO COMEÇAR A JOGAR?
 
 1. **Crie sua conta** em catimbascores.com.br.
-2. **Monte seu time:** escolha uma sala, analise os confrontos e escale seus jogadores dentro do orçamento.
-3. **Entre na disputa:** escolha uma liga, confirme a participação e acompanhe as parciais durante os jogos.
+2. **Monte seu time** em um dos campeonatos abertos.
+3. **Crie a liga, chame os amigos** e acompanhe a classificação a cada rodada.
 
-Agora é só torcer pelos seus jogadores e acompanhar os scouts. ⚽
+**Catimba Fantasy: a sua liga, os seus amigos e uma nova disputa a cada rodada.** ⚽
 
-**Catimba Fantasy: muito além do Brasileirão. Futebol o ano inteiro, emoção e disputa a cada rodada.**
-
-[Monte seu time no Catimba Fantasy](https://catimbascores.com.br/fantasy/)
+[Crie sua liga com os amigos](/fantasy/ligas-classicas)
