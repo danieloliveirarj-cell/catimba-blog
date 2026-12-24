@@ -193,14 +193,14 @@ function secaoFaq(bs, i, faq) {
   const titulo = bs[i];
   const cards = [];
   let j = i + 1;
-  for (; j < bs.length && !(bs[j].tipo === "h" && bs[j].nivel === 2); j++) {
+  for (; j < bs.length && !bs[j].cta && !(bs[j].tipo === "h" && bs[j].nivel === 2); j++) {
     if (bs[j].tipo === "h") cards.push({ pergunta: bs[j], resposta: [] });
     else cards.at(-1)?.resposta.push(bs[j]);
   }
   for (const c of cards) faq.push({ pergunta: textoPuro(c.pergunta.fonte), resposta: c.resposta.map((b) => textoPuro(b.fonte)).filter(Boolean).join(" ") });
   const html =
     `<section class="blog-faq" aria-labelledby="perguntas-frequentes"><h2 id="perguntas-frequentes">${inline(titulo.fonte)}</h2>` +
-    `<div class="blog-faq-cards" tabindex="0">${cards.map((c) => `<div class="blog-faq-card"><h3>${inline(c.pergunta.fonte)}</h3>${c.resposta.map((b) => b.html).join("")}</div>`).join("")}</div></section>`;
+    `<div class="blog-faq-cards">${cards.map((c) => `<div class="blog-faq-card"><h3>${inline(c.pergunta.fonte)}</h3>${c.resposta.map((b) => b.html).join("")}</div>`).join("")}</div></section>`;
   return { html, fim: j };
 }
 
@@ -213,7 +213,8 @@ export function artigoParaHtml(md, { imagem = (a) => ({ erro: `imagem "${a}" nã
   const soLink = ultimo?.tipo === "p" && SO_LINK.exec(ultimo.fonte);
   if (soLink) {
     const a = link(inline(soLink[1]), soLink[2], "blog-botao");
-    if (a.startsWith("<a")) ultimo.html = `<p class="blog-cta">${a}</p>`;
+    // `cta`: fecha a seção de perguntas, senão o botão cairia dentro do último cartão (8 de 15 artigos, 23/12)
+    if (a.startsWith("<a")) Object.assign(ultimo, { cta: true, html: `<p class="blog-cta">${a}</p>` });
   }
   const faq = [];
   const html = [];

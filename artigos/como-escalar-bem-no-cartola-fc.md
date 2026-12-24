@@ -7,6 +7,8 @@ data: 2026-11-09
 atualizado: 2026-11-09
 autor: Equipe Catimba
 capa: como-escalar-bem-no-cartola-fc.jpg
+tema: cartola
+aviso_cartola: true
 rascunho: false
 ---
 

@@ -7,6 +7,7 @@ data: 2026-11-09
 atualizado: 2026-11-09
 autor: Equipe Catimba
 capa: 10-temporadas-de-fantasy-catimba.jpg
+tema: fantasy
 rascunho: true
 ---
 

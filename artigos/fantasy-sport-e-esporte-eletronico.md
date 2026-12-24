@@ -7,6 +7,7 @@ data: 2026-11-09
 atualizado: 2026-11-09
 autor: Equipe Catimba
 capa: fantasy-sport-e-esporte-eletronico.jpg
+tema: fantasy
 rascunho: true
 ---
 

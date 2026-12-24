@@ -7,6 +7,7 @@ data: 2026-10-29
 atualizado: 2026-11-15
 autor: Equipe Catimba
 capa: catimba-fantasy.jpg
+tema: fantasy
 rascunho: false
 ---
 

@@ -7,6 +7,7 @@ data: 2026-10-31
 atualizado: 2026-11-06
 autor: Equipe Catimba
 capa: fantasy-games-no-brasil-2026.jpg
+tema: fantasy
 rascunho: false
 ---
 
