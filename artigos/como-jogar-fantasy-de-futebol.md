@@ -4,7 +4,7 @@ titulo_seo: "Como jogar fantasy de futebol: guia passo a passo"
 descricao: "Aprenda como jogar fantasy de futebol: escolha a sala, monte o time, defina o capitão e entenda os scouts. Guia pra iniciantes e pra quem vem do Cartola."
 slug: como-jogar-fantasy-de-futebol
 data: 2026-11-01
-atualizado: 2026-11-06
+atualizado: 2026-11-15
 autor: Equipe Catimba
 capa: como-jogar-fantasy-de-futebol.jpg
 rascunho: false
@@ -39,15 +39,17 @@ Abra o [Catimba Fantasy](/fantasy/) e veja as salas do dia. Cada uma mostra os j
 
 ### 2. Monte o time dentro das regras
 
-Você escala **11 titulares, 1 técnico e 5 reservas**, um reserva por posição, usando o orçamento da sala. Só entram jogadores das partidas daquela sala, e o preço de cada um varia por campeonato. Como o orçamento é igual pra todo mundo, a disputa é de escolha, não de quem tem mais saldo acumulado.
+Você escala **11 titulares, 1 técnico e 1 reserva por posição do esquema**: 5 reservas com laterais, 4 nos esquemas sem lateral (o técnico não tem reserva). Tudo usando o orçamento da sala. Só entram jogadores das partidas daquela sala, e o preço de cada um varia por campeonato. Como o orçamento é igual pra todo mundo, a disputa é de escolha, não de quem tem mais saldo acumulado.
 
 ### 3. Defina o capitão
 
-Nas ligas com capitão, o jogador escolhido pontua **1,5×**. É a decisão que mais mexe na classificação: um capitão que faz gol carrega o time; um que passa em branco pesa. Nas ligas sem capitão, todo mundo pontua igual.
+Nas ligas com capitão, o jogador escolhido pontua **1,5×**, e o time só salva com o capitão marcado. É a decisão que mais mexe na classificação: um capitão que faz gol carrega o time; um que passa em branco pesa. Nas ligas sem capitão, todo mundo pontua igual.
+
+Algumas ligas também têm **vice-capitão**, que pontua **1,25×**, e **reserva de ouro**: o reserva que você marca com a estrela. Se ele fizer mais pontos que o titular da mesma posição com menos pontos, entra no lugar dele automaticamente, e no lugar do capitão ou do vice herda o 1,5× ou o 1,25×. Nessas ligas, o time só salva com o vice e o reserva de ouro marcados.
 
 ### 4. Confira os reservas
 
-O reserva entra se o titular da mesma posição não jogar, desde que o reserva não tenha pontuação negativa. Escale reservas que têm chance real de entrar em campo: é o seu seguro contra a escalação de última hora.
+Se o titular não começar jogando, vale a maior pontuação entre ele e o reserva da mesma posição: se ele entrar no fim e fizer 2 e o reserva fizer 6, vale 6. Escale reservas que têm chance real de entrar em campo: é o seu seguro contra a escalação de última hora.
 
 ### 5. Acompanhe ao vivo
 
@@ -59,7 +61,7 @@ A pontuação vem dos **scouts**, os lances registrados de cada jogador. Os prin
 
 - **Gol:** +8
 - **Assistência:** +5
-- **Jogo sem sofrer gol (goleiro, zagueiro e lateral):** +5
+- **Jogo sem sofrer gol (goleiro, lateral e zagueiro):** +5
 - **Defesa de pênalti:** +8
 - **Defesa do goleiro:** +1,3
 - **Desarme:** +1
@@ -69,7 +71,7 @@ A pontuação vem dos **scouts**, os lances registrados de cada jogador. Os prin
 
 Também contam finalizações, faltas sofridas e cometidas, interceptações, impedimentos e gols sofridos. A tabela completa fica na aba de regras de cada sala, e ela vale sobre esta lista se houver diferença (valores conferidos em novembro de 2026). Os scouts valem no tempo normal e na prorrogação; disputa de pênaltis não conta.
 
-Repare em duas coisas. Primeiro: o jogo sem sofrer gol vale pro goleiro, os zagueiros e os laterais do mesmo time ao mesmo tempo, então escalar a defesa de um time que não costuma levar gol é uma estratégia, não um palpite. Segundo: o desarme é constante. Um volante ou lateral que desarma muito garante pontos mesmo quando o time não marca. É o que o [Espião do Cartola explica nos scouts do Cartola](/blog/scouts-cartola-espiao-do-cartola).
+Repare em duas coisas. Primeiro: o jogo sem sofrer gol vale pro goleiro, os laterais e os zagueiros do mesmo time ao mesmo tempo, então escalar a defesa de um time que não costuma levar gol é uma estratégia, não um palpite. Segundo: o desarme é constante. Um volante ou lateral que desarma muito garante pontos mesmo quando o time não marca. É o que o [Espião do Cartola explica nos scouts do Cartola](/blog/scouts-cartola-espiao-do-cartola).
 
 ## Dicas pra primeira escalação
 
@@ -99,7 +101,7 @@ O Catimba Fantasy é para maiores de 18 anos. Antes de começar, leia os [Termos
 
 ### Como jogar fantasy de futebol pela primeira vez?
 
-Crie sua conta no Catimba, escolha uma sala com os jogos do dia, monte 11 titulares, 1 técnico e 5 reservas dentro do orçamento e defina o capitão. Depois é só acompanhar as parciais. Proibido para menores de 18 anos.
+Crie sua conta no Catimba, escolha uma sala com os jogos do dia, monte 11 titulares, 1 técnico e os reservas (1 por posição do esquema) dentro do orçamento e marque o capitão nas ligas com capitão. Depois é só acompanhar as parciais. Proibido para menores de 18 anos.
 
 ### Preciso jogar Cartola pra entender o Catimba Fantasy?
 
@@ -107,7 +109,7 @@ Não. Quem joga Cartola se adapta rápido, porque a lógica de scouts é parecid
 
 ### Quanto vale o capitão no fantasy de futebol?
 
-Nas ligas com capitão do Catimba Fantasy, o capitão pontua 1,5×. Nas ligas sem capitão, todos os jogadores pontuam igual.
+Nas ligas com capitão do Catimba Fantasy, o capitão pontua 1,5× e o time só salva com ele marcado. Nas ligas com vice-capitão, o vice pontua 1,25×. Nas ligas sem capitão, todos os jogadores pontuam igual.
 
 ### Quais campeonatos têm sala no fantasy diário?
 

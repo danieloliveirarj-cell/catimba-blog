@@ -1,8 +1,8 @@
-# Versões leves da capa de cada artigo (artigos/): AVIF e WebP em 600, 900 e 1200 de largura, pro <picture> do site.
+# Versões leves da capa e das imagens do texto de cada artigo (artigos/): AVIF e WebP em 600, 900 e 1200 de largura, pro <picture> do site.
 # O nome leva o hash da capa (<capa>-<hash>-<largura>.<formato>): capa trocada sem rodar isto = o site usa o JPEG, nunca
 # a capa velha. Capa que já tem as 6 versões do hash dela fica como está. O CI roda isto no PR e sobe as versões.
 #   python3 scripts/capas.py
-import glob, hashlib, os
+import glob, hashlib, os, re
 from PIL import Image
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -14,9 +14,11 @@ for capa in sorted(glob.glob(os.path.join(ARTIGOS, "*.jpg")) + glob.glob(os.path
     base = os.path.splitext(os.path.basename(capa))[0]
     with open(capa, "rb") as f:
         h = hashlib.sha256(f.read()).hexdigest()[:8]
-    for velho in glob.glob(os.path.join(ARTIGOS, f"{base}-*-*.avif")) + glob.glob(os.path.join(ARTIGOS, f"{base}-*-*.webp")):
-        if f"-{h}-" not in os.path.basename(velho):
-            os.remove(velho)
+    # só as versões DESTA imagem: com <capa>.jpg e <capa>-2.jpg, um curinga solto apagava as da 2ª
+    for nome in os.listdir(ARTIGOS):
+        m = re.fullmatch(re.escape(base) + r"-([0-9a-f]{8})-\d+\.(?:avif|webp)", nome)
+        if m and m.group(1) != h:
+            os.remove(os.path.join(ARTIGOS, nome))
     destinos = [(l, ext, fmt, op, os.path.join(ARTIGOS, f"{base}-{h}-{l}.{ext}")) for l in LARGURAS for ext, fmt, op in FORMATOS]
     if all(os.path.exists(d[-1]) for d in destinos):
         continue

@@ -8,23 +8,42 @@ import { createHash } from "node:crypto";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import path from "node:path";
 import { furosDaMarca, textoDoHtml } from "./guarda.mjs";
-import { artigoParaHtml } from "./markdown.mjs";
+import { LARGURAS_IMAGEM, artigoParaHtml, miniaturaDe, semEnderecoDeVideo } from "./markdown.mjs";
 
 const CAMPOS = ["titulo", "descricao", "slug", "data", "atualizado", "autor", "capa"];
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const DIA = /^\d{4}-\d{2}-\d{2}$/;
 const RESERVADOS = new Set(["capa", "sitemap", "health"]);
 const CAPA = { largura: 1200, altura: 675 };
+// imagem no meio do texto: nítida na coluna do artigo (640 px) e nunca mais alta que 2 larguras; o peso é o do arquivo original,
+// que é a reserva das versões leves
+const IMAGEM = { min: 600, max: 2400, proporcao: 2, bytes: 1024 * 1024 };
 // teto do .md antes de qualquer conta: a validação é síncrona (roda na carga do servidor)
 export const MAX_ARTIGO = 200 * 1024;
 // versões leves da capa (blog-capas.py): <capa>-<hash da capa>-<largura>.<formato>; faltou uma, o artigo fica no JPEG
-export const LARGURAS_CAPA = [600, 900, 1200];
+export const LARGURAS_CAPA = LARGURAS_IMAGEM;
 export const FORMATOS_CAPA = ["avif", "webp"];
 function versoesDaCapa(capa, bytes, dir) {
   const h = createHash("sha256").update(bytes).digest("hex").slice(0, 8);
   const base = capa.replace(/\.[a-z]+$/, "");
   const nomes = Object.fromEntries(FORMATOS_CAPA.map((f) => [f, LARGURAS_CAPA.map((l) => `${base}-${h}-${l}.${f}`)]));
   return Object.values(nomes).flat().every((n) => existsSync(path.join(dir, n))) ? nomes : null;
+}
+
+/** Imagem do meio do texto: { largura, altura, capas } ou { erro }. Arquivo da própria pasta, nunca um endereço. */
+export function lerImagem(arquivo, dir) {
+  const erro = (m) => ({ erro: `imagem "${arquivo}" ${m}` });
+  if (!/^[a-z0-9][a-z0-9._-]*\.(?:jpe?g|png|webp)$/.test(arquivo)) return erro("tem que ser um arquivo .jpg, .png ou .webp da pasta do artigo, com nome só de a-z, 0-9 e hífen");
+  const f = path.join(dir, arquivo);
+  if (!existsSync(f)) return erro("não está na pasta do artigo");
+  const peso = statSync(f).size;
+  if (peso > IMAGEM.bytes) return erro(`tem ${Math.ceil(peso / 1024)} KB (máx. ${IMAGEM.bytes / 1024} KB)`);
+  const bytes = readFileSync(f);
+  const t = tamanhoImagem(bytes);
+  if (!t) return erro("não abre como .jpg, .png ou .webp");
+  if (t.largura < IMAGEM.min || t.largura > IMAGEM.max || t.altura > IMAGEM.max || t.altura > t.largura * IMAGEM.proporcao)
+    return erro(`tem ${t.largura}×${t.altura} (largura de ${IMAGEM.min} a ${IMAGEM.max}, altura até ${IMAGEM.max} e até ${IMAGEM.proporcao} vezes a largura)`);
+  return { ...t, capas: versoesDaCapa(arquivo, bytes, dir) };
 }
 
 export function lerFrontmatter(texto) {
@@ -90,10 +109,22 @@ export function lerArtigo(arquivo, dir) {
     else if (!tam && !erros.some((e) => e.startsWith("capa"))) erros.push(`capa "${meta.capa}" tem que ser .jpg, .png ou .webp de 1200×675`);
   }
   if (!corpo.trim()) erros.push("o artigo está sem texto");
-  const furos = furosDaMarca(texto);
+  const furos = furosDaMarca(semEnderecoDeVideo(texto));
   for (const f of furos) erros.push(`linha ${f.linha}: "${f.trecho}" (${f.regra}) não pode no blog`);
   // de novo no texto que a página mostra, sem tag e sem * _ ` ~ soltos: palavra quebrada pela marcação (ap*os*ta, **bô**nus) volta inteira
-  const pagina = artigoParaHtml(corpo);
+  const semLeves = [], midias = new Set();
+  const { erros: errosDeMidia, imagens: _imagens, ...pagina } = artigoParaHtml(corpo, {
+    imagem: (arquivo) => {
+      const m = lerImagem(arquivo, dir);
+      if (m.erro) return m;
+      if (!m.capas) semLeves.push(arquivo);
+      for (const n of [arquivo, ...Object.values(m.capas ?? {}).flat()]) midias.add(n);
+      return m;
+    },
+    // a capa do vídeo quem baixa é o publicador do blog (front-bff, infra/deploy/blog): o navegador só fala com o Google no toque
+    temMiniatura: (id) => existsSync(path.join(dir, miniaturaDe(id))) && !!midias.add(miniaturaDe(id)),
+  });
+  erros.push(...errosDeMidia);
   const vistos = new Set(furos.map((f) => f.trecho));
   for (const f of furosDaMarca(textoDoHtml(pagina.html).replace(/[*_`~]/g, ""))) {
     if (vistos.has(f.trecho)) continue;
@@ -103,7 +134,9 @@ export function lerArtigo(arquivo, dir) {
   if (erros.length) return { erros };
   const avisos = meta.titulo.length > 65 && !meta.titulo_seo ? [`título com ${meta.titulo.length} caracteres: o <title> sai cortado; use titulo_seo (até 65)`] : [];
   if (!capas) avisos.push(`capa sem as versões leves (AVIF/WebP) desta capa: o celular baixa o JPEG inteiro; rode o blog-capas.py`);
-  return { artigo: { ...meta, rascunho: meta.rascunho === "true", ...pagina, capas }, avisos };
+  for (const n of semLeves) avisos.push(`imagem "${n}" sem as versões leves (AVIF/WebP): o celular baixa o original; rode o blog-capas.py`);
+  // midias: os arquivos do meio do texto (imagens, versões leves e capas de vídeo) que a página pede em /blog/capa/
+  return { artigo: { ...meta, rascunho: meta.rascunho === "true", ...pagina, capas, midias: [...midias] }, avisos };
 }
 
 export const arquivosDoBlog = (dir) => readdirSync(dir).filter((f) => f.endsWith(".md") && f !== "README.md").sort();

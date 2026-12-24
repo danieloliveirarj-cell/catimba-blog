@@ -5,6 +5,9 @@
  * [link](endereço). Link só http(s), caminho do site (/…) ou #âncora; link pra fora abre em aba nova com rel="noopener".
  * Duas convenções de página (pedido da revisão, 29/10): a seção "## Perguntas frequentes" vira cards (cada ### + resposta)
  * e sai também como FAQPage; o último parágrafo que é só um link vira o botão de chamada (.blog-botao).
+ * Mídia no meio do texto (23/12), sempre sozinha no parágrafo: [Título](link de vídeo do YouTube) vira o vídeo (.blog-video: a
+ * capa parada; o player só entra no toque, Blog.tsx; sem JS é o link) e ![descrição](arquivo.jpg) vira a imagem (.blog-imagem),
+ * se o `imagem` de quem chama achar o arquivo. Fora do formato vira `erros`, nunca uma página pela metade.
  */
 // U+E000 é o marcador interno de código e link (inline): no texto, vira entidade
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/\uE000/g, "&#xE000;");
@@ -27,6 +30,62 @@ function link(texto, url, classe = "") {
 
 // negrito e itálico sem * dentro: a busca para no próximo *, nunca volta (linear)
 const enfase = (s) => s.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>").replace(/(^|[^*\w])\*(?!\s)([^*]+)\*(?!\w)/g, "$1<em>$2</em>");
+
+// ── vídeo e imagem ──
+const HOST_YT = /^https?:\/\/(?:(?:www\.|m\.)?youtube\.com|youtu\.be)\//i;
+// só o endereço de um vídeo; canal, playlist e busca seguem link comum
+const VIDEO = /^https?:\/\/(?:(?:www\.|m\.)?youtube\.com\/(?:watch|shorts|embed|live)(?=[/?#]|$)|youtu\.be\/)/i;
+const ID_YT = "[\\w-]{11}(?![\\w-])";
+const PARTES = [new RegExp(`^/watch/?\\?(?:[^#]*&)?v=(${ID_YT})`), new RegExp(`^/(shorts)/(${ID_YT})`)];
+/** Endereço de vídeo do YouTube: { id, vertical }; endereço de vídeo sem um id de 11 caracteres: { erro }; outro link: null. */
+export function videoDoYoutube(url) {
+  if (!VIDEO.test(url)) return null;
+  const curto = new RegExp(`^https?://youtu\\.be/(${ID_YT})`, "i").exec(url);
+  if (curto) return { id: curto[1], vertical: false };
+  const resto = url.replace(HOST_YT, "/");
+  const [w, sh] = PARTES.map((re) => re.exec(resto));
+  if (w) return { id: w[1], vertical: false };
+  return sh ? { id: sh[2], vertical: true } : { erro: `"${url}" não é o endereço de um vídeo do YouTube (use youtube.com/watch?v=…, youtu.be/… ou youtube.com/shorts/…)` };
+}
+/** O texto sem os endereços de vídeo: o id é sorteado e pode formar uma palavra proibida (guarda.mjs) por acaso. */
+export const semEnderecoDeVideo = (texto) => texto.replace(/https?:\/\/[^\s()]+/g, (u) => (videoDoYoutube(u)?.id ? "video" : u));
+export const miniaturaDe = (id) => `yt-${id}.jpg`;
+
+const SO_LINK = /^\[([^[\]]+)\]\(([^()\s]+)\)$/;
+const SO_IMAGEM = /^!\[([^[\]]*)\]\(([^()\s]*)\)$/;
+const IMAGEM_SOLTA = /!\[[^[\]]*\]\([^()\n]*/;
+export const LARGURAS_IMAGEM = [600, 900, 1200];
+const TAMANHOS_IMAGEM = "(min-width: 672px) 640px, calc(100vw - 32px)";
+
+function videoHtml(titulo, v, temMiniatura) {
+  const img = temMiniatura ? `<img src="/blog/capa/${miniaturaDe(v.id)}" alt="" width="${v.vertical ? 720 : 1280}" height="${v.vertical ? 1280 : 720}" loading="lazy">` : "";
+  const url = `https://www.youtube.com/${v.vertical ? "shorts/" : "watch?v="}${v.id}`;
+  return `<figure class="blog-video${v.vertical ? " blog-video-vertical" : ""}"><a href="${url}" data-video="${v.id}" aria-label="Assistir ao vídeo: ${esc(textoPuro(titulo))}" target="_blank" rel="nofollow noopener">${img}<span aria-hidden="true"></span></a>` +
+    `<figcaption>${inline(titulo)}</figcaption></figure>`;
+}
+function imagemHtml(alt, arquivo, m) {
+  const fontes = m.capas ? Object.entries(m.capas).map(([f, nomes]) => `<source type="image/${f}" srcset="${nomes.map((n, i) => `/blog/capa/${n} ${LARGURAS_IMAGEM[i]}w`).join(", ")}" sizes="${TAMANHOS_IMAGEM}">`).join("") : "";
+  return `<p class="blog-imagem${m.altura > m.largura ? " blog-imagem-alta" : ""}"><picture>${fontes}<img src="/blog/capa/${arquivo}" alt="${alt}" width="${m.largura}" height="${m.altura}" loading="lazy"></picture></p>`;
+}
+/** Parágrafo só de mídia → o bloco dela; outro parágrafo: null. `midia` junta videos, imagens e erros do artigo. */
+function blocoDeMidia(fonte, midia) {
+  const im = SO_IMAGEM.exec(fonte);
+  if (im) {
+    const alt = im[1].trim();
+    if (!alt) midia.erros.push(`imagem "${textoPuro(im[2])}" sem descrição: escreva o que ela mostra entre os colchetes, ![descrição](arquivo.jpg)`);
+    const m = midia.imagem(textoPuro(im[2]));
+    if (m?.erro) midia.erros.push(m.erro);
+    if (!alt || !m || m.erro) return null;
+    midia.imagens.push(im[2]);
+    return { tipo: "imagem", fonte: "", html: imagemHtml(alt, im[2], m) };
+  }
+  const l = SO_LINK.exec(fonte);
+  const v = l && videoDoYoutube(l[2].replace(/&amp;/g, "&"));
+  if (!v) return null;
+  if (v.erro) return midia.erros.push(v.erro), null;
+  midia.videos.push(v);
+  return { tipo: "video", fonte: "", html: videoHtml(l[1], v, midia.temMiniatura(v.id)) };
+}
 
 // recebe o texto JÁ escapado; código e link viram marcador antes do negrito/itálico (que nunca entra num href)
 function inline(t) {
@@ -56,13 +115,18 @@ function titulo(l) {
 const LISTA = { ul: /^\s*[-*]\s+(.*)$/, ol: /^\s*\d+[.)]\s+(.*)$/ };
 
 // blocos: { tipo: "h"|"p"|"ul"|"ol"|"cit"|"hr", nivel?, fonte (texto escapado), html }
-function blocos(md) {
+function blocos(md, midia) {
+  const naoSolta = (t) => IMAGEM_SOLTA.test(t.replace(/`[^`]+`/g, "")) && midia.erros.push(`imagem fora do formato: ${textoPuro(IMAGEM_SOLTA.exec(t.replace(/`[^`]+`/g, ""))[0]).slice(0, 80)}… Use ![descrição](arquivo.jpg) sozinha, com uma linha em branco antes e outra depois, e nome de arquivo sem espaço`);
   const linhas = esc(md.replace(/\r\n?/g, "\n")).split("\n");
   const out = [];
   let par = [];
   const fecharPar = () => {
-    if (par.length) out.push({ tipo: "p", fonte: par.join(" "), html: `<p>${inline(par.join(" "))}</p>` });
+    const fonte = par.join(" ");
     par = [];
+    if (!fonte) return;
+    const m = blocoDeMidia(fonte, midia);
+    if (!m && !SO_IMAGEM.test(fonte)) naoSolta(fonte);
+    out.push(m ?? { tipo: "p", fonte, html: `<p>${inline(fonte)}</p>` });
   };
   for (let i = 0; i < linhas.length; i++) {
     const l = linhas[i];
@@ -91,6 +155,7 @@ function blocos(md) {
     } else par.push(l.trim());
   }
   fecharPar();
+  for (const b of out) if (["h", "ul", "ol", "cit"].includes(b.tipo)) naoSolta(b.fonte);
   return out;
 }
 
@@ -103,18 +168,20 @@ function secaoFaq(bs, i, faq) {
     if (bs[j].tipo === "h") cards.push({ pergunta: bs[j], resposta: [] });
     else cards.at(-1)?.resposta.push(bs[j]);
   }
-  for (const c of cards) faq.push({ pergunta: textoPuro(c.pergunta.fonte), resposta: c.resposta.map((b) => textoPuro(b.fonte)).join(" ") });
+  for (const c of cards) faq.push({ pergunta: textoPuro(c.pergunta.fonte), resposta: c.resposta.map((b) => textoPuro(b.fonte)).filter(Boolean).join(" ") });
   const html =
     `<section class="blog-faq" aria-labelledby="perguntas-frequentes"><h2 id="perguntas-frequentes">${inline(titulo.fonte)}</h2>` +
     `<div class="blog-faq-cards" tabindex="0">${cards.map((c) => `<div class="blog-faq-card"><h3>${inline(c.pergunta.fonte)}</h3>${c.resposta.map((b) => b.html).join("")}</div>`).join("")}</div></section>`;
   return { html, fim: j };
 }
 
-/** { html, faq: [{ pergunta, resposta }] } do corpo do artigo. */
-export function artigoParaHtml(md) {
-  const bs = blocos(md);
+/** { html, faq: [{ pergunta, resposta }], videos: [{ id, vertical }], imagens: [arquivo], erros: [texto] } do corpo do artigo.
+ *  `imagem(arquivo)` → { largura, altura, capas } ou { erro } (validar.mjs); `temMiniatura(id)` = a capa do vídeo está na pasta. */
+export function artigoParaHtml(md, { imagem = (a) => ({ erro: `imagem "${a}" não está na pasta do artigo` }), temMiniatura = () => false } = {}) {
+  const midia = { videos: [], imagens: [], erros: [], imagem, temMiniatura };
+  const bs = blocos(md, midia);
   const ultimo = bs.at(-1);
-  const soLink = ultimo?.tipo === "p" && /^\[([^[\]]+)\]\(([^()\s]+)\)$/.exec(ultimo.fonte);
+  const soLink = ultimo?.tipo === "p" && SO_LINK.exec(ultimo.fonte);
   if (soLink) {
     const a = link(inline(soLink[1]), soLink[2], "blog-botao");
     if (a.startsWith("<a")) ultimo.html = `<p class="blog-cta">${a}</p>`;
@@ -128,7 +195,7 @@ export function artigoParaHtml(md) {
       i = s.fim - 1;
     } else html.push(bs[i].html);
   }
-  return { html: html.join("\n"), faq };
+  return { html: html.join("\n"), faq, videos: midia.videos, imagens: midia.imagens, erros: midia.erros };
 }
 
 export const markdownParaHtml = (md) => artigoParaHtml(md).html;
