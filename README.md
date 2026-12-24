@@ -31,7 +31,7 @@ rascunho: false
 | `rascunho` | `true` = só no endereço de teste. Atenção: este repositório é **público**, o rascunho aqui qualquer um lê |
 
 Texto: `## Subtítulo`, `### Nível abaixo`, `- item`, `1. item`, `**negrito**`, `*itálico*`, `[texto](/fantasy/)`,
-`> citação`, `---`. HTML não funciona (sai como texto). Duas convenções: a seção `## Perguntas frequentes` (cada
+`> citação`, `---` e tabela (cabeçalho, uma linha `|---|---|` e as linhas, todas começando com `|` e com o mesmo número de colunas). HTML não funciona (sai como texto). Duas convenções: a seção `## Perguntas frequentes` (cada
 `### Pergunta?` + resposta vira um card e vai pro Google como FAQ) e o último parágrafo que é só um link vira o botão verde.
 
 **Vídeo e imagem no meio do texto**, cada um sozinho no parágrafo (linha em branco antes e depois):
