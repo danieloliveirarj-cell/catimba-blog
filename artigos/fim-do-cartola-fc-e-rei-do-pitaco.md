@@ -90,7 +90,7 @@ A liga inglesa e a UEFA mantêm fantasies oficiais das suas competições. Eles 
 |---|---|---|
 | Disputa | Rodada a rodada | Ligas clássicas e ligas diárias |
 | Times por conta | Um | Vários, cada um em várias ligas |
-| Patrimônio | Cartoletas, com valorização | Mesmo valor inicial para todos na liga clássica, com valorização de até 20% por rodada |
+| Patrimônio | Cartoletas, com valorização | Mesmo valor inicial para todos na liga clássica, com valorização a cada rodada |
 | Banco de reservas | Zerava no fim da rodada | Não zera na liga clássica; lateral e zagueiro têm bancos separados |
 | Ligas com amigos | Sim | Sim: rodada, mês, turno, ano, mata-mata e pontos corridos |
 | Situação em 2027 | Encerrado | No ar |
@@ -103,7 +103,6 @@ A regra cabe em uma frase: **pontuou mais que o mínimo, o preço sobe; pontuou 
 
 - **Quem varia:** só o jogador que entrou em campo. Quem não jogou mantém o preço.
 - **Mínimo diferente:** quanto mais caro o jogador, mais pontos ele precisa fazer para valorizar.
-- **Limite por rodada:** o preço sobe ou desce no máximo 20%, o que evita saltos de uma rodada para a outra.
 - **Quando muda:** depois que a rodada é apurada. O preço novo vale no mercado da rodada seguinte.
 - **Seu patrimônio:** todos começam com o mesmo valor. Depois, ele acompanha a valorização dos jogadores que pontuaram pelo seu time. O capitão não multiplica essa variação.
 
