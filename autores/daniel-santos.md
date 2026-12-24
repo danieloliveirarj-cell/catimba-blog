@@ -3,8 +3,9 @@ nome: "Daniel Santos"
 slug: daniel-santos
 cargo: "Cofundador do Catimba"
 bio: "Cofundador do Catimba, fantasy de futebol brasileiro no ar desde 2016. Escreve sobre o mercado de fantasy, regras de jogo e ligas entre amigos."
+foto: autor-daniel-santos.webp
 atualizado: 2026-12-24
-rascunho: true
+rascunho: false
 ---
 
 ## Perfil
