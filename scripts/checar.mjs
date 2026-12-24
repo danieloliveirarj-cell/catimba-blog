@@ -9,6 +9,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { arquivosDoBlog, lerArtigo } from "../validacao/validar.mjs";
+import { lerAutores } from "../validacao/autores.mjs";
 import { conferirEscritos } from "../validacao/regras/scripts/guarda-regras-fantasy.mjs";
 
 const RAIZ = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -38,6 +39,11 @@ for (const e of conferirEscritos(RAIZ, { blog: "artigos" })) {
   console.error(`✗ ${e.arquivo}, linha ${e.linha}: ${e.motivo}`);
   erros++;
 }
+const autores = lerAutores(path.join(RAIZ, "autores"));
+for (const r of autores.rejeitados) for (const e of r.erros) {
+  console.error(`✗ autores/${r.arquivo}: ${e}`);
+  erros++;
+}
 const MAX_ARQUIVO = 8; // MB: o teto do publicador (front-bff, infra/deploy/blog/fonte.mjs)
 for (const f of fs.readdirSync(ARTIGOS)) {
   const st = fs.lstatSync(path.join(ARTIGOS, f));
@@ -54,4 +60,4 @@ if (erros) {
   console.error(`\n${erros} problema(s) — formato e regras no README.md`);
   process.exit(1);
 }
-console.log(`✓ ${ok} artigo(s) dentro do formato e das regras de marca`);
+console.log(`✓ ${ok} artigo(s)${autores.lista.length ? ` e ${autores.lista.length} perfil(is) de autor` : ""} dentro do formato e das regras de marca`);
