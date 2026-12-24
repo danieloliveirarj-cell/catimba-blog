@@ -5,7 +5,7 @@ descricao: "Quantos times posso ter? E se eu esquecer de escalar? Veja 28 respos
 slug: perguntas-ligas-classicas-catimba
 data: 2026-12-24
 atualizado: 2026-12-24
-autor: Equipe Catimba
+autor: Daniel Santos
 capa: perguntas-ligas-classicas-catimba.jpg
 tema: fantasy
 rascunho: false
