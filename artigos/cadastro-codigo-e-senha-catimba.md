@@ -22,7 +22,7 @@ rascunho: false
 | Trocar a senha | [Esqueci a senha](/conta/esqueci-senha) |
 | Usar o código da senha que já recebi | [Já tenho o código](/conta/esqueci-senha) |
 | Lembrar qual e-mail usei | [Abrir a tela de entrada](/conta/entrar) e tocar em "Esqueci meu e-mail" |
-| Procurar o código no meu e-mail | [Ver Gmail, Hotmail, Yahoo e iCloud](#procure-o-codigo-no-seu-e-mail) |
+| Procurar o código no meu e-mail | [Ver Gmail, Hotmail, Yahoo e iCloud](/blog/cadastro-codigo-e-senha-catimba#procure-o-codigo-no-seu-e-mail) |
 | Colocar o Catimba na tela do celular | [Instalar](/app) |
 | Baixar o app Parciais Catimba | [Android](https://play.google.com/store/apps/details?id=br.com.parciais.parciais) ou [iPhone](https://apps.apple.com/br/app/parciais-catimba/id1363658556) |
 | Pausar a minha conta | [Pausar](/conta/autoexclusao). Não dá para desfazer antes do prazo escolhido |
