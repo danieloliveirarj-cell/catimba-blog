@@ -4,7 +4,7 @@ titulo_seo: "Como jogar Cartola FC: como funcionava e onde jogar em 2027"
 descricao: "O Cartola FC acabou e não terá edição em 2027. Veja como o jogo funcionava, a tabela de scouts de 2026 e como continuar a liga com os amigos."
 slug: como-jogar-cartola-fc
 data: 2026-11-09
-atualizado: 2026-12-24
+atualizado: 2026-12-26
 autor: Equipe Catimba
 capa: como-jogar-cartola-fc.jpg
 tema: cartola
@@ -22,7 +22,7 @@ O Catimba é outro fantasy game de futebol, independente, sem ligação com a Gl
 2. **Leve a turma junto.** Combine no grupo quem continua e qual formato vocês querem.
 3. **Guarde a história da liga.** Tire prints da classificação e dos campeões enquanto o Cartola ainda abrir.
 
-No Catimba, esse formato são as [ligas clássicas](/fantasy/ligas-classicas): você cria a liga grátis, manda o código para os amigos e os pontos somam a cada rodada. Os campeonatos Inglês, Italiano e Espanhol já estão abertos, e o Brasileirão vem em breve.
+No Catimba, esse formato são as [ligas clássicas](/fantasy/ligas-classicas): você cria a liga grátis, manda o código para os amigos e os pontos somam a cada rodada. Os campeonatos Inglês, Italiano e Espanhol já estão abertos. O Paulista abre em 30 de dezembro, e o Brasileirão, em 10 de janeiro.
 
 ## O que muda do Cartola para o Catimba
 

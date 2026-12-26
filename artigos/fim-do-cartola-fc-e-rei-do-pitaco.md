@@ -4,7 +4,7 @@ titulo_seo: "Cartola FC acabou: o que houve e onde jogar em 2027"
 descricao: "O Cartola FC não terá edição em 2027 e o fantasy do Rei do Pitaco encerrou em junho de 2026. Veja datas, motivos e como continuar jogando com os amigos."
 slug: fim-do-cartola-fc-e-rei-do-pitaco
 data: 2026-12-24
-atualizado: 2026-12-24
+atualizado: 2026-12-26
 autor: Daniel Santos
 capa: fim-do-cartola-fc-e-rei-do-pitaco.jpg
 tema: fantasy
@@ -74,7 +74,7 @@ Saber de qual formato você sente falta é o melhor ponto de partida para escolh
 
 Procure um fantasy com pontuação acumulada rodada a rodada e ligas entre amigos.
 
-No **Catimba**, a **liga clássica** soma os pontos do começo ao fim do campeonato. Todos começam com o mesmo patrimônio, e você pode ter mais de um time na mesma conta. Você cria a liga grátis e chama os amigos por um código. Os campeonatos Inglês, Italiano e Espanhol já estão no ar. O **Brasileirão abre em 10 de janeiro**. O campeonato começa em 27 de janeiro.
+No **Catimba**, a **liga clássica** soma os pontos do começo ao fim do campeonato. Todos começam com o mesmo patrimônio, e você pode ter mais de um time na mesma conta. Você cria a liga grátis e chama os amigos por um código. Os campeonatos Inglês, Italiano e Espanhol já estão no ar. O **Paulista abre em 30 de dezembro**, e o **Brasileirão, em 10 de janeiro**. O Campeonato Brasileiro começa em 27 de janeiro.
 
 ### Se você jogava o fantasy do Rei do Pitaco
 

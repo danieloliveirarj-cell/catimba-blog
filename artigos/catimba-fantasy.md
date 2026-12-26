@@ -4,7 +4,7 @@ titulo_seo: "Catimba Fantasy: sua liga de futebol com os amigos"
 descricao: "Conheça o Catimba Fantasy: monte seu time, crie a liga com os amigos e some pontos a cada rodada. Veja os formatos, as regras e como começar."
 slug: catimba-fantasy
 data: 2026-10-29
-atualizado: 2026-12-24
+atualizado: 2026-12-26
 autor: Equipe Catimba
 capa: catimba-fantasy.jpg
 tema: fantasy
@@ -23,7 +23,7 @@ O Cartola FC foi encerrado e não terá edição em 2027. A rivalidade do grupo 
 - **Até 5 times grátis por conta:** dá para usar um na liga da família e outro na liga do trabalho.
 - **Sem limite por clube:** escale quantos jogadores do mesmo time quiser, dentro do patrimônio.
 
-Os campeonatos **Inglês, Italiano e Espanhol** já estão abertos. O **Brasileirão** vem em breve.
+Os campeonatos **Inglês, Italiano e Espanhol** já estão abertos. O **Paulista** abre em 30 de dezembro, e o **Brasileirão**, em 10 de janeiro.
 
 ## TRÊS JEITOS DE DISPUTAR COM A TURMA
 
@@ -89,7 +89,7 @@ Dá, nas [ligas clássicas](/fantasy/ligas-classicas). Você cria a liga, escolh
 
 ### Quais campeonatos estão abertos nas ligas clássicas?
 
-Inglês, Italiano e Espanhol. O Brasileirão vem em breve.
+Inglês, Italiano e Espanhol. O Paulista abre em 30 de dezembro, e o Brasileirão, em 10 de janeiro.
 
 ### Posso escalar mais de um time?
 

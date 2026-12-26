@@ -4,7 +4,7 @@ titulo_seo: "Como jogar fantasy de futebol: guia passo a passo"
 descricao: "Aprenda como jogar fantasy de futebol: monte o time, crie a liga com os amigos e entenda os scouts. Guia pra iniciantes e pra quem vem do Cartola."
 slug: como-jogar-fantasy-de-futebol
 data: 2026-11-01
-atualizado: 2026-12-24
+atualizado: 2026-12-26
 autor: Equipe Catimba
 capa: como-jogar-fantasy-de-futebol.jpg
 tema: fantasy
@@ -28,7 +28,7 @@ Quem jogava Cartola já conhece a lógica da liga clássica: monta o time pra ro
 | Disputa | Rodada do campeonato | Sala por data, com os jogos daquele dia ou horário |
 | Duração | Uma rodada, um mês, um turno ou a temporada | Termina quando os jogos da sala acabam |
 | Orçamento | Começa igual pra todos e muda com a valorização dos jogadores | Igual pra todos em cada sala, sem valorização |
-| Campeonatos | Inglês, Italiano e Espanhol; Brasileirão em breve | Brasileirão, Copa do Brasil, Champions League e ligas da Europa e das Américas |
+| Campeonatos | Inglês, Italiano e Espanhol; Paulista a partir de 30/12 e Brasileirão a partir de 10/01 | Brasileirão, Copa do Brasil, Champions League e ligas da Europa e das Américas |
 
 Está começando com um grupo de amigos? Vá de liga clássica. É nela que a turma se enfrenta ao longo da temporada. As diárias entram bem no meio da semana, quando você quer uma disputa curta.
 
@@ -36,7 +36,7 @@ Está começando com um grupo de amigos? Vá de liga clássica. É nela que a tu
 
 ### 1. Escolha o campeonato
 
-Abra as [ligas clássicas](/fantasy/ligas-classicas). Inglês, Italiano e Espanhol já estão abertos, e o Brasileirão vem em breve.
+Abra as [ligas clássicas](/fantasy/ligas-classicas). Inglês, Italiano e Espanhol já estão abertos. O Paulista abre em 30 de dezembro, e o Brasileirão, em 10 de janeiro.
 
 ### 2. Monte o seu time
 
