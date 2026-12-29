@@ -18,7 +18,7 @@ Em dez anos, acompanhou de dentro a evolução do fantasy no Brasil: das ligas e
 
 - **Mercado de fantasy:** o que muda no Brasil depois do Cartola.
 - **Regras e formatos:** pontuação, valorização e tipos de liga.
-- **Ligas entre amigos:** como organizar a disputa e manter a turma jogando.
+- **Ligas entre amigos:** como organizar a disputa e manter a galera jogando.
 - **Comunidade:** criadores, páginas e aplicativos ligados ao fantasy.
 
 ## Critérios editoriais

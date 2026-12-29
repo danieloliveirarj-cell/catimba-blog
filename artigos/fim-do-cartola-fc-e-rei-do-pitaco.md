@@ -137,7 +137,7 @@ Muita liga de Cartola tem mais história do que o próprio time de quem joga. Pa
 4. **Leiam as regras antes de começar.** Capitão, banco de reservas e pontuação mudam de um fantasy para outro.
 5. **Façam um teste.** Uma liga curta, num campeonato europeu ou no Paulista, mostra se o grupo gostou antes do Brasileirão.
 
-No Catimba, você cria a liga e chama a turma por um código. O histórico do Cartola não é transferido, por isso vale guardar os prints. A rivalidade vai junto.
+No Catimba, você cria a liga e chama os amigos por um código. O histórico do Cartola não é transferido, por isso vale guardar os prints. A rivalidade vai junto.
 
 ## O que observar antes de escolher um fantasy
 
@@ -169,7 +169,7 @@ Não encontramos uma explicação pública da empresa para o motivo.
 
 ### Qual fantasy jogar no lugar do Cartola?
 
-Depende do formato. Se você jogava com a turma, procure ligas entre amigos com pontos somados a cada rodada. No Catimba, são as ligas clássicas. Para disputas de um dia, há as ligas diárias. Compare os campeonatos disponíveis antes de escolher.
+Depende do formato. Se você jogava com a galera, procure ligas entre amigos com pontos somados a cada rodada. No Catimba, são as ligas clássicas. Para disputas de um dia, há as ligas diárias. Compare os campeonatos disponíveis antes de escolher.
 
 ### Qual fantasy tem jogos do dia, como o Rei do Pitaco tinha?
 
@@ -189,7 +189,7 @@ Não. O Catimba é um fantasy independente, no ar desde 2016. Cartola FC e Rei d
 
 ## A próxima escalação
 
-O fim dos dois jogos fecha uma fase do fantasy brasileiro, mas o grupo de amigos, a rivalidade, a resenha de cada rodada e a vontade de acertar o capitão continuam. Precisa de ideia para batizar a liga nova? Veja [100 nomes para liga](/blog/nomes-para-liga-de-cartola-e-fantasy). Escolha o formato que combina com a sua turma e faça um teste antes do Brasileirão.
+O fim dos dois jogos fecha uma fase do fantasy brasileiro, mas o grupo de amigos, a rivalidade, a resenha de cada rodada e a vontade de acertar o capitão continuam. Precisa de ideia para batizar a liga nova? Veja [100 nomes para liga](/blog/nomes-para-liga-de-cartola-e-fantasy). Escolha o formato que combina com a sua galera e faça um teste antes do Brasileirão.
 
 [Conheça as ligas clássicas do Catimba](/fantasy/ligas-classicas)
 

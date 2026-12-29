@@ -12,14 +12,14 @@ aviso_cartola: true
 rascunho: false
 ---
 
-**Não dá mais para começar uma temporada no Cartola FC.** A Globo anunciou o encerramento em 9 de dezembro de 2026, e o jogo [não terá edição em 2027](https://exame.com/esporte/cartola-fc-chega-ao-fim-apos-21-anos-por-que-a-globo-encerrou-o-fantasy-game/). Este guia guarda as regras da última temporada e mostra como continuar a disputa com a sua turma nas **ligas clássicas** do Catimba.
+**Não dá mais para começar uma temporada no Cartola FC.** A Globo anunciou o encerramento em 9 de dezembro de 2026, e o jogo [não terá edição em 2027](https://exame.com/esporte/cartola-fc-chega-ao-fim-apos-21-anos-por-que-a-globo-encerrou-o-fantasy-game/). Este guia guarda as regras da última temporada e mostra como continuar a disputa com os seus amigos nas **ligas clássicas** do Catimba.
 
 O Catimba é outro fantasy game de futebol, independente, sem ligação com a Globo nem com o Cartola. As regras do Cartola abaixo foram conferidas em 9 de novembro de 2026, nos dados que o próprio jogo publicava.
 
 ## O que fazer se você queria jogar Cartola em 2027
 
 1. **Escolha outro fantasy de rodada.** É o formato que soma pontos ao longo do campeonato, como o Cartola fazia.
-2. **Leve a turma junto.** Combine no grupo quem continua e qual formato vocês querem.
+2. **Leve a galera junto.** Combine no grupo quem continua e qual formato vocês querem.
 3. **Guarde a história da liga.** Tire prints da classificação e dos campeões enquanto o Cartola ainda abrir.
 
 No Catimba, esse formato são as [ligas clássicas](/fantasy/ligas-classicas): você cria a liga grátis, manda o código para os amigos e os pontos somam a cada rodada. Os campeonatos Inglês, Italiano e Espanhol já estão abertos. O Paulista abre em 30 de dezembro, e o Brasileirão, em 10 de janeiro.

@@ -80,7 +80,7 @@ O Parciais CFC, que muita gente usava para acompanhar a rodada, é parceiro do C
 
 Para jogar no Catimba, não é preciso baixar nada. As ligas clássicas e diárias funcionam no navegador do celular.
 
-## O que essa união muda para a sua turma
+## O que essa união muda para os seus amigos
 
 O melhor do Cartola nunca foi só a pontuação. Era a mensagem no grupo na segunda-feira, o capitão que decepcionou e o amigo que sumiu depois de três rodadas ruins.
 
@@ -93,7 +93,7 @@ O melhor do Cartola nunca foi só a pontuação. Era a mensagem no grupo na segu
 
 Os campeonatos Inglês, Italiano e Espanhol já estão abertos. O Paulista abre em 30 de dezembro, e o Brasileirão, em 10 de janeiro.
 
-## Siga o seu criador, mas escolha com a sua turma
+## Siga o seu criador, mas escolha com os seus amigos
 
 Uma indicação ajuda a conhecer o jogo, mas não substitui o teste. Crie uma liga curta com os amigos, leia as regras e veja se o formato combina com vocês. O guia de [como jogar fantasy de futebol](/blog/como-jogar-fantasy-de-futebol) mostra o passo a passo.
 

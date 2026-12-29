@@ -30,7 +30,7 @@ Quem jogava Cartola já conhece a lógica da liga clássica: monta o time pra ro
 | Orçamento | Começa igual pra todos e muda com a valorização dos jogadores | Igual pra todos em cada sala, sem valorização |
 | Campeonatos | Inglês, Italiano e Espanhol; Paulista a partir de 30/12 e Brasileirão a partir de 10/01 | Brasileirão, Copa do Brasil, Champions League e ligas da Europa e das Américas |
 
-Está começando com um grupo de amigos? Vá de liga clássica. É nela que a turma se enfrenta ao longo da temporada. As diárias entram bem no meio da semana, quando você quer uma disputa curta.
+Está começando com um grupo de amigos? Vá de liga clássica. É nela que a galera se enfrenta ao longo da temporada. As diárias entram bem no meio da semana, quando você quer uma disputa curta.
 
 ## Como jogar a liga clássica com os amigos
 
@@ -116,7 +116,7 @@ Repare em duas coisas. Primeiro: o jogo sem sofrer gol vale pro goleiro, os late
 
 ## Ligas clássicas e ligas diárias: dá pra jogar as duas
 
-Você pode manter a liga clássica com a turma ao longo da temporada e entrar nas ligas diárias quando quiser. Se o seu grupo ficou sem o Cartola, crie a liga, escolha o formato e mande o código: criar a liga com os amigos é grátis.
+Você pode manter a liga clássica com a galera ao longo da temporada e entrar nas ligas diárias quando quiser. Se o seu grupo ficou sem o Cartola, crie a liga, escolha o formato e mande o código: criar a liga com os amigos é grátis.
 
 Nas ligas diárias, dá pra montar mais de um time na mesma sala, testar estratégias diferentes e jogar em quantas salas quiser, respeitando as regras de cada liga. Pra ver outras opções do mercado, leia também o guia de [fantasy games no Brasil](/blog/fantasy-games-no-brasil-2026).
 
