@@ -4,7 +4,7 @@ titulo_seo: "Paulistão 2027: datas, clubes, campeões e fantasy"
 descricao: "Paulistão 2027: quando começa, os 16 clubes e suas divisões, últimos campeões, quem tem mais títulos, destaques e como criar sua liga de fantasy."
 slug: paulistao-2027-quando-comeca-fantasy
 data: 2026-12-24
-atualizado: 2026-12-24
+atualizado: 2026-12-29
 autor: Daniel Santos
 capa: paulistao-2027-quando-comeca-fantasy.jpg
 tema: fantasy
@@ -12,6 +12,8 @@ rascunho: false
 ---
 
 **O Paulistão 2027 começa em 9 de janeiro, um sábado, com Corinthians x Novorizontino às 16h.** No Catimba, o Paulista abre nas ligas clássicas em **30 de dezembro**. Dá tempo de criar a liga, chamar os amigos e escalar antes da primeira rodada.
+
+Todo time começa o Paulista com C$ 120 de patrimônio. Depois, o valor sobe ou desce com os seus jogadores, e você pode escalar quantos quiser do mesmo clube.
 
 ## Datas para marcar
 
@@ -53,11 +55,11 @@ Os horários são de Brasília e podem mudar.
 | 6ª | 31/01 | Palmeiras x Corinthians |
 | 7ª | 06/02 | São Paulo x Palmeiras |
 
-São seis rodadas seguidas com clássico. Para a liga dos amigos, isso quer dizer uma provocação nova por semana.
+São seis rodadas seguidas com clássico, logo no começo da temporada. Para a liga dos amigos, é briga pela liderança, provocação nova e muita resenha a cada rodada.
 
 ## Os 16 clubes do Paulistão 2027 e a divisão de cada um
 
-Sete clubes paulistas estarão na Série A do Brasileirão em 2027. Mas o estadual também tem times da Série B, da C e da D.
+Sete clubes paulistas estarão na Série A do Brasileirão em 2027. É o recorde de um estado desde que o campeonato passou a ter 20 times, em 2006. O estadual também tem times da Série B, da C e da D, e isso abre mais opções para a sua escalação.
 
 | Clube | Cidade | Brasileiro em 2027 | Títulos paulistas |
 |---|---|---|---:|
@@ -82,15 +84,17 @@ A lista da Série D foi consultada em 24 de dezembro e ainda pode mudar.
 
 ## Quem chega e quem volta
 
-**Juventus.** O time da Mooca volta à elite depois de 19 anos. Foi campeão da Série A2 em 2026. Em 1934, jogando com o nome de Fiorentino, conquistou o seu título paulista.
+**Juventus.** O Moleque Travesso, time da Mooca, volta à elite depois de 19 anos. Foi campeão da Série A2 em 2026. Em 1934, jogando com o nome de Fiorentino, conquistou o seu título paulista.
 
-**Ferroviária.** Foi vice da A2 e retorna após ter caído em 2023. Chega embalada: também subiu para a Série B do Brasileiro.
+**Ferroviária.** A Locomotiva de Araraquara foi vice da A2 e retorna após ter caído em 2023. Chega embalada: também subiu para a Série B do Brasileiro.
 
 **Primavera.** O clube de Indaiatuba estreou na primeira divisão em 2026 e terminou em 12º. Vai para o seu segundo Paulistão.
 
 **Nenhum dos 16 estreia na elite em 2027.** Capivariano, por exemplo, jogou a primeira divisão pela primeira vez em 2015.
 
 ## Os últimos campeões e vices
+
+Palmeiras e Corinthians ganharam nove das últimas dez edições. Só o São Paulo, em 2021, furou a fila.
 
 | Ano | Campeão | Vice |
 |---:|---|---|
@@ -118,7 +122,7 @@ O Corinthians lidera, mas a distância diminuiu: eram cinco títulos de diferen�
 
 ## Cinco histórias que só o Paulistão tem
 
-**É disputado desde 1902.** O primeiro campeão foi o São Paulo Athletic, com Charles Miller como artilheiro.
+**É disputado desde 1902.** O primeiro campeão foi o São Paulo Athletic, com Charles Miller como artilheiro. Em 2027, o Paulistão completa 125 anos.
 
 **Pelé fez 58 gols em uma edição.** Foi em 1958, pelo Santos. O recorde continua de pé.
 
@@ -136,15 +140,16 @@ A seleção do Paulistão 2026 é um bom ponto de partida:
 - **Defesa:** João Vitor (Portuguesa), Dantas (Novorizontino), Gustavo Gómez (Palmeiras) e Mayk (Novorizontino)
 - **Meio:** Marlon Freitas e Andreas Pereira (Palmeiras) e Rômulo (Novorizontino)
 - **Ataque:** Flaco López e Vitor Roque (Palmeiras) e Robson (Novorizontino)
+- **Técnico:** Abel Ferreira (Palmeiras)
 
-**Robson** foi o artilheiro, com 7 gols. **Flaco López** foi eleito o melhor jogador e tem contrato com o Palmeiras até 2030. **Neymar** renovou com o Santos até o fim de 2027.
+**Robson** foi o artilheiro, com 7 gols, e o craque do interior. **Flaco López** foi eleito o melhor jogador e tem contrato com o Palmeiras até 2030. **André**, volante do Corinthians, foi a revelação. **Neymar** renovou com o Santos até o fim de 2027.
 
 Os clubes ainda estão contratando. Confira se o jogador continua no time antes de escalar.
 
 ## O que isso ajuda na sua escalação
 
 1. **Não olhe só para os quatro grandes.** O Novorizontino colocou quatro jogadores na seleção de 2026 e chega à Série A.
-2. **Confirme quem começa jogando.** Em janeiro, os elencos ainda estão em preparação.
+2. **Confirme quem começa jogando.** Em janeiro, os elencos ainda estão em preparação, e os técnicos testam bastante.
 3. **Cuidado com quem vai poupar.** O Brasileirão começa em 27 de janeiro, no meio da primeira fase do Paulista.
 4. **Use o banco.** Nas ligas clássicas do Catimba, ele entra quando o titular não começa a partida e faz menos pontos.
 5. **Confira o fechamento.** O mercado fecha antes do primeiro jogo da rodada.
@@ -156,9 +161,9 @@ Os clubes ainda estão contratando. Confira se o jogador continua no time antes 
 3. Crie a liga e escolha o formato: clássica, pontos corridos ou mata-mata.
 4. Entre com o seu time e mande o código no grupo.
 
-Criar a liga com os amigos é grátis, e cada conta tem até 5 times grátis. As inscrições fecham quando começa a primeira rodada da liga.
+Criar a liga com os amigos é grátis, e cada conta tem até 5 times grátis. As inscrições fecham junto com o mercado da primeira rodada da liga.
 
-Quer ir treinando? Inglês, Italiano e Espanhol já estão abertos.
+Quer ir treinando? As ligas clássicas já têm campeonatos europeus, como o Inglês e o Espanhol. É um bom jeito de conhecer o jogo antes de a bola rolar por aqui.
 
 ## Perguntas frequentes
 
@@ -188,10 +193,10 @@ São 16. Os oito melhores da primeira fase vão para as quartas de final.
 
 ### Dá para jogar o Paulista e o Brasileirão?
 
-Dá. O Paulista abre em 30 de dezembro, e o Brasileirão, em 10 de janeiro. Cada campeonato tem a sua escalação.
+Dá. O Paulista abre em 30 de dezembro, e o Brasileirão, em 10 de janeiro. Cada campeonato tem a sua escalação, o seu patrimônio e a sua classificação.
 
 Jogo de habilidade. Proibido para menores de 18 anos.
 
-**Fontes, consultadas em 24 de dezembro de 2026:** tabela da Federação Paulista de Futebol, publicada por [TV Sim Brasil](https://tvsimbrasil.com.br/sp/sao-paulo/esportes/noticia/2026/12/22/paulistao-2027-tabela-primeira-fase-jogos) e [Surgiu](https://surgiu.com.br/2026/12/23/paulistao-2027-tabela-datas-horarios-jogos/); [site do Palmeiras](https://palmeiras.com.br/noticias/palmeiras-vence-novorizontino-novamente-e-e-campeao-paulista-pela-27a-vez/); [Placar](https://placar.com.br/campeonatos-estaduais/juventus-segure-empate-e-volta-ao-paulistao-apos-19-anos/); [ESPN](https://www.espn.com.br/futebol/santos/artigo/_/id/17666708/neymar-renova-santos-fim-2027); [Futebol Interior](https://www.futebolinterior.com.br/palmeiras-renova-com-flaco-lopez/); lista de campeões do [campeonato.net](https://campeonato.net/campeonato-paulista/campeoes/); e páginas da Wikipédia sobre o [Paulistão 2026](https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_2026), os clubes e as divisões nacionais.
+**Fontes, consultadas de 24 a 28 de dezembro de 2026:** tabela da Federação Paulista de Futebol, publicada por [TV Sim Brasil](https://tvsimbrasil.com.br/sp/sao-paulo/esportes/noticia/2026/12/22/paulistao-2027-tabela-primeira-fase-jogos) e [Surgiu](https://surgiu.com.br/2026/12/23/paulistao-2027-tabela-datas-horarios-jogos/); [site do Palmeiras](https://palmeiras.com.br/noticias/palmeiras-vence-novorizontino-novamente-e-e-campeao-paulista-pela-27a-vez/); [Placar](https://placar.com.br/campeonatos-estaduais/juventus-segure-empate-e-volta-ao-paulistao-apos-19-anos/); [Flashscore](https://www.flashscore.com.br/noticias/brasileirao-tera-recorde-de-clubes-paulistas-na-era-dos-pontos-corridos-em-2027/AVNxR93D/); [Gazeta Esportiva](https://www.gazetaesportiva.com/campeonatos/paulista/selecao-campeonato-paulista-2026/); [ESPN](https://www.espn.com.br/futebol/santos/artigo/_/id/17666708/neymar-renova-santos-fim-2027); [Futebol Interior](https://www.futebolinterior.com.br/palmeiras-renova-com-flaco-lopez/); lista de campeões do [campeonato.net](https://campeonato.net/campeonato-paulista/campeoes/); e páginas da Wikipédia sobre o [Paulistão 2026](https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_2026), os clubes e as divisões nacionais.
 
 [Crie sua liga com os amigos](/fantasy/ligas-classicas)

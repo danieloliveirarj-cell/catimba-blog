@@ -4,7 +4,7 @@ titulo_seo: "Ligas clássicas do Catimba: 28 dúvidas respondidas"
 descricao: "Quantos times posso ter? E se eu esquecer de escalar? Veja 28 respostas curtas sobre time, capitão, reservas e ligas clássicas do Catimba."
 slug: perguntas-ligas-classicas-catimba
 data: 2026-12-24
-atualizado: 2026-12-24
+atualizado: 2026-12-29
 autor: Daniel Santos
 capa: perguntas-ligas-classicas-catimba.jpg
 tema: fantasy
@@ -24,7 +24,7 @@ Não. Montar o time e criar a liga com os amigos é grátis. Também existem lig
 Até cinco times grátis por conta. Para ter mais, consulte os planos.
 
 ### 3. Quais campeonatos já estão abertos?
-Inglês, Italiano e Espanhol. O Paulista abre em 30 de dezembro, e o Brasileirão, em 10 de janeiro. A Champions League vem em breve.
+Há campeonatos europeus abertos, como o Inglês e o Espanhol. O Paulista abre em 30 de dezembro, e o Brasileirão, em 10 de janeiro. A Champions League vem em breve.
 
 ### 4. Funciona no celular?
 Sim. Funciona no navegador, sem baixar nada. Quem prefere aplicativo pode usar o Parciais Catimba, na App Store e no Google Play.
@@ -87,7 +87,7 @@ Clássica, que pode valer por rodada, mês, turno ou temporada; pontos corridos,
 É uma liga em que ganha quem termina com o maior patrimônio, e não com mais pontos. Se der empate, fica na frente quem pontuou mais.
 
 ### 22. Posso entrar depois que a liga começou?
-Não. As inscrições fecham no início da primeira rodada da liga. Você pode criar outra a partir da rodada seguinte.
+Não. As inscrições fecham junto com o mercado da primeira rodada da liga. Você pode criar outra a partir da rodada seguinte.
 
 ### 23. Posso sair de uma liga?
 Sim, antes de ela começar. Depois do início, não.

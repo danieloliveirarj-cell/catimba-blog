@@ -4,7 +4,7 @@ titulo_seo: "Ligas clássicas no fantasy: formatos e como escolher"
 descricao: "Liga clássica, pontos corridos ou mata-mata? Veja como cada formato funciona, quantas rodadas dura e qual combina com o seu grupo de amigos."
 slug: ligas-classicas-fantasy-formatos
 data: 2026-12-24
-atualizado: 2026-12-24
+atualizado: 2026-12-29
 autor: Equipe Catimba
 capa: ligas-classicas-fantasy-formatos.jpg
 tema: fantasy
@@ -13,7 +13,7 @@ rascunho: false
 
 **Liga clássica é a disputa em que os pontos do seu time somam rodada a rodada, e vence quem tiver mais no fim do período.** Ela é o formato que o cartoleiro conhece. No Catimba, a área de ligas clássicas também tem pontos corridos e mata-mata, em que você enfrenta um adversário por rodada.
 
-As regras abaixo foram conferidas em 24 de dezembro de 2026.
+Tem ainda a liga de patrimônio, em que vence quem administra melhor o time. As regras abaixo foram conferidas em 28 de dezembro de 2026.
 
 ## Os três formatos lado a lado
 
@@ -31,12 +31,19 @@ Some os pontos de cada rodada e olhe a classificação. Não há confronto diret
 
 O período muda o clima da disputa:
 
-- **De rodada:** começa e termina na mesma rodada. Serve para testar o grupo.
+- **De rodada:** começa e termina na mesma rodada. Serve para testar o grupo ou resolver uma provocação.
 - **Mensal:** quem começou mal ganha uma nova chance no mês seguinte.
 - **De turno:** meio campeonato, com tempo para planejar.
-- **Anual:** a temporada inteira. Precisa ser criada até o fechamento da primeira rodada.
+- **Período livre:** você escolhe a rodada em que começa e a que termina.
+- **Anual:** a temporada inteira. Precisa ser criada até o mercado da primeira rodada fechar.
 
-**Exemplo:** seu time faz 62, 48 e 71 pontos em três rodadas. Na liga, você tem 181. Um amigo que fez 90, 40 e 45 tem 175. Ele teve a melhor rodada, e você está na frente.
+**Exemplo:** seu time faz 62, 48 e 71 pontos em três rodadas. Na liga, você tem 181. Um amigo que fez 90, 40 e 45 tem 175. Ele teve a melhor rodada, e você está na frente. Não basta mitar uma vez: a constância é que leva o título.
+
+## Liga de patrimônio: para quem gosta de mercado
+
+Aqui não ganha quem pontua mais, e sim quem termina com o maior patrimônio. O preço dos jogadores sobe ou desce depois de cada rodada, e o valor do seu time acompanha.
+
+Ela vale por mês ou turno e abre depois da primeira rodada do campeonato. Se der empate, fica na frente quem pontuou mais.
 
 ## Pontos corridos: um clássico por rodada
 
@@ -46,7 +53,7 @@ Funciona como um campeonato. A tabela é sorteada, e cada time enfrenta um adver
 - O desempate olha, nesta ordem: vitórias, pontuação total das escalações, saldo e o time mais antigo.
 - Quem cria a liga pode definir uma margem de empate.
 
-Só com jogos de ida, uma liga de 10 times dura 9 rodadas. Com ida e volta, são 18.
+Só com jogos de ida, uma liga de 10 times dura 9 rodadas. Com ida e volta, são 18. Nesse caso, a liga pode ter até 20 times; só com ida, até 38.
 
 **E se o número de times for ímpar?** Entra o Time Catimba, para ninguém ficar sem adversário. A pontuação dele é a média dos times da liga naquela rodada.
 
@@ -71,6 +78,7 @@ Uma dica para quem organiza: feche um número exato de times. Se 18 pessoas conf
 - **Grupo de 8 a 12 amigos que gostam de provocar:** pontos corridos.
 - **Pouco tempo ou um feriado:** mata-mata de 8 times.
 - **Turma que joga junto há anos:** clássica anual, com um mata-mata no meio do caminho.
+- **Quem vive de olho nos preços:** liga de patrimônio.
 
 Dá para juntar formatos. O mesmo time pode disputar mais de uma liga, então o grupo pode ter a classificação do ano e um mata-mata em paralelo.
 
@@ -81,7 +89,7 @@ Dá para juntar formatos. O mesmo time pode disputar mais de uma liga, então o 
 3. Quantos times cada pessoa pode inscrever?
 4. O que acontece com quem esquecer de escalar?
 
-A última resposta ajuda a evitar briga: no Catimba, quem não mexe no time repete a escalação da rodada anterior.
+A última resposta ajuda a evitar briga: no Catimba, quem não mexe no time repete a escalação da rodada anterior, com o banco.
 
 ## Perguntas frequentes
 
@@ -102,6 +110,6 @@ Não. Criar liga com os amigos é grátis.
 
 ## Próximo passo
 
-Mande uma enquete no grupo com os três formatos. Depois, siga o guia de [como recriar sua liga do Cartola no Catimba](/blog/como-recriar-sua-liga-do-cartola) e [monte seu time](/fantasy/home?liga=classicas).
+Mande uma enquete no grupo com os formatos e veja qual combina com a turma. Falta batizar a liga? Escolha entre [100 nomes](/blog/nomes-para-liga-de-cartola-e-fantasy). Depois, siga o guia de [como recriar sua liga do Cartola no Catimba](/blog/como-recriar-sua-liga-do-cartola) e [monte seu time](/fantasy/home?liga=classicas).
 
 *Jogo de habilidade. Proibido para menores de 18 anos.*
