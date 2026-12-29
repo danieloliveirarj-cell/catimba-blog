@@ -19,7 +19,7 @@ Este blog é do **Catimba**, fantasy game de futebol brasileiro no ar há 10 ano
 
 Antes de baixar ou se cadastrar, vale responder cinco perguntas:
 
-- **Você joga com uma turma?** Veja se dá para criar uma liga só dos amigos e em quais formatos.
+- **Você joga com a galera?** Veja se dá para criar uma liga só dos amigos e em quais formatos.
 - **Quando você quer jogar?** Alguns fantasy games seguem a rodada do campeonato (uma escalação por semana). Outros montam disputas com os jogos de cada dia.
 - **Quais campeonatos você acompanha?** Brasileirão, Libertadores, ligas europeias, Copa do Mundo, ou outros esportes como NBA e Fórmula 1.
 - **Como você prefere disputar?** Ranking geral, ligas entre amigos, mata-mata ou ligas de fantasy abertas a outros jogadores.
@@ -74,7 +74,7 @@ Modos e campeonatos mudam de uma temporada pra outra, e listas antigas nem sempr
 
 Se você gosta de acompanhar um campeonato inteiro e pensar a escalação com calma durante a semana, o formato de **rodada** é o caminho. É como o Cartola funcionava e como funcionam as ligas clássicas do Catimba. Se a sua vontade de escalar não espera o fim de semana, um **fantasy dos jogos do dia** (como as ligas diárias do Catimba) deixa jogar praticamente todo dia, com Copa do Brasil, Libertadores e jogos europeus no meio da semana.
 
-Dá para combinar os dois: a liga clássica com a turma na rodada e as ligas diárias nos outros dias. [Veja como funciona o Catimba Fantasy](/blog/catimba-fantasy).
+Dá para combinar os dois: a liga clássica com os amigos na rodada e as ligas diárias nos outros dias. [Veja como funciona o Catimba Fantasy](/blog/catimba-fantasy).
 
 ## Perguntas frequentes
 

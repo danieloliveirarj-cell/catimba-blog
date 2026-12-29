@@ -1,5 +1,5 @@
 ---
-titulo: "Nomes para liga de Cartola e fantasy: 100 ideias criativas para a sua turma"
+titulo: "Nomes para liga de Cartola e fantasy: 100 ideias criativas para os seus amigos"
 titulo_seo: "100 nomes para liga de Cartola e fantasy"
 descricao: "Precisa de um nome criativo para a liga? Veja 100 ideias para amigos, família, trabalho e faculdade, com dicas para criar um nome só de vocês."
 slug: nomes-para-liga-de-cartola-e-fantasy
@@ -11,7 +11,7 @@ tema: fantasy
 rascunho: false
 ---
 
-**O melhor nome de liga é aquele que só a sua turma entende.** Ele carrega a brincadeira interna, a história do grupo e a rivalidade que faz a disputa valer.
+**O melhor nome de liga é aquele que só os seus amigos entendem.** Ele carrega a brincadeira interna, a história do grupo e a rivalidade que faz a disputa valer.
 
 Mas, se o grupo travou, aqui vão 100 ideias separadas por tipo de liga. Pegue uma, troque uma palavra e coloque o nome do bairro, da firma ou daquele amigo que nunca escala.
 
@@ -138,7 +138,7 @@ Mas, se o grupo travou, aqui vão 100 ideias separadas por tipo de liga. Pegue u
 
 ## Como criar um nome só de vocês
 
-Junte duas partes: **uma lembrança do grupo** e **um termo de futebol**. Pode ser um apelido, o bairro ou o bar onde a turma se encontra.
+Junte duas partes: **uma lembrança do grupo** e **um termo de futebol**. Pode ser um apelido, o bairro ou o bar onde os amigos se encontram.
 
 | Lembrança | Termo | Nome |
 |---|---|---|
@@ -163,7 +163,7 @@ A graça da liga não está só no título. Combinar uma tradição para o últi
 
 Só vale o que todo mundo topou antes.
 
-Já tem o nome? Escolha entre [clássica, pontos corridos e mata-mata](/blog/ligas-classicas-fantasy-formatos) e chame a turma. O [Paulistão 2027](/blog/paulistao-2027-quando-comeca-fantasy) começa em 9 de janeiro.
+Já tem o nome? Escolha entre [clássica, pontos corridos e mata-mata](/blog/ligas-classicas-fantasy-formatos) e chame a galera. O [Paulistão 2027](/blog/paulistao-2027-quando-comeca-fantasy) começa em 9 de janeiro.
 
 Jogo de habilidade. Proibido para menores de 18 anos.
 

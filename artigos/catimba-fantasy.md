@@ -15,17 +15,17 @@ No **Catimba Fantasy**, você monta um time, cria uma liga com os amigos e soma 
 
 ## A LIGA DOS AMIGOS CONTINUA
 
-O Cartola FC foi encerrado e não terá edição em 2027. A rivalidade do grupo não precisa acabar junto. O Catimba é um fantasy independente, no ar há **10 anos, desde 2016**, e tem ligas clássicas para a turma continuar disputando.
+O Cartola FC foi encerrado e não terá edição em 2027. A rivalidade do grupo não precisa acabar junto. O Catimba é um fantasy independente, no ar há **10 anos, desde 2016**, e tem ligas clássicas para a galera continuar disputando.
 
 - **Um time para a temporada:** os pontos somam rodada a rodada.
-- **Liga com os amigos:** você cria a sua grátis e chama a turma por um código.
+- **Liga com os amigos:** você cria a sua grátis e chama a galera por um código.
 - **Jogadores que valorizam:** o preço muda de uma rodada para outra, e o seu patrimônio acompanha.
 - **Até 5 times grátis por conta:** dá para usar um na liga da família e outro na liga do trabalho.
 - **Sem limite por clube:** escale quantos jogadores do mesmo time quiser, dentro do patrimônio.
 
 Os campeonatos **Inglês, Italiano e Espanhol** já estão abertos. O **Paulista** abre em 30 de dezembro, e o **Brasileirão**, em 10 de janeiro.
 
-## TRÊS JEITOS DE DISPUTAR COM A TURMA
+## TRÊS JEITOS DE DISPUTAR COM OS AMIGOS
 
 | Formato | Como funciona | Combina com |
 |---|---|---|
@@ -48,7 +48,7 @@ Esqueceu de escalar? O time da rodada anterior é repetido.
 
 Aí entram as **ligas diárias**. Cada sala reúne de 2 a 8 jogos do mesmo dia ou horário, e a disputa termina quando esses jogos acabam. Tem Brasileirão, Copa do Brasil, Libertadores, Sul-Americana, campeonatos europeus e torneios de seleções, conforme a agenda.
 
-Uma não atrapalha a outra: você mantém a liga clássica com a turma e entra nas diárias quando quiser.
+Uma não atrapalha a outra: você mantém a liga clássica com os amigos e entra nas diárias quando quiser.
 
 ## REGRAS DAS LIGAS DIÁRIAS
 

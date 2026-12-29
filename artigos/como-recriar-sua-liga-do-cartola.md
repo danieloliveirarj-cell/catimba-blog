@@ -1,7 +1,7 @@
 ---
-titulo: "Como recriar sua liga do Cartola no Catimba e continuar com a turma"
+titulo: "Como recriar sua liga do Cartola no Catimba e continuar com os amigos"
 titulo_seo: "Como recriar sua liga do Cartola no Catimba"
-descricao: "O Cartola acabou, mas a liga dos amigos pode continuar. Veja como guardar a história, escolher o formato, criar a liga no Catimba e chamar a turma."
+descricao: "O Cartola acabou, mas a liga dos amigos pode continuar. Veja como guardar a história, escolher o formato, criar a liga no Catimba e chamar a galera."
 slug: como-recriar-sua-liga-do-cartola
 data: 2026-12-24
 atualizado: 2026-12-24
@@ -26,11 +26,11 @@ O Cartola FC [não terá edição em 2027](/fantasy/alternativas-ao-cartola). En
 
 Prints bastam. Deixe tudo fixado no grupo: é a prova de que o campeão do ano passado foi mesmo campeão.
 
-## Escolha o formato com a turma
+## Escolha o formato com os amigos
 
 No Catimba, a liga com amigos pode ter três formatos. Faça uma enquete antes de criar.
 
-| Se a turma gosta de… | Escolha | Por quê |
+| Se a galera gosta de… | Escolha | Por quê |
 |---|---|---|
 | Valorizar quem é regular | Liga clássica | Vence quem soma mais pontos no período |
 | Ter um adversário por rodada | Pontos corridos | Cada rodada vira um confronto direto |
@@ -43,7 +43,7 @@ A clássica pode valer por rodada, mês, turno ou ano. Se metade do grupo costum
 ## Crie a liga em quatro passos
 
 1. **Crie sua conta** no [Catimba](/fantasy/home?liga=classicas). Funciona no navegador do celular.
-2. **Monte seu time** no campeonato que a turma escolheu. Todos começam com o mesmo patrimônio.
+2. **Monte seu time** no campeonato que os amigos escolheram. Todos começam com o mesmo patrimônio.
 3. **Crie a liga** e defina o formato, o período e se ela usa capitão.
 4. **Inscreva seu time e mande o código no grupo.** Quem cria a liga não entra sozinho nela. Cada amigo cria a conta, monta o time e entra com ele.
 
@@ -65,7 +65,7 @@ Copie, troque o código e mande:
 
 ## Faça um teste antes do Brasileirão
 
-Uma liga curta no Inglês, no Italiano ou no Espanhol mostra quem está animado e quais regras precisam de ajuste. Quando o Brasileirão abrir, a turma já conhece o jogo.
+Uma liga curta no Inglês, no Italiano ou no Espanhol mostra quem está animado e quais regras precisam de ajuste. Quando o Brasileirão abrir, a galera já conhece o jogo.
 
 ## Perguntas frequentes
 
@@ -91,6 +91,6 @@ Não. O Catimba é um fantasy independente, no ar desde 2016.
 
 ## A liga é de vocês
 
-O jogo mudou de endereço. A rivalidade, os apelidos e aquela rodada que ninguém deixa esquecer continuam no grupo. [Monte seu time](/fantasy/home?liga=classicas) e chame a turma.
+O jogo mudou de endereço. A rivalidade, os apelidos e aquela rodada que ninguém deixa esquecer continuam no grupo. [Monte seu time](/fantasy/home?liga=classicas) e chame a galera.
 
 *Jogo de habilidade. Proibido para menores de 18 anos.*

@@ -1,5 +1,5 @@
 ---
-titulo: "Ligas clássicas no fantasy: formatos, regras e como escolher a melhor para a sua turma"
+titulo: "Ligas clássicas no fantasy: formatos, regras e como escolher a melhor para os seus amigos"
 titulo_seo: "Ligas clássicas no fantasy: formatos e como escolher"
 descricao: "Liga clássica, pontos corridos ou mata-mata? Veja como cada formato funciona, quantas rodadas dura e qual combina com o seu grupo de amigos."
 slug: ligas-classicas-fantasy-formatos
@@ -77,7 +77,7 @@ Uma dica para quem organiza: feche um número exato de times. Se 18 pessoas conf
 - **Grupo grande e com gente que some:** clássica mensal.
 - **Grupo de 8 a 12 amigos que gostam de provocar:** pontos corridos.
 - **Pouco tempo ou um feriado:** mata-mata de 8 times.
-- **Turma que joga junto há anos:** clássica anual, com um mata-mata no meio do caminho.
+- **Amigos que jogam juntos há anos:** clássica anual, com um mata-mata no meio do caminho.
 - **Quem vive de olho nos preços:** liga de patrimônio.
 
 Dá para juntar formatos. O mesmo time pode disputar mais de uma liga, então o grupo pode ter a classificação do ano e um mata-mata em paralelo.
@@ -110,6 +110,6 @@ Não. Criar liga com os amigos é grátis.
 
 ## Próximo passo
 
-Mande uma enquete no grupo com os formatos e veja qual combina com a turma. Falta batizar a liga? Escolha entre [100 nomes](/blog/nomes-para-liga-de-cartola-e-fantasy). Depois, siga o guia de [como recriar sua liga do Cartola no Catimba](/blog/como-recriar-sua-liga-do-cartola) e [monte seu time](/fantasy/home?liga=classicas).
+Mande uma enquete no grupo com os formatos e veja qual combina com a galera. Falta batizar a liga? Escolha entre [100 nomes](/blog/nomes-para-liga-de-cartola-e-fantasy). Depois, siga o guia de [como recriar sua liga do Cartola no Catimba](/blog/como-recriar-sua-liga-do-cartola) e [monte seu time](/fantasy/home?liga=classicas).
 
 *Jogo de habilidade. Proibido para menores de 18 anos.*
