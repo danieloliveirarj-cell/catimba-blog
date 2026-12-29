@@ -4,7 +4,7 @@ titulo_seo: "Cartola FC acabou: o que houve e onde jogar em 2027"
 descricao: "O Cartola FC não terá edição em 2027 e o fantasy do Rei do Pitaco encerrou em junho de 2026. Veja datas, motivos e como continuar jogando com os amigos."
 slug: fim-do-cartola-fc-e-rei-do-pitaco
 data: 2026-12-24
-atualizado: 2026-12-26
+atualizado: 2026-12-29
 autor: Daniel Santos
 capa: fim-do-cartola-fc-e-rei-do-pitaco.jpg
 tema: fantasy
@@ -14,6 +14,8 @@ rascunho: false
 O **Cartola FC acabou**: a Globo anunciou o encerramento em 9 de dezembro de 2026, e o jogo não terá edição em 2027. O **fantasy do Rei do Pitaco também acabou**: foi descontinuado em 1º de junho de 2026, segundo respostas da empresa no Reclame Aqui. Em pouco mais de seis meses, o torcedor brasileiro perdeu o fantasy de rodada mais conhecido do país e um dos principais fantasies diários.
 
 Quem quer continuar escalando em 2027 tem opções, e o **Catimba** é uma delas: fantasy de futebol brasileiro no ar desde 2016, com **ligas clássicas**, em que você cria a liga com os amigos e soma pontos a cada rodada, e **ligas diárias**, com os jogos de uma data.
+
+Para muita gente, a liga de amigos tem anos de rivalidade, resenha e história. O jogo acabou, mas essa parte não precisa acabar junto.
 
 Este blog é do Catimba, então temos interesse no assunto. Por isso, as datas e os motivos abaixo trazem a fonte, e o texto também cita outros jogos.
 
@@ -74,7 +76,7 @@ Saber de qual formato você sente falta é o melhor ponto de partida para escolh
 
 Procure um fantasy com pontuação acumulada rodada a rodada e ligas entre amigos.
 
-No **Catimba**, a **liga clássica** soma os pontos do começo ao fim do campeonato. Todos começam com o mesmo patrimônio, e você pode ter mais de um time na mesma conta. Você cria a liga grátis e chama os amigos por um código. Os campeonatos Inglês, Italiano e Espanhol já estão no ar. O **Paulista abre em 30 de dezembro**, e o **Brasileirão, em 10 de janeiro**. O Campeonato Brasileiro começa em 27 de janeiro.
+No **Catimba**, a **liga clássica** soma os pontos do começo ao fim do campeonato. Todos começam com o mesmo patrimônio, e você pode ter mais de um time na mesma conta. Você cria a liga grátis e chama os amigos por um código. Todo time começa o Paulista e o Brasileirão com C$ 120. Já há campeonatos europeus abertos, como o Inglês e o Espanhol. O **Paulista abre em 30 de dezembro**, e o **Brasileirão, em 10 de janeiro**. O Campeonato Brasileiro começa em 27 de janeiro.
 
 ### Se você jogava o fantasy do Rei do Pitaco
 
@@ -133,9 +135,9 @@ Muita liga de Cartola tem mais história do que o próprio time de quem joga. Pa
 2. **Confirme quem continua.** Uma enquete no grupo resolve e mostra quantos times a liga terá.
 3. **Escolham o formato juntos.** Pontos corridos valoriza a regularidade. Mata-mata dá emoção a cada confronto. Ligas mensais ajudam quem costuma abandonar no meio do ano.
 4. **Leiam as regras antes de começar.** Capitão, banco de reservas e pontuação mudam de um fantasy para outro.
-5. **Façam um teste.** Uma liga curta mostra se o grupo gostou antes do próximo Brasileirão.
+5. **Façam um teste.** Uma liga curta, num campeonato europeu ou no Paulista, mostra se o grupo gostou antes do Brasileirão.
 
-No Catimba, você cria a liga e chama a turma por um código. O histórico do Cartola não é transferido, por isso vale guardar os prints.
+No Catimba, você cria a liga e chama a turma por um código. O histórico do Cartola não é transferido, por isso vale guardar os prints. A rivalidade vai junto.
 
 ## O que observar antes de escolher um fantasy
 
@@ -175,7 +177,7 @@ O Catimba tem ligas diárias. Cada uma reúne as partidas de uma data, e a pontu
 
 ### O Catimba já tem Brasileirão na liga clássica?
 
-Abre em 10 de janeiro de 2027. Inglês, Italiano e Espanhol já estão abertos.
+Abre em 10 de janeiro de 2027. Antes, em 30 de dezembro, abre o [Paulista](/blog/paulistao-2027-quando-comeca-fantasy). Campeonatos europeus, como o Inglês e o Espanhol, já estão abertos.
 
 ### Dá para levar minha liga do Cartola para o Catimba?
 
@@ -187,7 +189,7 @@ Não. O Catimba é um fantasy independente, no ar desde 2016. Cartola FC e Rei d
 
 ## A próxima escalação
 
-O fim dos dois jogos fecha uma fase do fantasy brasileiro, mas o grupo de amigos, a resenha e a vontade de acertar o capitão continuam. Escolha o formato que combina com a sua turma e faça um teste antes do Brasileirão.
+O fim dos dois jogos fecha uma fase do fantasy brasileiro, mas o grupo de amigos, a rivalidade, a resenha de cada rodada e a vontade de acertar o capitão continuam. Precisa de ideia para batizar a liga nova? Veja [100 nomes para liga](/blog/nomes-para-liga-de-cartola-e-fantasy). Escolha o formato que combina com a sua turma e faça um teste antes do Brasileirão.
 
 [Conheça as ligas clássicas do Catimba](/fantasy/ligas-classicas)
 
