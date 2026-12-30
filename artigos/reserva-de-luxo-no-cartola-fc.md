@@ -1,10 +1,10 @@
 ---
 titulo: "Reserva de luxo no Cartola FC: como funciona, o banco de reservas e o que mudou nos scouts"
-titulo_seo: "Reserva de luxo no Cartola FC: como funcionava"
-descricao: "Como funcionava o reserva de luxo do Cartola FC, quando ele entrava, as regras do banco e o que mudou em desarmes e defesas em 2025."
+titulo_seo: "Reserva de luxo do Cartola e reserva de ouro do Catimba"
+descricao: "Veja como funcionava o reserva de luxo do Cartola FC, quando ele entrava no time e como é o reserva de ouro do Catimba."
 slug: reserva-de-luxo-no-cartola-fc
 data: 2026-11-09
-atualizado: 2026-12-24
+atualizado: 2026-12-30
 autor: Equipe Catimba
 capa: reserva-de-luxo-no-cartola-fc.jpg
 tema: cartola
@@ -12,13 +12,13 @@ aviso_cartola: true
 rascunho: false
 ---
 
-O **reserva de luxo** chegou ao Cartola FC em 2025 e virou assunto de toda rodada: afinal, quando o jogador do banco entra no lugar de um titular? Junto com ele vieram valores novos para **desarmes** e **defesas**, que mudaram a forma de escolher laterais, volantes e goleiros. Este guia explica o que continua valendo em 2026, o que conseguimos confirmar com fonte e o que preferimos não afirmar. O Catimba é um jogo independente e não tem qualquer ligação com a Globo; o Cartola FC é marca dos respectivos donos.
+O **reserva de luxo** chegou ao Cartola FC em 2025 e virou assunto de toda rodada: afinal, quando o jogador do banco entra no lugar de um titular? Junto com ele vieram valores novos para **desarmes** e **defesas**, que mudaram a forma de escolher laterais, volantes e goleiros. Este guia explica o que valia em 2026, a última edição, o que conseguimos confirmar com fonte e o que preferimos não afirmar. O Catimba é um jogo independente e não tem qualquer ligação com a Globo; o Cartola FC é marca dos respectivos donos.
 
 ## O que é o reserva de luxo
 
 No banco de reservas comum, o suplente só entra se o titular da posição não jogar. O reserva de luxo funciona diferente: você escolhe **um** jogador do banco para ser o seu reserva de luxo, e ele pode substituir o titular que fizer a **menor pontuação**, desde que ele próprio pontue mais. Ou seja, vira um seguro contra o titular que foi mal, e não só contra o que ficou de fora.
 
-Em 2026 o recurso continua no jogo. O guia de rodada do Oficina da Net para a temporada diz que você escolhe um suplente que substitui automaticamente o titular da equipe que fez menos pontos, e que o sistema de scouts e pontuação segue igual ao da temporada passada. Além disso, o código do site oficial do Cartola traz uma tela "como funciona o reserva de luxo" e o campo do time que guarda o reserva escolhido, o que mostra que a ferramenta está no jogo hoje.
+Em 2026, na última edição, o recurso continuou no jogo. O guia de rodada do Oficina da Net para a temporada diz que você escolhe um suplente que substitui automaticamente o titular da equipe que fez menos pontos, e que o sistema de scouts e pontuação segue igual ao da temporada passada. Além disso, o código do site oficial do Cartola traz uma tela "como funciona o reserva de luxo" e o campo do time que guarda o reserva escolhido, o que mostra que a ferramenta estava no jogo.
 
 ## Como o banco de reservas funciona
 
@@ -43,6 +43,16 @@ Quando o recurso estreou, em março de 2025, o ge (Globo Esporte) publicou as re
 Em 2025, vários sites contaram que, se o capitão fosse o pior pontuador da posição, o reserva de luxo assumiria a braçadeira e teria os pontos multiplicados por 1,5. **Não conseguimos confirmar isso para 2026** com fonte oficial, então tratamos como informação não verificada. O que a matéria do ge de 2025 traz é o desempate: se houver empate na menor pontuação, o capitão sai primeiro e sem multiplicador.
 
 Na prática, muita gente prefere escolher o capitão entre os jogadores mais seguros e deixar o reserva de luxo numa posição em que algum titular barato tem risco de zerar. É estratégia, não regra, e depende do seu time.
+
+## Reserva de ouro: como funciona no Catimba
+
+No Catimba, a ideia parecida com o reserva de luxo do Cartola se chama reserva de ouro. Você escolhe até cinco reservas, um por posição, e marca um deles com a estrela.
+
+- **Quando entra:** se ele fizer mais pontos que o titular da mesma posição com menos pontos, entra no lugar dele.
+- **No lugar do capitão:** o reserva herda a multiplicação de 1,5.
+- **Onde vale:** só nas ligas que usam a reserva de ouro.
+
+Os outros reservas entram quando o titular da posição não começa o jogo e faz menos pontos. Veja mais [dúvidas sobre o banco](/blog/perguntas-ligas-classicas-catimba).
 
 ## O que mudou em desarmes e defesas
 
@@ -75,14 +85,14 @@ Para ver na prática como o desarme pesa nas rodadas, leia a entrevista do [Espi
 - **Site oficial:** o código do site cartola.globo.com traz a tela "como funciona o reserva de luxo" e o campo do reserva de luxo no time.
 - **Guia de 2026:** o guia de rodada da Oficina da Net (oficinadanet.com.br) para a temporada 2026 afirma que scouts e pontuação seguem iguais aos de 2025 e descreve o reserva de luxo como o suplente que troca com o titular de menor pontuação.
 - **Regras de ativação:** vêm do tutorial oficial do ge "O que é e como funciona o reserva de luxo no Cartola", de 12/03/2025. A matéria oficial de 13/01/2026 sobre o Cartola 2026 mantém o recurso e diz que o banco de reservas segue na mesma dinâmica dos últimos anos. A central de ajuda da Globo não abriu para nós.
-- **Tabela de scouts:** a matéria oficial do ge de 17/03/2025 traz desarme em 1,5 e defesa em 1,3, e a de 13/01/2026 diz que não houve alteração nos critérios de scouts e pontuações.
+- **Tabela de scouts:** a [matéria oficial do ge de 17/03/2025](https://ge.globo.com/cartola/noticia/2025/03/17/quanto-vale-a-pontuacao-de-cada-scout-no-cartola.ghtml) traz desarme em 1,5 e defesa em 1,3, e a [de 13/01/2026](https://ge.globo.com/cartola/noticia/2026/01/13/mercado-aberto-para-o-brasileirao-no-cartola-2026-saiba-como-jogar-e-criar-o-seu-time.ghtml) diz que não houve alteração nos critérios de scouts e pontuações.
 - **Não confirmado:** o multiplicador de 1,5 no reserva que assume a braçadeira em 2026 e se a posição do reserva de luxo é livre.
 
 ## Perguntas frequentes
 
 ### O reserva de luxo ainda existe no Cartola FC em 2026?
 
-Sim. O recurso estreou em 2025 e aparece no jogo em 2026: o guia de rodada da temporada descreve o suplente que substitui o titular de menor pontuação, e o site oficial traz a tela de explicação do reserva de luxo.
+Existiu até a última edição. O recurso estreou em 2025 e continuou em 2026: o guia de rodada da temporada descreve o suplente que substitui o titular de menor pontuação, e o site oficial traz a tela de explicação do reserva de luxo.
 
 ### O reserva de luxo sempre entra no time?
 
