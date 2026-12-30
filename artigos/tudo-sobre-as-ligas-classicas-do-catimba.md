@@ -208,6 +208,8 @@ Com a conta grátis, você tem:
 - até 30 times favoritos;
 - a Liga Oficial de cada campeonato em que escalar.
 
+O limite de ligas é por conta, e não por time. Se você colocar vários times na mesma liga, ela ocupa uma vaga só.
+
 Também existem ligas com entrada, e o valor aparece antes de você entrar.
 
 ## Catimba Pro: mais times e mais ligas
