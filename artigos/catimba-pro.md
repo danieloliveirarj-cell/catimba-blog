@@ -27,9 +27,16 @@ Para jogar com os amigos, o plano grátis continua valendo. Os planos são para 
 
 Todos os números são o máximo de cada plano. "Cada tipo" quer dizer clássica, mata-mata e pontos corridos: no PRO, por exemplo, você cria até 20 de cada uma e participa de até 20 de cada uma.
 
-Dois detalhes para fazer a conta certa: a liga de uma rodada conta como clássica, e uma liga encerrada continua contando no limite. A Liga Oficial, onde todo time entra sozinho, fica fora da conta.
+### Quanto custa cada plano
 
-Para ver o preço de cada plano, entre na sua conta e abra a [página dos planos](/fantasy/home?pro).
+| Plano | Preço (em reais) | **Preço de lançamento, até 27 de janeiro (em reais)** |
+|---|---:|---:|
+| PRO | 59,90 | **44,90** |
+| VIP50 | 98,90 | **84,90** |
+| VIP100 | 250,00 | **199,00** |
+| Ilimitado | 1.000,00 | **499,90** |
+
+Para assinar, entre na sua conta e abra a [página dos planos](/fantasy/home?pro).
 
 ## O que continua igual para todo mundo
 
@@ -107,6 +114,6 @@ Não. A pontuação é a mesma para todos os times.
 
 Pode subir para um plano maior e pagar só a diferença.
 
-*Limites conferidos na página dos planos em 29 de dezembro de 2026. Jogo de habilidade. Proibido para menores de 18 anos.*
+*Preços e limites conferidos na página dos planos em 29 de dezembro de 2026. Jogo de habilidade. Proibido para menores de 18 anos.*
 
 [Conheça os planos do Catimba Pro](/fantasy/home?pro)
