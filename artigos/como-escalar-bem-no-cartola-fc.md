@@ -1,10 +1,10 @@
 ---
-titulo: "Como escalar bem no Cartola FC: método em passos para montar o time da rodada"
-titulo_seo: "Como escalar bem no Cartola FC: método passo a passo"
-descricao: "Confrontos, esquema tático, posições e capitão: o método de escalação usado no Cartola FC até 2026, que também serve para outros fantasy de futebol."
+titulo: "Como escalar bem no Cartola FC e no Catimba: método em passos para a rodada"
+titulo_seo: "Como escalar bem no Cartola e no Catimba: passo a passo"
+descricao: "Confrontos, esquema tático, posições e capitão: o método de escalação usado no Cartola FC também ajuda a escalar o seu time no Catimba."
 slug: como-escalar-bem-no-cartola-fc
 data: 2026-11-09
-atualizado: 2026-12-24
+atualizado: 2026-12-30
 autor: Equipe Catimba
 capa: como-escalar-bem-no-cartola-fc.jpg
 tema: cartola
@@ -12,11 +12,13 @@ aviso_cartola: true
 rascunho: false
 ---
 
-Não existe escalação perfeita, e quem promete uma está vendendo ilusão. O que existe é **método**: uma sequência de perguntas que você responde toda rodada, na mesma ordem, e que tira o máximo de decisões do palpite. Neste guia você vê esse passo a passo para **escalar bem no Cartola FC**, do objetivo na liga até o capitão, com as regras e os valores conferidos na fonte oficial em 9 de novembro de 2026.
+Para **escalar bem no Cartola FC**, siga sempre a mesma ordem: objetivo na liga, orçamento, jogos da rodada, estatísticas, esquema, jogadores e capitão. O método também ajuda a escalar o seu time no Catimba.
+
+Não existe escalação perfeita, e quem promete uma está vendendo ilusão. O que existe é **método**: uma sequência de perguntas que você responde toda rodada e que tira o máximo de decisões do palpite. As regras e os valores do Cartola foram conferidos na fonte oficial em 9 de novembro de 2026.
 
 Um aviso: futebol tem acaso. Um cartão no primeiro tempo ou um jogador poupado em cima da hora desmontam qualquer análise. Método não elimina a sorte, só faz você depender menos dela. Se você ainda está aprendendo o básico do jogo, comece pelo [guia de como jogar Cartola FC](/blog/como-jogar-cartola-fc) e volte aqui.
 
-## Passo 0: separe o torcedor do cartoleiro
+## Passo 0: separe o torcedor de quem escala
 
 Escalar contra o seu próprio time dói, e é aí que muita rodada se perde. O jogo pontua lances, não paixão. Se o adversário do seu clube tem o melhor atacante da rodada, ele entra. E o inverso vale: pergunte sempre se você escalaria aquele jogador se ele fosse de outro clube.
 
@@ -122,7 +124,7 @@ O mercado do Cartola não separa volante de meia ofensivo, mas o comportamento �
 
 ### Técnico
 
-Segundo o regulamento, a pontuação do técnico é a soma dos pontos dos jogadores do clube dividida por **11**, mais **1 ponto** se o time vencer. Ou seja: escolher técnico é, na prática, escolher um time que tem tudo para vencer e pontuar em conjunto. Se você já tem vários jogadores de um clube, o técnico dele põe mais peso no mesmo jogo, então pese esse risco concentrado.
+No regulamento do Cartola FC, a pontuação do técnico era a soma dos pontos dos jogadores do clube dividida por **11**, mais **1 ponto** se o time vencesse. Essa conta é a do Cartola, não a do Catimba. Ou seja: escolher técnico é, na prática, escolher um time que tem tudo para vencer e pontuar em conjunto. Se você já tem vários jogadores de um clube, o técnico dele põe mais peso no mesmo jogo, então pese esse risco concentrado.
 
 ## Passo 7: capitão e reservas
 
@@ -133,6 +135,14 @@ Como escolher? Pegue o jogador com **maior chance de pontuar bem**, não o de ma
 **O banco de reservas** protege contra o jogador que não entra em campo. Você pode ter um reserva por posição do seu esquema, até cinco, e ele precisa custar o mesmo que o titular mais barato da posição, ou menos. A troca é automática quando o titular não joga.
 
 **O Reserva de Luxo** é um passo além: você escolhe um jogador do banco para substituir o titular de pior pontuação da posição, desde que ele pontue mais. A seleção é opcional e a troca só acontece depois das partidas, e só se todos os titulares da posição tiverem jogado. As regras completas estão em [Reserva de Luxo no Cartola FC](/blog/reserva-de-luxo-no-cartola-fc).
+
+## Como usar este método no Catimba
+
+Os passos deste guia também ajudam a escalar o seu time no Catimba, com três cuidados:
+
+- **Pontuação:** a [tabela do Catimba](/pontuacao) é outra. O desarme, por exemplo, vale 1 ponto, e não 1,5.
+- **Capitão:** na clássica e no mata-mata, quem cria a liga decide se ela usa capitão. Nos pontos corridos, ele sempre conta. O capitão vale 1,5 vez o que pontuar.
+- **Banco:** cada reserva pode custar, no máximo, o mesmo que o titular mais barato da posição dele.
 
 ## Antes de fechar o mercado
 
