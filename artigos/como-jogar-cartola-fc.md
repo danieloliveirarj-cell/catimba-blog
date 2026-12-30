@@ -1,10 +1,10 @@
 ---
-titulo: "Como jogar Cartola FC: como o jogo funcionava e onde continuar em 2027"
-titulo_seo: "Como jogar Cartola FC: como funcionava e onde jogar em 2027"
-descricao: "O Cartola FC acabou e não terá edição em 2027. Veja como o jogo funcionava, a tabela de scouts de 2026 e como continuar a liga com os amigos."
+titulo: "Como jogar Cartola FC: como funcionava e como continuar no Catimba em 2027"
+titulo_seo: "Como jogar Cartola FC: como era e como jogar no Catimba"
+descricao: "O Cartola FC acabou e não terá edição em 2027. Veja como o jogo funcionava, a tabela de scouts de 2026 e como continuar a liga no Catimba."
 slug: como-jogar-cartola-fc
 data: 2026-11-09
-atualizado: 2026-12-26
+atualizado: 2026-12-30
 autor: Equipe Catimba
 capa: como-jogar-cartola-fc.jpg
 tema: cartola
@@ -22,7 +22,7 @@ O Catimba é outro fantasy game de futebol, independente, sem ligação com a Gl
 2. **Leve a galera junto.** Combine no grupo quem continua e qual formato vocês querem.
 3. **Guarde a história da liga.** Tire prints da classificação e dos campeões enquanto o Cartola ainda abrir.
 
-No Catimba, esse formato são as [ligas clássicas](/fantasy/ligas-classicas): você cria a liga grátis, manda o código para os amigos e os pontos somam a cada rodada. Os campeonatos Inglês, Italiano e Espanhol já estão abertos. O Paulista abre em 30 de dezembro, e o Brasileirão, em 10 de janeiro.
+No Catimba, esse formato são as [ligas clássicas](/fantasy/ligas-classicas): você cria a liga grátis, manda o código para os amigos e os pontos somam a cada rodada. Os campeonatos Paulista, Inglês e Espanhol já estão abertos. O Brasileirão abre em 10 de janeiro.
 
 ## O que muda do Cartola para o Catimba
 
@@ -33,7 +33,7 @@ No Catimba, esse formato são as [ligas clássicas](/fantasy/ligas-classicas): v
 | Escalação | 11 jogadores e 1 técnico | 11 jogadores e 1 técnico |
 | Valorização | Sim | Sim |
 | Ligas com amigos | Sim | Sim, grátis para criar |
-| Formatos | Clássica, pontos corridos e mata-mata | Os mesmos três |
+| Formatos | Clássica, pontos corridos e mata-mata | Os mesmos três, mais o de patrimônio |
 | Capitão | 1,5× | Cada liga diz se usa |
 
 O histórico da sua liga no Cartola não é importado. Também existem ligas com entrada no Catimba, e o valor aparece antes de você entrar. Veja mais em [o que muda para quem vem do Cartola](/fantasy/alternativas-ao-cartola).
@@ -42,11 +42,11 @@ O histórico da sua liga no Cartola não é importado. Também existem ligas com
 
 A cada rodada do Brasileirão Série A, você escalava **11 jogadores e 1 técnico** dentro de um orçamento em cartoletas, a moeda virtual do jogo. Cada lance dos escalados virava pontos, os scouts, e a soma do time era comparada com a dos adversários nas ligas.
 
-O ciclo tinha três fases: mercado aberto, para montar o time; mercado fechado, para acompanhar as parciais; e rodada encerrada, com scouts revisados e preços atualizados.
+O ciclo tinha três fases: mercado aberto, para escalar o time; mercado fechado, para acompanhar as parciais; e rodada encerrada, com scouts revisados e preços atualizados.
 
 ### Orçamento e valorização
 
-Em 2026, cada cartoleiro começou a temporada com **C$ 100**. O preço dos jogadores mudava a cada rodada: quem pontuava acima do esperado valorizava, e quem decepcionava desvalorizava. O patrimônio do time acompanhava. Os detalhes estão no guia de [valorização no Cartola FC](/blog/valorizacao-no-cartola-fc).
+Em 2026, cada participante começou a temporada com **C$ 100**. O preço dos jogadores mudava a cada rodada: quem pontuava acima do esperado valorizava, e quem decepcionava desvalorizava. O patrimônio do time acompanhava. Os detalhes estão no guia de [valorização no Cartola FC](/blog/valorizacao-no-cartola-fc).
 
 ### Esquemas táticos
 
@@ -116,10 +116,10 @@ Nada disso garante resultado: o futebol surpreende.
 ## Como continuar a liga com os amigos no Catimba
 
 1. **Crie sua conta** e escolha um campeonato aberto nas [ligas clássicas](/fantasy/ligas-classicas).
-2. **Monte seu time** com 11 jogadores e um técnico, dentro do patrimônio.
-3. **Crie a liga** e escolha o formato: clássica, pontos corridos ou mata-mata.
+2. **Escale o seu time** com 11 jogadores e um técnico, dentro do patrimônio.
+3. **Crie a liga** e escolha o formato: clássica, patrimônio, pontos corridos ou mata-mata. O seu time já entra nela. A de patrimônio vale por mês, turno ou campeonato inteiro.
 4. **Mande o código no grupo.** Cada amigo entra com o time dele.
-5. **Entre com o seu time também** e acompanhe as parciais durante os jogos.
+5. **Acompanhe as parciais** durante os jogos.
 
 Se você prefere uma disputa mais curta, as ligas diárias reúnem os jogos de um dia. O guia de [como jogar fantasy de futebol](/blog/como-jogar-fantasy-de-futebol) explica o passo a passo. Para comparar outros jogos, veja os [fantasy games no Brasil](/blog/fantasy-games-no-brasil-2026).
 
