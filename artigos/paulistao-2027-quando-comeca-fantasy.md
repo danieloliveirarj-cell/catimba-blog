@@ -57,7 +57,7 @@ Criar a liga com os amigos é grátis, e cada conta tem até 5 times grátis. As
 
 ### Quer mais times e mais ligas?
 
-O Catimba tem **vários planos** para quem joga com muitos times ou organiza muitas ligas. Eles vão de 20 a 5.000 times na conta e valem no Paulista e no Brasileirão de 2027, com um pagamento só. Você escolhe pelo número de times que quer ter. Conheça [os planos do Catimba Pro](/blog/catimba-pro).
+O Catimba tem **vários planos** para quem joga com muitos times ou organiza muitas ligas. Eles vão de 20 times na conta até times sem limite e valem no Paulista e no Brasileirão de 2027, com um pagamento só. Você escolhe pelo número de times que quer ter. Conheça [os planos do Catimba Pro](/blog/catimba-pro).
 
 ### E o Brasileirão?
 
