@@ -1,10 +1,10 @@
 ---
-titulo: "Mais escalados do Cartola FC: vale seguir a manada ou escolher o diferencial? Como pensar a rodada"
-titulo_seo: "Mais escalados do Cartola FC: manada ou diferencial?"
-descricao: "O que são os mais escalados do Cartola FC e quando vale seguir a maioria ou escolher o diferencial, conforme sua liga, o capitão e a posição na tabela."
+titulo: "Mais escalados do Cartola FC: seguir a maioria ou escolher o diferencial no Catimba?"
+titulo_seo: "Mais escalados do Cartola: o que vale para o Catimba"
+descricao: "Seguir a maioria ou escolher o diferencial? Veja o que os mais escalados do Cartola FC ensinam para a sua próxima liga com os amigos no Catimba."
 slug: mais-escalados-do-cartola-fc
 data: 2026-11-09
-atualizado: 2026-12-24
+atualizado: 2026-12-30
 autor: Equipe Catimba
 capa: mais-escalados-do-cartola-fc.jpg
 tema: cartola
@@ -12,7 +12,9 @@ aviso_cartola: true
 rascunho: false
 ---
 
-Todo cartoleiro já ficou em dúvida: o atacante que **metade do mundo escalou** vale o risco de ficar de fora, ou compensa escolher alguém que quase ninguém tem? Os **mais escalados do Cartola FC** são a resposta de manhã e o problema à tarde. Este guia explica o que é essa lista e como pensar a escolha de acordo com a **liga em que você joga**, sem prometer fórmula.
+Os **mais escalados do Cartola FC** eram os atletas escolhidos pelo maior número de times na rodada. Seguir essa lista ajuda quem está na frente ou joga em liga pequena; um nome diferente ajuda quem precisa recuperar pontos. A mesma lógica vale na sua liga do Catimba.
+
+Este guia explica o que é essa lista e como pensar a escolha de acordo com a **liga em que você joga**, sem prometer fórmula.
 
 É um texto de estratégia, não de regra. O que é regra (como o capitão valer 1,5 vez) vem da fonte oficial, e o resto é raciocínio.
 
@@ -26,7 +28,7 @@ Um atleta muito escalado costuma ser aquele que tem **boa fase, bom confronto e 
 
 Se **todos** os adversários da sua liga têm o mesmo jogador que você, ele vale pontos para todo mundo e **não muda a posição relativa**. Se ele for bem, ninguém ganha vantagem dele; se for mal, ninguém perde. O jogador só faz diferença no confronto contra quem **não** o escalou.
 
-Um exemplo **hipotético**, só pra ilustrar: numa liga de amigos com poucos times, se o capitão mais popular da rodada está em todos os times e faz 20 pontos, todos somam 30. Quem escolheu outro capitão e fez 12 pontos perde 18 de diferença sem que ninguém tenha "ganho" nada na prática. Já se o capitão popular falha, quem escolheu o diferencial sai na frente. Na liga pequena, seguir a maioria protege você de perder pontos para quem pensou igual; fugir da maioria só compensa se você tiver uma boa razão.
+Um exemplo **hipotético**, só pra ilustrar: numa liga de amigos com poucos times, o capitão mais popular da rodada faz 20 pontos, e quem o escolheu soma 30. Quem escolheu outro capitão, que fez 12 pontos, soma 18 e fica 12 pontos atrás nessa escolha. Já se o capitão popular falha, quem escolheu o diferencial sai na frente. Na liga pequena, seguir a maioria protege você; fugir dela só compensa se você tiver uma boa razão.
 
 ## Quando seguir a manada
 
@@ -44,7 +46,7 @@ Diferencial não é sinônimo de chute. Vale a mesma checagem de sempre: o atlet
 
 ## O capitão: onde a escolha mais pesa
 
-O capitão pontua **1,5 vez**, e o multiplicador vale também para pontuação negativa, segundo a matéria oficial do ge de 13/01/2026. Por isso, é a decisão em que seguir ou fugir da maioria tem mais efeito.
+O capitão pontua **1,5 vez**, e o multiplicador vale também para pontuação negativa, segundo a [matéria oficial do ge de 13/01/2026](https://ge.globo.com/cartola/noticia/2026/01/13/mercado-aberto-para-o-brasileirao-no-cartola-2026-saiba-como-jogar-e-criar-o-seu-time.ghtml). Por isso, é a decisão em que seguir ou fugir da maioria tem mais efeito.
 
 - Na liga pequena, o capitão popular protege de perder pontos.
 - Atrás no ranking, um capitão diferente é a forma mais direta de mudar o jogo.
@@ -64,6 +66,16 @@ Um atleta muito escalado pesa no seu time, mas o preço dele pode subir muito an
 6. **Confira o status antes de o mercado fechar.**
 
 Nenhuma estratégia garante resultado: o jogo depende de rodada, escalação e também de sorte.
+
+## Seguir a maioria ou não na sua liga do Catimba
+
+No Catimba, a resposta depende do formato da liga:
+
+- **Clássica:** ganha quem soma mais pontos no período. Se você está na frente, seguir a maioria protege a vantagem.
+- **Pontos corridos:** você enfrenta um adversário por rodada, e um jogador diferente pode decidir o confronto.
+- **Mata-mata:** quem perde sai. Se você é o azarão, arrisque um nome que o adversário não tem.
+
+Você escala uma vez por rodada, e o time vale em todas as ligas dele naquele campeonato. Para testar outra estratégia, escale mais um time. Compare os [formatos de liga](/blog/ligas-classicas-fantasy-formatos) antes de criar a sua.
 
 ## Perguntas frequentes
 
