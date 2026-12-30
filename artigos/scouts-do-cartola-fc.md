@@ -1,10 +1,10 @@
 ---
 titulo: "Scouts do Cartola FC: tabela de pontos de cada scout em 2026, por posição e com fonte oficial"
-titulo_seo: "Scouts do Cartola FC: tabela de pontos da última edição"
-descricao: "Quanto valia cada scout do Cartola FC em 2026, a última edição: gol, assistência, desarme, defesa e cartões, conferidos na fonte oficial do ge."
+titulo_seo: "Scouts do Cartola FC e do Catimba: tabela de pontos"
+descricao: "Veja quanto valia cada scout do Cartola FC em 2026, por posição, e o que muda na pontuação do Catimba. No desarme, por exemplo, o valor é outro."
 slug: scouts-do-cartola-fc
 data: 2026-11-09
-atualizado: 2026-12-24
+atualizado: 2026-12-30
 autor: Equipe Catimba
 capa: scouts-do-cartola-fc.jpg
 tema: cartola
@@ -12,7 +12,9 @@ aviso_cartola: true
 rascunho: false
 ---
 
-**Scouts** são as ações de cada jogador que o Cartola FC transforma em pontos: gol, assistência, desarme, defesa, cartão e por aí vai. Quem entende quanto vale cada uma escala com mais critério. Esta é a tabela dos **scouts do Cartola FC em 2026**, conferida na fonte oficial, com o que muda de posição pra posição e o que **não** existe na pontuação, mesmo que alguns sites digam o contrário.
+**Scouts** são as ações de cada jogador que viram pontos: gol, assistência, desarme, defesa, cartão e outras. Aqui está a tabela dos **scouts do Cartola FC em 2026**, conferida na fonte oficial, e o que muda no Catimba, onde o desarme vale 1 ponto, e não 1,5.
+
+Você também vê o que muda de posição pra posição e o que **não** existe na pontuação, mesmo que alguns sites digam o contrário.
 
 Valores conferidos em **09/11/2026**. A matéria oficial do ge de 13/01/2026 diz que **não houve alteração nos critérios de scouts e nas pontuações** em relação a 2025, então vale a tabela abaixo.
 
@@ -70,6 +72,20 @@ Alguns sites listam scouts que **não aparecem na tabela oficial** do ge. Os doi
 - **Defesa difícil.** A tabela oficial só tem "defesa" (+1,3); não separa por dificuldade.
 
 Se uma tabela de terceiros mostrar esses itens, ou valores diferentes dos acima (por exemplo, cartão amarelo diferente de −1,0), desconfie e volte à fonte oficial.
+
+## Quanto vale cada scout no Catimba
+
+No Catimba, gol (+8), assistência (+5) e jogo sem sofrer gol (+5) valem o mesmo que valiam no Cartola em 2026. Cinco lances mudam:
+
+| Lance | Cartola em 2026 | Catimba |
+|---|---|---|
+| Desarme | +1,5 | +1 |
+| Interceptação | não está na tabela | +0,8 |
+| Defesa de pênalti | +7 | +8 |
+| Falta cometida | −0,3 | −0,5 |
+| Impedimento | −0,1 | −0,3 |
+
+A tabela do Catimba é a mesma nas ligas clássicas e nas diárias. Antes de montar seu time, abra a [pontuação do Catimba](/pontuacao) e refaça a conta dos jogadores que vivem de desarme.
 
 ## Como usar a tabela na hora de escalar
 
