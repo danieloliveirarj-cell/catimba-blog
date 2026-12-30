@@ -4,7 +4,7 @@ titulo_seo: "Cartola FC acabou: o que houve e como jogar no Catimba"
 descricao: "O Cartola FC acabou e não terá edição em 2027. Veja os motivos, o fim do Rei do Pitaco e como seguir com a liga dos amigos no Catimba Fantasy."
 slug: fim-do-cartola-fc-e-rei-do-pitaco
 data: 2026-12-24
-atualizado: 2026-12-29
+atualizado: 2026-12-30
 autor: Daniel Santos
 capa: fim-do-cartola-fc-e-rei-do-pitaco.jpg
 tema: fantasy
@@ -91,7 +91,7 @@ A liga inglesa e a UEFA mantêm fantasies oficiais das suas competições. Eles 
 | | Cartola FC | Catimba |
 |---|---|---|
 | Disputa | Rodada a rodada | Ligas clássicas e ligas diárias |
-| Times por conta | Um | Vários, cada um em várias ligas |
+| Times por conta | Um | Até 5 no grátis, e mais nos planos do Pro |
 | Patrimônio | Cartoletas, com valorização | Mesmo valor inicial para todos na liga clássica, com valorização a cada rodada |
 | Banco de reservas | Zerava no fim da rodada | Não zera na liga clássica; lateral e zagueiro têm bancos separados |
 | Ligas com amigos | Sim | Sim: clássica (rodada, mês, turno ou ano), patrimônio, pontos corridos e mata-mata |
