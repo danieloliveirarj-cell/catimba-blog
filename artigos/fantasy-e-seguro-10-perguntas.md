@@ -1,17 +1,17 @@
 ---
-titulo: "O Catimba é seguro? 10 perguntas para fazer antes de se cadastrar em um fantasy"
-titulo_seo: "Catimba é seguro? 10 perguntas antes do cadastro"
-descricao: "Quem é a empresa, quais dados pede, como fala com você e como sair: 10 perguntas para fazer a qualquer fantasy, com as respostas do Catimba."
+titulo: "O Catimba é confiável? 10 perguntas para fazer antes de se cadastrar em um fantasy"
+titulo_seo: "Catimba é confiável? 10 perguntas antes do cadastro"
+descricao: "O Catimba é seguro e confiável? Veja quem é a empresa, quais dados pede, como fala com você e como sair, em 10 perguntas que valem para todo fantasy."
 slug: fantasy-e-seguro-10-perguntas
 data: 2026-12-29
-atualizado: 2026-12-29
+atualizado: 2026-12-30
 autor: Equipe Catimba
 capa: fantasy-e-seguro-10-perguntas.jpg
 tema: fantasy
 rascunho: false
 ---
 
-**Um fantasy confiável deixa claro quem é a empresa, como o jogo pontua e como você fala com alguém quando algo dá errado.** Com o fim do Cartola, muita gente está escolhendo um jogo novo. É normal ter dúvida antes de criar a conta e chamar os amigos.
+**Um fantasy confiável deixa claro quem é a empresa, como o jogo pontua e como você fala com alguém quando algo dá errado.** Com o fim do Cartola, muita gente está escolhendo um jogo novo, e o Catimba é uma das opções. É normal ter dúvida antes de criar a conta e chamar os amigos.
 
 Por isso, separamos 10 perguntas que servem para qualquer fantasy. Embaixo de cada uma está a resposta do Catimba. Este blog é nosso, então não vamos dar nota para nós mesmos: confira e tire a sua conclusão.
 
@@ -25,17 +25,17 @@ Procure nome, CNPJ e história no próprio site. Se só houver um perfil de rede
 ### 2. As regras estão abertas antes do cadastro?
 Você deveria conseguir ler quanto vale cada lance sem criar conta. Regra escondida só aparece na hora da briga.
 
-**No Catimba:** as [regras](/fantasy/como-jogar) e a [tabela de pontuação](/pontuacao) abrem sem cadastro, com capitão, reservas e prazos.
+**No Catimba:** as [regras](/fantasy/como-jogar) e a [tabela de pontuação](/pontuacao) abrem sem cadastro, com capitão, reservas e prazos. Os [quatro formatos de liga](/blog/ligas-classicas-fantasy-formatos) também estão explicados.
 
 ### 3. O campeonato que você quer já está aberto?
 "Em breve" não é "no ar". Veja se há rodada disponível e o horário de fechamento.
 
-**No Catimba:** as ligas clássicas já têm campeonatos europeus, como o Inglês e o Espanhol. O Paulista abre em 30 de dezembro, e o Brasileirão, em 10 de janeiro de 2027. A página de [campeonatos](/fantasy/campeonatos) mostra a lista.
+**No Catimba:** o Paulista já está aberto nas ligas clássicas, junto com campeonatos europeus, como o Inglês e o Espanhol. O Brasileirão abre em 10 de janeiro de 2027. A página de [campeonatos](/fantasy/campeonatos) mostra a lista.
 
 ### 4. O que é grátis e o que é pago?
 Leia o limite do plano gratuito. Se houver cobrança, o valor precisa aparecer antes da confirmação.
 
-**No Catimba:** nas ligas clássicas, montar até 5 times e criar a liga com os amigos é grátis. Também existem ligas com entrada, e o valor aparece antes de você entrar.
+**No Catimba:** nas ligas clássicas, escalar até 5 times e criar a liga com os amigos é grátis. Também existem ligas com entrada, e o valor aparece antes de você entrar.
 
 ### 5. Quais dados eles pedem, e por quê?
 Todo pedido precisa de explicação. E ninguém deve pedir a sua senha por mensagem.
@@ -97,7 +97,10 @@ Jogo de habilidade. Proibido para menores de 18 anos.
 Depende da empresa. Confira quem opera, se as regras são públicas e como o atendimento responde.
 
 ### O Catimba é confiável?
-O Catimba está no ar desde 2016, informa a empresa e o CNPJ e publica as regras antes do cadastro. Use as 10 perguntas acima e tire a sua conclusão.
+O Catimba está no ar desde 2016, informa a empresa e o CNPJ, publica as regras e a pontuação antes do cadastro e deixa você mesmo pedir a exclusão da conta. As 10 respostas acima mostram onde conferir cada ponto.
+
+### O Catimba substitui o Cartola?
+O Catimba é uma alternativa ao Cartola FC, que não terá edição em 2027. Ele é independente da Globo e tem ligas com amigos, capitão, reservas e valorização. Veja a [comparação entre os fantasy](/fantasy/alternativas-ao-cartola).
 
 ### É seguro informar CPF em um fantasy?
 Só informe no site ou aplicativo oficial e quando houver um motivo claro. Leia antes a política de privacidade.
