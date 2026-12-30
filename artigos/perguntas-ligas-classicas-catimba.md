@@ -4,27 +4,27 @@ titulo_seo: "Ligas clássicas do Catimba: 28 dúvidas respondidas"
 descricao: "Quantos times posso ter? E se eu esquecer de escalar? Veja 28 respostas curtas sobre time, capitão, reservas e ligas clássicas do Catimba."
 slug: perguntas-ligas-classicas-catimba
 data: 2026-12-24
-atualizado: 2026-12-29
+atualizado: 2026-12-30
 autor: Daniel Santos
 capa: perguntas-ligas-classicas-catimba.jpg
 tema: fantasy
 rascunho: false
 ---
 
-**Nas ligas clássicas do Catimba, você monta um time, soma pontos a cada rodada e disputa ligas com os amigos.** Aqui estão as respostas curtas para as dúvidas mais comuns.
+**Nas ligas clássicas do Catimba, você escala um time, soma pontos a cada rodada e disputa ligas com os amigos.** Aqui estão as respostas curtas para as dúvidas mais comuns.
 
 Revisamos estas respostas em 29 de dezembro de 2026.
 
 ## Começo
 
 ### 1. Preciso pagar para jogar?
-Não. Montar o time e criar a liga com os amigos é grátis. Também existem ligas com entrada, e o valor aparece antes de você entrar.
+Não. Escalar o time e criar a liga com os amigos é grátis. Também existem ligas com entrada, e o valor aparece antes de você entrar.
 
 ### 2. Quantos times posso ter?
-Até cinco times grátis por conta. Para ter mais, consulte os planos.
+Até cinco times grátis por conta. Para ter mais times e mais ligas, veja os planos do [Catimba Pro](/blog/catimba-pro).
 
 ### 3. Quais campeonatos já estão abertos?
-Há campeonatos europeus abertos, como o Inglês e o Espanhol. O Paulista abre em 30 de dezembro, e o Brasileirão, em 10 de janeiro. A Champions League vem em breve.
+O [Paulistão 2027](/blog/paulistao-2027-quando-comeca-fantasy) já está aberto, com a primeira rodada em 9 e 10 de janeiro. O Inglês e o Espanhol também estão abertos. O Brasileirão está pronto, e a escalação abre em 10 de janeiro. A Champions League vem em breve.
 
 ### 4. Funciona no celular?
 Sim. Funciona no navegador, sem baixar nada. Quem prefere aplicativo pode usar o Parciais Catimba, na App Store e no Google Play.
@@ -49,8 +49,8 @@ Sim. Cada time começa o campeonato com o mesmo patrimônio.
 ### 10. Os jogadores valorizam?
 Sim. Depois de cada rodada, o preço sobe ou desce conforme os pontos que o jogador fez. O patrimônio do seu time acompanha.
 
-### 11. Preciso montar um time para cada liga?
-Não. Você escala uma vez por campeonato, e o time vale nas ligas em que estiver.
+### 11. Preciso escalar um time para cada liga?
+Não. Você escala uma vez por rodada, e o time vale em todas as ligas dele naquele campeonato.
 
 ### 12. E se eu esquecer de escalar?
 O time da rodada anterior é repetido, com o banco. Se você nunca escalou naquele campeonato, não há time para repetir.
@@ -84,7 +84,7 @@ Crie a liga e mande o código. Só entra quem tiver o convite. O seu time já en
 Clássica, que pode valer por rodada, mês, turno ou temporada; pontos corridos, com um adversário por rodada; mata-mata, em que quem perde sai; e patrimônio, em que vence o time mais valioso.
 
 ### 21. O que é a liga de patrimônio?
-É uma liga em que ganha quem termina com o maior patrimônio, e não com mais pontos. Se der empate, fica na frente quem pontuou mais. Ela abre depois da primeira rodada, por mês ou turno.
+É uma liga em que ganha quem termina com o maior patrimônio, e não com mais pontos. Se der empate, fica na frente quem pontuou mais. Ela vale por mês, turno ou campeonato inteiro.
 
 ### 22. Posso entrar depois que a liga começou?
 Não. As inscrições fecham junto com o mercado da primeira rodada da liga. Você pode criar outra a partir da rodada seguinte.
@@ -100,7 +100,7 @@ Nos pontos corridos, pontuação igual vale 1 ponto para cada. No mata-mata, pas
 Gol vale 8 pontos, assistência vale 5 e desarme vale 1. A [tabela completa](/pontuacao) é a mesma das ligas diárias.
 
 ### 25. Como o técnico pontua?
-Pela média dos jogadores do time dele que entraram em campo. Se 14 jogadores entraram e somaram 70 pontos, o técnico faz 5.
+A regra de pontos do técnico está na página de [pontuação do Catimba](/pontuacao).
 
 ### 26. E se o jogo do meu jogador for adiado?
 Ele fica com zero ponto e aparece como "não jogou".
