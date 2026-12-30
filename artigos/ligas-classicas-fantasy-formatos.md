@@ -1,17 +1,17 @@
 ---
-titulo: "Ligas clássicas no fantasy: formatos, regras e como escolher a melhor para os seus amigos"
-titulo_seo: "Ligas clássicas no fantasy: formatos e como escolher"
-descricao: "Liga clássica, pontos corridos ou mata-mata? Veja como cada formato funciona, quantas rodadas dura e qual combina com o seu grupo de amigos."
+titulo: "Ligas clássicas no fantasy: formatos do Catimba e como escolher o melhor para os seus amigos"
+titulo_seo: "Ligas clássicas no fantasy: os formatos do Catimba"
+descricao: "Clássica, pontos corridos ou mata-mata? Veja como funciona cada formato de liga do Catimba, quantas rodadas dura e qual combina com os amigos."
 slug: ligas-classicas-fantasy-formatos
 data: 2026-12-24
-atualizado: 2026-12-29
+atualizado: 2026-12-30
 autor: Equipe Catimba
 capa: ligas-classicas-fantasy-formatos.jpg
 tema: fantasy
 rascunho: false
 ---
 
-**Liga clássica é a disputa em que os pontos do seu time somam rodada a rodada, e vence quem tiver mais no fim do período.** Ela é o formato que o cartoleiro conhece. No Catimba, a área de ligas clássicas também tem pontos corridos e mata-mata, em que você enfrenta um adversário por rodada.
+**Liga clássica é a disputa em que os pontos do seu time somam rodada a rodada, e vence quem tiver mais no fim do período.** Ela é o formato que quem jogava Cartola já conhece. No Catimba, a área de ligas clássicas também tem pontos corridos e mata-mata, em que você enfrenta um adversário por rodada.
 
 Tem ainda a liga de patrimônio, em que vence quem administra melhor o time. As regras abaixo foram conferidas em 28 de dezembro de 2026.
 
@@ -43,7 +43,7 @@ O período muda o clima da disputa:
 
 Aqui não ganha quem pontua mais, e sim quem termina com o maior patrimônio. O preço dos jogadores sobe ou desce depois de cada rodada, e o valor do seu time acompanha.
 
-Ela vale por mês ou turno e abre depois da primeira rodada do campeonato. Se der empate, fica na frente quem pontuou mais.
+Ela vale por mês, turno ou campeonato inteiro. Se der empate, fica na frente quem pontuou mais.
 
 ## Pontos corridos: um clássico por rodada
 
@@ -68,7 +68,7 @@ As chaves são sorteadas, e cada fase dura uma rodada. Quem faz menos pontos sai
 | 16 | 4 |
 | 32 | 5 |
 
-Se der empate, passa quem tem mais pontos no campeonato até a rodada anterior. A liga pode ter disputa de terceiro lugar.
+Se der empate, passa quem tem mais pontos no campeonato até a rodada anterior.
 
 Uma dica para quem organiza: feche um número exato de times. Se 18 pessoas confirmarem numa liga de 32, jogam 16, e os dois últimos a entrar ficam fora.
 
@@ -110,6 +110,6 @@ Não. Criar liga com os amigos é grátis.
 
 ## Próximo passo
 
-Mande uma enquete no grupo com os formatos e veja qual combina com a galera. Falta batizar a liga? Escolha entre [100 nomes](/blog/nomes-para-liga-de-cartola-e-fantasy). Depois, siga o guia de [como recriar sua liga do Cartola no Catimba](/blog/como-recriar-sua-liga-do-cartola) e [monte seu time](/fantasy/home?liga=classicas).
+Mande uma enquete no grupo com os formatos e veja qual combina com a galera. Falta batizar a liga? Escolha entre [100 nomes](/blog/nomes-para-liga-de-cartola-e-fantasy). Depois, siga o guia de [como recriar sua liga do Cartola no Catimba](/blog/como-recriar-sua-liga-do-cartola) e [escale o seu time](/fantasy/home?liga=classicas).
 
 *Jogo de habilidade. Proibido para menores de 18 anos.*
