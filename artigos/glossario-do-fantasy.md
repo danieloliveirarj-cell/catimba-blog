@@ -4,7 +4,7 @@ titulo_seo: "Glossário do fantasy: scouts e termos do Catimba"
 descricao: "O que é scout, capitão, reserva de ouro, mitar e parcial? Veja o glossário do fantasy de futebol com os pontos de cada lance no Catimba."
 slug: glossario-do-fantasy
 data: 2026-12-29
-atualizado: 2026-12-29
+atualizado: 2026-12-30
 autor: Equipe Catimba
 capa: glossario-do-fantasy.jpg
 tema: fantasy
@@ -13,17 +13,17 @@ rascunho: false
 
 **Scout é cada lance de um jogador que vira dado, como gol, desarme, falta ou defesa.** No Catimba, cada scout vale pontos: um gol soma 8, uma assistência soma 5 e um cartão amarelo tira 1. A lógica é a mesma que o Cartola FC usava.
 
-Este glossário serve para quem está montando o primeiro time e para quem já joga há anos, mas nunca perguntou no grupo o que era "diferencial". Os valores são os da [tabela de pontuação do Catimba](/pontuacao), a mesma nas ligas clássicas e nas diárias.
+Este glossário serve para quem está escalando o primeiro time e para quem já joga há anos, mas nunca perguntou no grupo o que era "diferencial". Os valores são os da [tabela de pontuação do Catimba](/pontuacao), a mesma nas ligas clássicas e nas diárias.
 
 ## O básico para começar
 
-**Fantasy game:** jogo em que você monta um time com atletas de verdade e pontua pelo que eles fazem nas partidas.
+**Fantasy game:** jogo em que você escala um time com atletas de verdade e pontua pelo que eles fazem nas partidas.
 
 **Escalação:** os jogadores que você escolheu para a disputa. No Catimba, são 11 titulares e 1 técnico, mais os reservas.
 
 **Esquema ou formação:** como os titulares se dividem em campo. No 4-3-3, por exemplo, são quatro defensores, três meias e três atacantes, além do goleiro.
 
-**Orçamento:** o valor virtual disponível para montar o time. Nas ligas diárias, é igual para todos, e o preço do jogador não muda.
+**Orçamento:** o valor virtual disponível para escalar o time. Nas ligas diárias, é igual para todos, e o preço do jogador não muda.
 
 **Patrimônio:** o orçamento do seu time ao longo de uma liga clássica. No Paulistão e no Brasileirão do Catimba, todos começam com C$ 120. Depois, ele sobe ou desce com os seus jogadores.
 
@@ -109,7 +109,7 @@ Quer fazer a conta de um jogador? A página de [pontuação](/pontuacao) tem um 
 
 **Liga clássica:** soma os pontos ao longo do período. Vence quem tiver mais no fim.
 
-**Liga de patrimônio:** vence quem termina com o time mais valioso. Abre depois da primeira rodada, por mês ou turno.
+**Liga de patrimônio:** vence quem termina com o time mais valioso. Vale por mês, turno ou campeonato inteiro.
 
 **Pontos corridos:** cada time enfrenta um adversário por rodada, com 3 pontos por vitória e 1 por empate.
 
@@ -158,7 +158,7 @@ A parcial é a conta durante os jogos. O resultado final sai depois que os lance
 
 ## Do glossário à prática
 
-Agora você já entende metade das mensagens do grupo. A outra metade é provocação, e essa se aprende jogando. Monte o time, chame os amigos e tente ser o próximo mito da rodada.
+Agora você já entende metade das mensagens do grupo. A outra metade é provocação, e essa se aprende jogando. Escale o seu time, chame os amigos e tente ser o próximo mito da rodada.
 
 Jogo de habilidade. Proibido para menores de 18 anos.
 
