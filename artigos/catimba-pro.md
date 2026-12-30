@@ -25,7 +25,7 @@ Para jogar com os amigos, o plano grátis continua valendo. Os planos são para 
 | VIP100 | 100 | 100 | 10.000 | 300 |
 | Ilimitado | sem limite | sem limite | | sem limite |
 
-Todos os números são o máximo de cada plano. No Ilimitado, times, ligas e favoritos não têm limite. "Cada tipo" quer dizer clássica, mata-mata e pontos corridos: no PRO, por exemplo, você cria até 20 de cada uma e participa de até 20 de cada uma.
+Todos os números são o máximo de cada plano. No Ilimitado, times, ligas e favoritos não têm limite. "Cada tipo" quer dizer clássica, mata-mata e pontos corridos: no PRO, por exemplo, você cria até 20 de cada uma e participa de até 20 de cada uma. O limite de ligas é por conta, e não por time. Se você colocar vários times na mesma liga, ela ocupa uma vaga só.
 
 ### Quanto custa cada plano
 
