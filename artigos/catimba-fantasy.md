@@ -1,17 +1,17 @@
 ---
 titulo: "Catimba Fantasy: crie sua liga com os amigos e jogue a temporada inteira"
 titulo_seo: "Catimba Fantasy: sua liga de futebol com os amigos"
-descricao: "Conheça o Catimba Fantasy: monte seu time, crie a liga com os amigos e some pontos a cada rodada. Veja os formatos, as regras e como começar."
+descricao: "Conheça o Catimba Fantasy: escale seu time, crie a liga com os amigos e some pontos a cada rodada. Veja os formatos, as regras e como começar."
 slug: catimba-fantasy
 data: 2026-10-29
-atualizado: 2026-12-26
+atualizado: 2026-12-30
 autor: Equipe Catimba
 capa: catimba-fantasy.jpg
 tema: fantasy
 rascunho: false
 ---
 
-No **Catimba Fantasy**, você monta um time, cria uma liga com os amigos e soma pontos a cada rodada, até o fim da temporada. São as [ligas clássicas](/fantasy/ligas-classicas), o formato que o cartoleiro conhece. E, para quem quer escalar também no meio da semana, existem as ligas diárias.
+No **Catimba Fantasy**, você escala um time, cria uma liga com os amigos e soma pontos a cada rodada, até o fim da temporada. São as [ligas clássicas](/fantasy/ligas-classicas), o formato que quem jogava Cartola já conhece. E, para quem quer escalar também no meio da semana, existem as ligas diárias.
 
 ## A LIGA DOS AMIGOS CONTINUA
 
@@ -23,13 +23,14 @@ O Cartola FC foi encerrado e não terá edição em 2027. A rivalidade do grupo 
 - **Até 5 times grátis por conta:** dá para usar um na liga da família e outro na liga do trabalho.
 - **Sem limite por clube:** escale quantos jogadores do mesmo time quiser, dentro do patrimônio.
 
-Os campeonatos **Inglês, Italiano e Espanhol** já estão abertos. O **Paulista** abre em 30 de dezembro, e o **Brasileirão**, em 10 de janeiro.
+Os campeonatos **Paulista, Inglês e Espanhol** já estão abertos. O **Brasileirão** abre em 10 de janeiro.
 
-## TRÊS JEITOS DE DISPUTAR COM OS AMIGOS
+## QUATRO JEITOS DE DISPUTAR COM OS AMIGOS
 
 | Formato | Como funciona | Combina com |
 |---|---|---|
 | Clássica | Vence quem soma mais pontos no período | Grupo grande, que gosta de regularidade |
+| Patrimônio | Vence quem termina com o time mais valioso; vale por mês, turno ou campeonato inteiro | Quem gosta de acompanhar os preços |
 | Pontos corridos | Um adversário por rodada; vitória vale 3 pontos | Amigos que gostam de confronto direto |
 | Mata-mata | Quem faz menos pontos sai | Disputa curta e com emoção |
 
@@ -38,9 +39,9 @@ A clássica pode valer por rodada, mês, turno ou temporada. Se o grupo costuma 
 ## COMO CRIAR A LIGA COM OS AMIGOS
 
 1. **Crie sua conta** no Catimba, pelo navegador do celular.
-2. **Escolha o campeonato e monte seu time:** 11 jogadores e 1 técnico.
+2. **Escolha o campeonato e escale o seu time:** 11 jogadores e 1 técnico.
 3. **Crie a liga** e defina o formato, o período e se ela usa capitão.
-4. **Entre com o seu time e mande o código no grupo.** Cada amigo entra com o time dele.
+4. **Mande o código no grupo.** O seu time já entra quando você cria a liga, e cada amigo entra com o dele.
 
 Esqueceu de escalar? O time da rodada anterior é repetido.
 
@@ -61,17 +62,17 @@ Nas ligas clássicas, cada liga mostra as próprias regras. A lista abaixo vale 
 - **Substituição automática:** você escala 1 reserva por posição do esquema (5 com laterais, 4 nos esquemas sem lateral). Se um titular não começar jogando, vale a maior pontuação entre ele e o reserva da mesma posição.
 - **Parciais ao vivo:** você acompanha a pontuação durante os jogos. Quando as partidas da sala terminam, os scouts são revisados e a pontuação final é confirmada.
 - **Com ou sem capitão:** escolha se prefere jogar com um capitão que pontua mais ou numa disputa sem essa vantagem.
-- **Limitadas ou ilimitadas:** algumas ligas aceitam um número definido de times; outras deixam você montar quantas equipes quiser.
-- **Montagem do time:** 11 titulares, 1 técnico e 1 reserva por posição do esquema (5 com laterais, 4 sem lateral), dentro do orçamento da sala. O orçamento é igual pra todo mundo.
+- **Limitadas ou ilimitadas:** algumas ligas aceitam um número definido de times; outras deixam você escalar quantos times quiser.
+- **Escalação do time:** 11 titulares, 1 técnico e 1 reserva por posição do esquema (5 com laterais, 4 sem lateral), dentro do orçamento da sala. O orçamento é igual pra todo mundo.
 - **Fechamento da sala:** dá pra mexer na escalação até a sala fechar. Depois disso o time fica definido, com exceção das substituições automáticas.
-- **Mais de um time:** quer testar estratégias diferentes? Monte várias equipes na mesma sala e jogue em quantas salas quiser, respeitando as regras de cada liga.
+- **Mais de um time:** quer testar estratégias diferentes? Escale vários times na mesma sala e jogue em quantas salas quiser, respeitando as regras de cada liga.
 - **Jogo adiado ou cancelado:** dependendo do caso, a sala pode ser cancelada.
 
 ## DEZ ANOS DE HISTÓRIA, DE RODADA EM RODADA
 
 Em uma década, o Catimba viu muita coisa mudar no mundo dos fantasy games: plataformas novas chegaram, empresas grandes entraram na disputa, concorrentes saíram e até as regras do setor mudaram.
 
-E o Catimba continuou firme, com a mesma essência: disputas entre cartoleiros, regras claras e muita competição. São **10 anos de história**, muitas rodadas disputadas e uma paixão pelo fantasy que continua mais viva do que nunca.
+E o Catimba continuou firme, com a mesma essência: disputas entre amigos, regras claras e muita competição. São **10 anos de história**, muitas rodadas disputadas e uma paixão pelo fantasy que continua mais viva do que nunca.
 
 ## QUEM FAZ O CATIMBA
 
@@ -85,15 +86,15 @@ Não. O Catimba Fantasy é um jogo independente, com escalação e pontuação p
 
 ### Dá pra jogar a temporada inteira com os amigos?
 
-Dá, nas [ligas clássicas](/fantasy/ligas-classicas). Você cria a liga, escolhe entre clássica, pontos corridos e mata-mata e manda o código no grupo.
+Dá, nas [ligas clássicas](/fantasy/ligas-classicas). Você cria a liga, escolhe entre clássica, patrimônio, pontos corridos e mata-mata e manda o código no grupo.
 
 ### Quais campeonatos estão abertos nas ligas clássicas?
 
-Inglês, Italiano e Espanhol. O Paulista abre em 30 de dezembro, e o Brasileirão, em 10 de janeiro.
+Paulista, Inglês e Espanhol. O Brasileirão abre em 10 de janeiro.
 
 ### Posso escalar mais de um time?
 
-Pode. Nas ligas clássicas, são até 5 times grátis por conta. Nas diárias, você monta várias equipes na mesma sala, respeitando os limites de cada liga.
+Pode. Nas ligas clássicas, são até 5 times grátis por conta, e o [Catimba Pro](/blog/catimba-pro) aumenta esse limite. Nas diárias, você escala vários times na mesma sala, respeitando os limites de cada liga.
 
 ### Quantos jogadores preciso escalar?
 
@@ -118,7 +119,7 @@ Pode. O Catimba Fantasy funciona direto no site, inclusive no celular. Não prec
 ## COMO COMEÇAR A JOGAR?
 
 1. **Crie sua conta** em catimbascores.com.br.
-2. **Monte seu time** em um dos campeonatos abertos.
+2. **Escale o seu time** em um dos campeonatos abertos.
 3. **Crie a liga, chame os amigos** e acompanhe a classificação a cada rodada.
 
 **Catimba Fantasy: a sua liga, os seus amigos e uma nova disputa a cada rodada.** ⚽
