@@ -1,17 +1,17 @@
 ---
 titulo: "Catimba Pro 2027: os planos, o que muda do grátis e como assinar"
 titulo_seo: "Catimba Pro 2027: planos, vantagens e como assinar"
-descricao: "Sem o Cartola PRO em 2027, conheça o Catimba Pro: quatro planos para a temporada, de 20 a 5.000 times na conta. Compare com o grátis e escolha o seu."
+descricao: "Sem o Cartola PRO em 2027, conheça o Catimba Pro: quatro planos para a temporada, de 20 times até times sem limite. Compare com o grátis e escolha o seu."
 slug: catimba-pro
 data: 2026-12-29
-atualizado: 2026-12-29
+atualizado: 2026-12-30
 autor: Equipe Catimba
 capa: catimba-pro.jpg
 tema: fantasy
 rascunho: false
 ---
 
-**O Catimba Pro reúne os planos pagos das ligas clássicas do Catimba. São quatro planos, de 20 a 5.000 times na conta.** Você paga uma vez, e o plano vale na temporada de 2027, que já tem o Paulista aberto e terá o Brasileirão.
+**O Catimba Pro reúne os planos pagos das ligas clássicas do Catimba. São quatro planos, de 20 times na conta até times sem limite.** Você paga uma vez, e o plano vale na temporada de 2027, que já tem o Paulista aberto e terá o Brasileirão.
 
 Para jogar com os amigos, o plano grátis continua valendo. Os planos são para quem tem vários times ou organiza muitas ligas. O **preço de lançamento vai até 27 de janeiro de 2027**.
 
@@ -23,9 +23,9 @@ Para jogar com os amigos, o plano grátis continua valendo. Os planos são para 
 | PRO | 20 | 20 | 5.000 | 100 |
 | VIP50 | 50 | 50 | 10.000 | 200 |
 | VIP100 | 100 | 100 | 10.000 | 300 |
-| Ilimitado | 5.000 | 5.000 | 100.000 | 5.000 |
+| Ilimitado | sem limite | sem limite | | sem limite |
 
-Todos os números são o máximo de cada plano. "Cada tipo" quer dizer clássica, mata-mata e pontos corridos: no PRO, por exemplo, você cria até 20 de cada uma e participa de até 20 de cada uma.
+Todos os números são o máximo de cada plano. No Ilimitado, times, ligas e favoritos não têm limite. "Cada tipo" quer dizer clássica, mata-mata e pontos corridos: no PRO, por exemplo, você cria até 20 de cada uma e participa de até 20 de cada uma.
 
 ### Quanto custa cada plano
 
@@ -64,7 +64,7 @@ Vai começar pelo estadual? Veja [datas, jogos e times do Paulistão 2027](/blog
 - **Você joga com um ou dois times:** fique no grátis. Ele já dá conta.
 - **Você joga em vários grupos:** comece pelo PRO. Com 20 times, dá para ter um para a família, outro para o trabalho e outro para a faculdade.
 - **Você organiza muitas ligas:** olhe a coluna de ligas. O VIP50 vai a 50 de cada tipo por campeonato, e o VIP100, a 100.
-- **Você cuida de uma comunidade grande:** o Ilimitado aceita ligas de até 100.000 participantes.
+- **Você cuida de uma comunidade grande:** o Ilimitado não tem limite de times nem de ligas.
 
 Ficou em dúvida entre dois? Comece pelo menor. Dá para subir de plano depois e pagar só a diferença.
 
@@ -114,6 +114,6 @@ Não. A pontuação é a mesma para todos os times.
 
 Pode subir para um plano maior e pagar só a diferença.
 
-*Preços e limites conferidos na página dos planos em 29 de dezembro de 2026. Jogo de habilidade. Proibido para menores de 18 anos.*
+*Preços e limites conferidos na página dos planos em 30 de dezembro de 2026. Jogo de habilidade. Proibido para menores de 18 anos.*
 
 [Conheça os planos do Catimba Pro](/fantasy/home?pro)

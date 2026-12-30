@@ -220,9 +220,9 @@ O Catimba Pro é para quem tem vários times, organiza muitas ligas ou cuida de 
 | PRO | 20 | 20 | 5.000 | 100 |
 | VIP50 | 50 | 50 | 10.000 | 200 |
 | VIP100 | 100 | 100 | 10.000 | 300 |
-| Ilimitado | 5.000 | 5.000 | 100.000 | 5.000 |
+| Ilimitado | sem limite | sem limite | | sem limite |
 
-Todos os números são o máximo de cada plano. O pagamento é único, sem mensalidade.
+Todos os números são o máximo de cada plano. No Ilimitado, times, ligas e favoritos não têm limite. O pagamento é único, sem mensalidade.
 
 | Plano | Preço (em reais) | **Preço de lançamento, até 27 de janeiro (em reais)** |
 |---|---:|---:|
