@@ -1,7 +1,7 @@
 ---
-titulo: "Glossário do fantasy: o que é scout, capitão, reserva de ouro e outros termos"
-titulo_seo: "Glossário do fantasy: scout, capitão, reserva e mais"
-descricao: "O que é scout no futebol? E reserva de ouro, parcial, mitar e diferencial? Entenda os termos do fantasy com exemplos simples, de A a Z."
+titulo: "Glossário do fantasy: scouts, capitão e reservas no Catimba"
+titulo_seo: "Glossário do fantasy: scouts e termos do Catimba"
+descricao: "O que é scout, capitão, reserva de ouro, mitar e parcial? Veja o glossário do fantasy de futebol com os pontos de cada lance no Catimba."
 slug: glossario-do-fantasy
 data: 2026-12-29
 atualizado: 2026-12-29
@@ -11,9 +11,9 @@ tema: fantasy
 rascunho: false
 ---
 
-**Scout é cada lance de um jogador que vira dado, como gol, desarme, falta ou defesa.** No fantasy, cada scout vale pontos, positivos ou negativos.
+**Scout é cada lance de um jogador que vira dado, como gol, desarme, falta ou defesa.** No Catimba, cada scout vale pontos: um gol soma 8, uma assistência soma 5 e um cartão amarelo tira 1. A lógica é a mesma que o Cartola FC usava.
 
-Este glossário serve para quem está montando o primeiro time e para quem já joga há anos, mas nunca perguntou no grupo o que era "diferencial". Os valores são os do Catimba e valem nas ligas clássicas e nas diárias.
+Este glossário serve para quem está montando o primeiro time e para quem já joga há anos, mas nunca perguntou no grupo o que era "diferencial". Os valores são os da [tabela de pontuação do Catimba](/pontuacao), a mesma nas ligas clássicas e nas diárias.
 
 ## O básico para começar
 
@@ -109,9 +109,11 @@ Quer fazer a conta de um jogador? A página de [pontuação](/pontuacao) tem um 
 
 **Liga clássica:** soma os pontos ao longo do período. Vence quem tiver mais no fim.
 
-**Liga de patrimônio:** vence quem termina com o time mais valioso.
+**Liga de patrimônio:** vence quem termina com o time mais valioso. Abre depois da primeira rodada, por mês ou turno.
 
 **Pontos corridos:** cada time enfrenta um adversário por rodada, com 3 pontos por vitória e 1 por empate.
+
+**Time Catimba:** adversário que entra nos pontos corridos quando o número de times é ímpar. A pontuação dele é a média dos times da liga naquela rodada.
 
 **Mata-mata:** quem faz menos pontos no confronto é eliminado.
 
@@ -141,6 +143,9 @@ Compare os formatos no guia de [ligas clássicas](/blog/ligas-classicas-fantasy-
 
 ### O que é scout no futebol?
 É o registro de um lance do jogador, como passe, desarme, falta ou gol. No fantasy, os scouts viram pontos.
+
+### Os scouts do Catimba são iguais aos do Cartola?
+A ideia é a mesma: cada lance real vira ponto. Os valores mudam: o desarme, por exemplo, vale 1 no Catimba e valia 1,5 no Cartola. Compare com os [scouts do Cartola FC em 2026](/blog/scouts-do-cartola-fc).
 
 ### O que é reserva de ouro?
 O reserva de ouro é o que você marca com a estrela. Se ele fizer mais pontos que o titular da mesma posição com menos pontos, entra no lugar dele automaticamente.
