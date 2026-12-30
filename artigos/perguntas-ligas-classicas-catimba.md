@@ -13,7 +13,7 @@ rascunho: false
 
 **Nas ligas clássicas do Catimba, você monta um time, soma pontos a cada rodada e disputa ligas com os amigos.** Aqui estão as respostas curtas para as dúvidas mais comuns.
 
-Revisamos estas respostas em 24 de dezembro de 2026.
+Revisamos estas respostas em 29 de dezembro de 2026.
 
 ## Começo
 
@@ -73,18 +73,18 @@ No máximo o preço do titular mais barato da mesma posição. Lateral se compar
 Quando o titular da mesma posição não começa a partida e faz menos pontos que ele. Se o titular for o capitão, o reserva herda a faixa.
 
 ### 18. O que é a reserva de ouro?
-É um dos seus reservas, marcado com a estrela. Se fizer mais pontos que o pior titular da posição, entra no lugar dele. Vale só nas ligas que usam essa regra.
+É um dos seus reservas, marcado com a estrela. Se fizer mais pontos que o titular da mesma posição com menos pontos, entra no lugar dele. Vale só nas ligas que usam essa regra.
 
 ## Ligas
 
 ### 19. Como chamo meus amigos?
-Crie a liga e mande o código. Só entra quem tiver o convite. Quem cria também precisa inscrever o próprio time.
+Crie a liga e mande o código. Só entra quem tiver o convite. O seu time já entra quando você cria a liga.
 
 ### 20. Quais formatos existem?
-Clássica, que pode valer por rodada, mês, turno ou temporada; pontos corridos, com um adversário por rodada; e mata-mata, em que quem perde sai.
+Clássica, que pode valer por rodada, mês, turno ou temporada; pontos corridos, com um adversário por rodada; mata-mata, em que quem perde sai; e patrimônio, em que vence o time mais valioso.
 
 ### 21. O que é a liga de patrimônio?
-É uma liga em que ganha quem termina com o maior patrimônio, e não com mais pontos. Se der empate, fica na frente quem pontuou mais.
+É uma liga em que ganha quem termina com o maior patrimônio, e não com mais pontos. Se der empate, fica na frente quem pontuou mais. Ela abre depois da primeira rodada, por mês ou turno.
 
 ### 22. Posso entrar depois que a liga começou?
 Não. As inscrições fecham junto com o mercado da primeira rodada da liga. Você pode criar outra a partir da rodada seguinte.
