@@ -1,10 +1,10 @@
 ---
 titulo: "Paulistão 2027: ligas do Catimba já abertas, datas, jogos e times"
-titulo_seo: "Paulistão 2027: monte seu time grátis no Catimba Fantasy"
-descricao: "Monte seu time do Paulistão 2027 no Catimba Fantasy, o substituto do Cartola. É grátis, já está aberto e dá para jogar com os amigos. Veja os jogos."
+titulo_seo: "Paulistão 2027: escale seu time grátis no Catimba Fantasy"
+descricao: "Escale seu time do Paulistão 2027 no Catimba Fantasy, o substituto do Cartola. É grátis, já está aberto e dá para jogar com os amigos. Veja os jogos."
 slug: paulistao-2027-quando-comeca-fantasy
 data: 2026-12-24
-atualizado: 2026-12-29
+atualizado: 2026-12-30
 autor: Daniel Santos
 capa: paulistao-2027-quando-comeca-fantasy.jpg
 tema: fantasy
@@ -134,7 +134,7 @@ Sete clubes paulistas estarão na Série A do Brasileirão em 2027. É o recorde
 
 A lista da Série D foi consultada em 24 de dezembro e ainda pode mudar.
 
-## Quem chega e quem sai
+## Quem chega e quem volta
 
 **Juventus.** O Moleque Travesso, time da Mooca, volta à elite depois de 19 anos. Foi campeão da Série A2 em 2026. Em 1934, jogando com o nome de Fiorentino, conquistou o seu título paulista.
 
