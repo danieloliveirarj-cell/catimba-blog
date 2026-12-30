@@ -1,5 +1,5 @@
 ---
-titulo: "Scouts do Cartola FC: tabela de pontos de cada scout em 2026, por posição e com fonte oficial"
+titulo: "Scouts do Cartola FC e do Catimba: tabela de pontos por posição, com fonte oficial"
 titulo_seo: "Scouts do Cartola FC e do Catimba: tabela de pontos"
 descricao: "Veja quanto valia cada scout do Cartola FC em 2026, por posição, e o que muda na pontuação do Catimba. No desarme, por exemplo, o valor é outro."
 slug: scouts-do-cartola-fc
@@ -61,7 +61,7 @@ Perguntas e respostas oficiais do ge esclarecem situações que geram dúvida:
 - **Bola na trave e gol:** vale só o gol (+8,0). Não soma a finalização na trave.
 - **Falta por mão:** conta só a falta cometida, sem falta sofrida pro adversário.
 - **Jogo sem sofrer gol:** só goleiros, laterais e zagueiros pontuam, mesmo que entrem no meio do jogo. Quem ficou o tempo todo no banco não leva. Se o time sofrer gol depois da saída de um defensor, ele também não pontua.
-- **Técnico:** não perde pontos por cartão. A pontuação dele vem dos pontos do time na partida, e o ge informa que o técnico do time vencedor ganha 1 ponto extra.
+- **Técnico no Cartola FC:** não perdia pontos por cartão. A pontuação dele vinha dos pontos do time na partida, e o ge informa que o técnico do time vencedor ganhava 1 ponto extra. Essa conta não é a do Catimba.
 - **Capitão:** os pontos dele valem 1,5 vez, inclusive quando são negativos.
 
 ## O que não existe na pontuação oficial
@@ -85,7 +85,7 @@ No Catimba, gol (+8), assistência (+5) e jogo sem sofrer gol (+5) valem o mesmo
 | Falta cometida | −0,3 | −0,5 |
 | Impedimento | −0,1 | −0,3 |
 
-A tabela do Catimba é a mesma nas ligas clássicas e nas diárias. Antes de montar seu time, abra a [pontuação do Catimba](/pontuacao) e refaça a conta dos jogadores que vivem de desarme.
+A tabela do Catimba é a mesma nas ligas clássicas e nas diárias. Antes de escalar o seu time, abra a [pontuação do Catimba](/pontuacao) e refaça a conta dos jogadores que vivem de desarme.
 
 ## Como usar a tabela na hora de escalar
 
@@ -126,8 +126,8 @@ Goleiros, laterais e zagueiros. Meias e atacantes não pontuam esse scout.
 
 Não aparecem na tabela oficial do ge. Se um site traz esses itens, não é a pontuação do Cartola.
 
-### O técnico perde pontos por cartão?
+### O técnico perdia pontos por cartão no Cartola FC?
 
-Não. A pontuação do técnico vem dos pontos dos jogadores do time na partida.
+Não. No Cartola FC, a pontuação do técnico vinha dos pontos dos jogadores do time na partida.
 
 [Jogue as ligas clássicas do Catimba](/fantasy/ligas-classicas)
