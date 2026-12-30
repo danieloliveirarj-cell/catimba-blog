@@ -1,7 +1,7 @@
 ---
-titulo: "Fim do Cartola FC e do fantasy do Rei do Pitaco: o que aconteceu e onde jogar em 2027"
-titulo_seo: "Cartola FC acabou: o que houve e onde jogar em 2027"
-descricao: "O Cartola FC não terá edição em 2027 e o fantasy do Rei do Pitaco encerrou em junho de 2026. Veja datas, motivos e como continuar jogando com os amigos."
+titulo: "Fim do Cartola FC e do Rei do Pitaco: o que aconteceu e como jogar no Catimba em 2027"
+titulo_seo: "Cartola FC acabou: o que houve e como jogar no Catimba"
+descricao: "O Cartola FC acabou e não terá edição em 2027. Veja os motivos, o fim do Rei do Pitaco e como seguir com a liga dos amigos no Catimba Fantasy."
 slug: fim-do-cartola-fc-e-rei-do-pitaco
 data: 2026-12-24
 atualizado: 2026-12-29
@@ -11,9 +11,9 @@ tema: fantasy
 rascunho: false
 ---
 
-O **Cartola FC acabou**: a Globo anunciou o encerramento em 9 de dezembro de 2026, e o jogo não terá edição em 2027. O **fantasy do Rei do Pitaco também acabou**: foi descontinuado em 1º de junho de 2026, segundo respostas da empresa no Reclame Aqui. Em pouco mais de seis meses, o torcedor brasileiro perdeu o fantasy de rodada mais conhecido do país e um dos principais fantasies diários.
+O **Cartola FC acabou**: a Globo anunciou o encerramento em 9 de dezembro de 2026, e o jogo não terá edição em 2027. Quem quer continuar a liga com os amigos já pode escalar no **Catimba**, fantasy de futebol brasileiro no ar desde 2016. O **fantasy do Rei do Pitaco também acabou**: foi descontinuado em 1º de junho de 2026, segundo respostas da empresa no Reclame Aqui. Em pouco mais de seis meses, o torcedor brasileiro perdeu o fantasy de rodada mais conhecido do país e um dos principais fantasies diários.
 
-Quem quer continuar escalando em 2027 tem opções, e o **Catimba** é uma delas: fantasy de futebol brasileiro no ar desde 2016, com **ligas clássicas**, em que você cria a liga com os amigos e soma pontos a cada rodada, e **ligas diárias**, com os jogos de uma data.
+O Catimba tem **ligas clássicas**, em que você cria a liga com os amigos e soma pontos a cada rodada, e **ligas diárias**, com os jogos de uma data. O Paulistão já está aberto para escalar, e o Brasileirão abre em 10 de janeiro.
 
 Para muita gente, a liga de amigos tem anos de rivalidade, resenha e história. O jogo acabou, mas essa parte não precisa acabar junto.
 
@@ -59,7 +59,7 @@ Não encontramos uma explicação pública para a decisão, e usuários reclamar
 
 ## Cartola e Rei do Pitaco eram a mesma coisa?
 
-Os dois partiam da mesma ideia: montar um time com jogadores reais e pontuar pelo que eles fazem em campo. O que mudava era o ritmo.
+Os dois partiam da mesma ideia: escalar um time com jogadores reais e pontuar pelo que eles fazem em campo. O que mudava era o ritmo.
 
 | | Fantasy de rodada | Fantasy diário |
 |---|---|---|
@@ -76,7 +76,7 @@ Saber de qual formato você sente falta é o melhor ponto de partida para escolh
 
 Procure um fantasy com pontuação acumulada rodada a rodada e ligas entre amigos.
 
-No **Catimba**, a **liga clássica** soma os pontos do começo ao fim do campeonato. Todos começam com o mesmo patrimônio, e você pode ter mais de um time na mesma conta. Você cria a liga grátis e chama os amigos por um código. Todo time começa o Paulista e o Brasileirão com C$ 120. Já há campeonatos europeus abertos, como o Inglês e o Espanhol. O **Paulista abre em 30 de dezembro**, e o **Brasileirão, em 10 de janeiro**. O Campeonato Brasileiro começa em 27 de janeiro.
+No **Catimba**, a **liga clássica** soma os pontos do começo ao fim do campeonato. Todos começam com o mesmo patrimônio, e você pode ter até cinco times grátis na mesma conta. Quem quer mais times e mais ligas pode ver os planos do [Catimba Pro](/blog/catimba-pro). Você cria a liga grátis e chama os amigos por um código. Todo time começa o Paulista e o Brasileirão com C$ 120. O [Paulistão](/blog/paulistao-2027-quando-comeca-fantasy) **já está aberto**, assim como campeonatos europeus, como o Inglês e o Espanhol. O **Brasileirão abre em 10 de janeiro**, e a primeira rodada começa no dia 27.
 
 ### Se você jogava o fantasy do Rei do Pitaco
 
@@ -94,10 +94,10 @@ A liga inglesa e a UEFA mantêm fantasies oficiais das suas competições. Eles 
 | Times por conta | Um | Vários, cada um em várias ligas |
 | Patrimônio | Cartoletas, com valorização | Mesmo valor inicial para todos na liga clássica, com valorização a cada rodada |
 | Banco de reservas | Zerava no fim da rodada | Não zera na liga clássica; lateral e zagueiro têm bancos separados |
-| Ligas com amigos | Sim | Sim: rodada, mês, turno, ano, mata-mata e pontos corridos |
+| Ligas com amigos | Sim | Sim: clássica (rodada, mês, turno ou ano), patrimônio, pontos corridos e mata-mata |
 | Situação em 2027 | Encerrado | No ar |
 
-Na liga clássica, não há limite de jogadores do mesmo clube: você monta o time como quiser, dentro do patrimônio.
+Na liga clássica, não há limite de jogadores do mesmo clube: você escala o time como quiser, dentro do patrimônio.
 
 ### Como funciona a valorização na liga clássica
 
@@ -108,7 +108,7 @@ A regra cabe em uma frase: **pontuou mais que o mínimo, o preço sobe; pontuou 
 - **Quando muda:** depois que a rodada é apurada. O preço novo vale no mercado da rodada seguinte.
 - **Seu patrimônio:** todos começam com o mesmo valor. Depois, ele acompanha a valorização dos jogadores que pontuaram pelo seu time. O capitão não multiplica essa variação.
 
-A valorização não muda os pontos da rodada. Ela muda quanto você tem para montar o próximo time.
+A valorização não muda os pontos da rodada. Ela muda quanto você tem para escalar o próximo time.
 
 ### Como funciona a pontuação
 
@@ -133,7 +133,7 @@ Muita liga de Cartola tem mais história do que o próprio time de quem joga. Pa
 
 1. **Registre o que já aconteceu.** Tire prints da classificação final, dos campeões e das rodadas marcantes enquanto o Cartola estiver acessível.
 2. **Confirme quem continua.** Uma enquete no grupo resolve e mostra quantos times a liga terá.
-3. **Escolham o formato juntos.** Pontos corridos valoriza a regularidade. Mata-mata dá emoção a cada confronto. Ligas mensais ajudam quem costuma abandonar no meio do ano.
+3. **Escolham o formato juntos.** Pontos corridos valoriza a regularidade. Mata-mata dá emoção a cada confronto. Ligas mensais ajudam quem costuma abandonar no meio do ano. Na de patrimônio, vence o time mais valioso.
 4. **Leiam as regras antes de começar.** Capitão, banco de reservas e pontuação mudam de um fantasy para outro.
 5. **Façam um teste.** Uma liga curta, num campeonato europeu ou no Paulista, mostra se o grupo gostou antes do Brasileirão.
 
@@ -177,7 +177,7 @@ O Catimba tem ligas diárias. Cada uma reúne as partidas de uma data, e a pontu
 
 ### O Catimba já tem Brasileirão na liga clássica?
 
-Abre em 10 de janeiro de 2027. Antes, em 30 de dezembro, abre o [Paulista](/blog/paulistao-2027-quando-comeca-fantasy). Campeonatos europeus, como o Inglês e o Espanhol, já estão abertos.
+Abre em 10 de janeiro de 2027. O [Paulista](/blog/paulistao-2027-quando-comeca-fantasy) já está aberto, assim como campeonatos europeus, como o Inglês e o Espanhol.
 
 ### Dá para levar minha liga do Cartola para o Catimba?
 
