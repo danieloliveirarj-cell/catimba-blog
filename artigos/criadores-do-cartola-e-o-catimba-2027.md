@@ -4,14 +4,14 @@ titulo_seo: "Criadores do Cartola em 2027: quem está com o Catimba"
 descricao: "BetinGamer, CartolaNews, Pai Lemão, Zuken, Cartomante FC e outros nomes da comunidade: veja o que cada um já disse ou fez com o Catimba."
 slug: criadores-do-cartola-e-o-catimba-2027
 data: 2026-12-24
-atualizado: 2026-12-26
+atualizado: 2026-12-30
 autor: Daniel Santos
 capa: criadores-do-cartola-e-o-catimba-2027.jpg
 tema: fantasy
 rascunho: false
 ---
 
-**O Cartola FC acabou, mas a comunidade que ele formou continua.** Parte dos criadores, sites e aplicativos que o cartoleiro acompanha já está com o Catimba para 2027. Aqui você vê quem são e o que cada um disse ou anunciou, com data e fonte.
+**O Cartola FC acabou, mas a comunidade que ele formou continua.** Parte dos criadores, sites e aplicativos que a comunidade acompanha já está com o Catimba para 2027. Aqui você vê quem são e o que cada um disse ou anunciou, com data e fonte.
 
 Transparência logo de cara: este texto é do Catimba, e as pessoas e marcas citadas são parceiras da nossa comunidade. Algumas têm acordo comercial com o Catimba, organizam ligas ou usam link de indicação.
 
@@ -88,10 +88,10 @@ O melhor do Cartola nunca foi só a pontuação. Era a mensagem no grupo na segu
 
 - pontos somados a cada rodada;
 - jogadores que valorizam;
-- liga grátis com os amigos, em três formatos;
+- liga grátis com os amigos, em quatro formatos: clássica, patrimônio, pontos corridos e mata-mata;
 - até 5 times grátis por conta.
 
-Os campeonatos Inglês, Italiano e Espanhol já estão abertos. O Paulista abre em 30 de dezembro, e o Brasileirão, em 10 de janeiro.
+Os campeonatos Paulista, Inglês e Espanhol já estão abertos. O Brasileirão abre em 10 de janeiro.
 
 ## Siga o seu criador, mas escolha com os seus amigos
 
